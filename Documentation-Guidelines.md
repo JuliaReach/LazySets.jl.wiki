@@ -87,7 +87,7 @@ The docstring of a function should consist of the following parts:
 |Brief description | Mandatory |One-line purpose of the type|
 |Fields|Mandatory|Describe each field|
 |Notes|Optional|Additional details about the type|
-|Examples|Optional but recomended|Construct an instance of this type, recommended when it admits different constructors|
+|Examples|Optional but recommended|Construction example (recommended if it has different constructors)|
 
 Below we provide a concrete example:
 
