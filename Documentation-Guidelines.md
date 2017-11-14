@@ -11,7 +11,9 @@ To generate the HTML documentation we rely on the `docs/make.jl` script that is 
 ```
 $ julia --color=yes docs/make.jl
 ``` 
-This will deploy the docs in `docs/build` with `index.html` being the start page. Observe that the `docs/build` folder is and should not be included in the `master` branch: in fact, Documenter automatically pushes this folder to the `gh-pages` branch after each commit. This means that each time that a commit is merged into the `master` branch in github, the updated documentation will be available as soon as the continuous integration finishes (this usually takes a couple of minutes).
+This will deploy the docs in `docs/build` with `index.html` being the start page.
+
+Observe that the `docs/build` folder is and should not be included in the `master` branch: in fact, Documenter automatically pushes this folder to the `gh-pages` branch after each commit. This means that each time that a commit is merged into the `master` branch in github, the updated documentation will be available as soon as the continuous integration finishes (this usually takes a couple of minutes).
 
 ## Mathematical notation <a name="Mathematical-notation"></a> 
 
@@ -27,7 +29,7 @@ Notice that the string is inside double back-ticks, and that we use the TAB key 
 ``\\mathcal{X}_0``
 ``` 
 
-Finally, we note that Documenter can also parse usual LaTeX dollar sign notation for the Markdown files. In that case, only one backslash is needed. For more examples consult [Documenter.jl](https://juliadocs.github.io/Documenter.jl/stable/) or check the various examples in our project's source code.
+Finally, Documenter can also parse usual LaTeX dollar sign notation for the Markdown files. In that case, only one backslash is needed. For more examples consult [Documenter.jl](https://juliadocs.github.io/Documenter.jl/stable/) or check the various examples in our project's source code.
 
 ## Writing docstrings <a name="Writing-docstrings"></a> 
 
@@ -62,7 +64,7 @@ Compute the convex hull of points in the plane using Andrew's monotone chain met
 
 ### Output
 
-- an array of vectors containing the 2D coordinates of the corner points of the convex hull
+Array of vectors containing the 2D coordinates of the corner points of the convex hull
 
 ### Algorithm
 
@@ -79,7 +81,7 @@ end
 
 ### Documenting types
 
-The docstring of a function should consist of the following parts:
+The docstring of a type should consist of the following parts:
 
 |Part|Category|Description|
 |-----|-----|-----|
