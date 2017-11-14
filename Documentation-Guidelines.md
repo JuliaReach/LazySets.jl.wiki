@@ -23,7 +23,7 @@ Mathematical formulas are written in LaTeX. If possible you should use Unicode; 
 ``\delta[TAB]A``
 ```
 
-Notice that the string is inside double back-ticks, and that we use the TAB key to transform into Unicode. In those cases where there is no Unicode character (or you do not know it), you can use *two* backslash characters.
+Notice that the string is inside double back-ticks, and that we use the TAB key to transform into Unicode. In those cases where there is no Unicode character, you can use *two* backslash characters.
 
 ```
 ``\\mathcal{X}_0``
