@@ -6,45 +6,46 @@
 
 ## Generating the documentation <a name="Generating-the-documentation"></a> 
 
-To generate the HTML documentation we rely on the `docs/make.jl` script that is interpreted using Julia's documentation generator package [Documenter.jl](https://juliadocs.github.io/Documenter.jl/stable/). You can build the documentation locally and verify the changes, with the commands:
+To generate the HTML documentation we rely on the `docs/make.jl` script that is interpreted using Julia's documentation generator package [Documenter.jl](https://juliadocs.github.io/Documenter.jl/stable/). You can build the documentation locally and verify the changes with the following command:
 
 ```
 $ julia --color=yes docs/make.jl
 ``` 
-This will deploy the docs in `docs/build/index.html`. Observe that the `docs/build` folder is and should not be included in the `master` branch: in fact, Documenter automatically pushes this folder to the `gh-pages` branch after each commit. This means that each time that a commit is merged into the `master` branch in github, the updated documentation will be available as soon as the continuous integration finishes (this often takes between 3 and 10 minutes).
+This will deploy the docs in `docs/build` with `index.html` being the start page. Observe that the `docs/build` folder is and should not be included in the `master` branch: in fact, Documenter automatically pushes this folder to the `gh-pages` branch after each commit. This means that each time that a commit is merged into the `master` branch in github, the updated documentation will be available as soon as the continuous integration finishes (this usually takes a couple of minutes).
 
 ## Mathematical notation <a name="Mathematical-notation"></a> 
 
-The mathematical formulas are written in LaTeX. If possible you should use Unicode, otherwise remember that the backslash character should be written twice. For example, write
+Mathematical formulas are written in LaTeX. If possible you should use Unicode; otherwise remember that the backslash character should be written twice.
 
 ```
 ``\delta[TAB]A``
 ```
-(notice that it is inside double back-ticks, and that we use the TAB key to transform into Unicode). In those cases where is no Unicode character (or we don't know it), you can use *two* backslash characters, for example:
+
+Notice that the string is inside double back-ticks, and that we use the TAB key to transform into Unicode. In those cases where there is no Unicode character (or you do not know it), you can use *two* backslash characters.
 
 ```
 ``\\mathcal{X}_0``
 ``` 
 
-Finally, let's note that Documenter can also parse usual LaTeX dollar signs notation for the Markdown files. In that case, only one backslash is needed. For more examples consult [Documenter.jl](https://juliadocs.github.io/Documenter.jl/stable/) or check the various examples in our project's source code.
+Finally, we note that Documenter can also parse usual LaTeX dollar sign notation for the Markdown files. In that case, only one backslash is needed. For more examples consult [Documenter.jl](https://juliadocs.github.io/Documenter.jl/stable/) or check the various examples in our project's source code.
 
 ## Writing docstrings <a name="Writing-docstrings"></a> 
 
-In this section we give the guidelines for writing docstrings of function and types. We give two concrete examples. You can find more examples by searching in the source files.
+In this section we give the guidelines for writing docstrings of functions and types. We give two concrete examples. You can find more examples by searching in the source files.
 
 ### Documenting functions
 
-The docstring of a function should have the following parts:
+The docstring of a function should consist of following parts, in the given order:
 
 |Part|Category|Description|
 |-----|-----|-----|
-|Excerpt of the function's signature | Mandatory|Describe the interface of the functions and the optional arguments, if any|
-|Brief function's description | Mandatory|One-line purpose of the function|
+|Signature | Mandatory|List the function's name and arguments (and mark optional arguments)|
+|Brief description | Mandatory|One-line purpose of the function|
 |Input|Mandatory|All input arguments, optional or not, and valid keyword arguments|
-|Output|Optional|The return value(s) of the function and its description|
+|Output|If applicable|The return value(s) of the function and its description|
 |Notes|Optional|Additional details about the function|
-|Algorithm|Optional but recommended|Details on the inner workings on the function, and how it's related to other functions|
-|Examples|Optional but recomended|Give concrete, self-contained applications of this function|
+|Algorithm|Optional but recommended|Details on the implementation and the relation to other functions|
+|Examples|Optional but recommended|Give concrete, self-contained applications of this function|
 
 Below we provide a complete example:
 
@@ -56,7 +57,12 @@ Compute the convex hull of points in the plane using Andrew's monotone chain met
 
 ### Input
 
-- `points` -- array of vectors containing the 2D coordinates of the points
+- `points` -- array of vectors containing the 2D coordinates of the points;
+              is sorted inside this function
+
+### Output
+
+- an array of vectors containing the 2D coordinates of the corner points of the convex hull
 
 ### Algorithm
 
@@ -73,12 +79,12 @@ end
 
 ### Documenting types
 
-The docstring of a function should have the following parts:
+The docstring of a function should consist of the following parts:
 
 |Part|Category|Description|
 |-----|-----|-----|
-|Excerpt of the type's signature |Mandatory|Describe the interface of this type|
-|Brief types's description | Mandatory |One-line purpose of the type|
+|Signature |Mandatory|Describe the interface of this type|
+|Brief description | Mandatory |One-line purpose of the type|
 |Fields|Mandatory|Describe each field|
 |Notes|Optional|Additional details about the type|
 |Examples|Optional but recomended|Construct an instance of this type, recommended when it admits different constructors|
@@ -87,6 +93,8 @@ Below we provide a concrete example:
 
 ```julia
 """
+    DiscreteSystem <: AbstractSystem
+
 Type that represents a system of discrete-time affine ODEs with nondeterministic inputs,
 
 ``x_{k+1} = A x_{k} + u_{k}``
