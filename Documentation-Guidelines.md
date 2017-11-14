@@ -60,7 +60,7 @@ Compute the convex hull of points in the plane using Andrew's monotone chain met
 ### Input
 
 - `points` -- array of vectors containing the 2D coordinates of the points;
-              is sorted inside this function
+              is sorted in-place inside this function
 
 ### Output
 
