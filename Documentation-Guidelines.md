@@ -64,7 +64,8 @@ Compute the convex hull of points in the plane using Andrew's monotone chain met
 
 ### Output
 
-Array of vectors containing the 2D coordinates of the corner points of the convex hull
+Array of vectors containing the 2D coordinates of the corner points of the
+convex hull.
 
 ### Notes
 
