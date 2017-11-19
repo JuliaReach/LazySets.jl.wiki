@@ -3,6 +3,8 @@
 - [Generating the documentation](#Generating-the-documentation)
 - [Mathematical notation](#Mathematical-notation)
 - [Writing docstrings](#Writing-docstrings)
+    - [Documenting functions](#Documenting-functions)
+    - [Documenting types](#Documenting-types)
 
 ## Generating the documentation <a name="Generating-the-documentation"></a> 
 
@@ -35,7 +37,7 @@ Finally, Documenter can also parse usual LaTeX dollar sign notation for the Mark
 
 In this section we give the guidelines for writing docstrings of functions and types. We give two concrete examples. You can find more examples by searching in the source files.
 
-### Documenting functions
+### Documenting functions <a name="Documenting-functions"></a> 
 
 The docstring of a function should consist of following parts, in the given order:
 
@@ -88,7 +90,7 @@ function monotone_chain!(points::Vector{S}) where{S<:AbstractVector{T}} where{T<
 end
 ```
 
-### Documenting types
+### Documenting types <a name="Documenting-types"></a> 
 
 The docstring of a type should consist of the following parts:
 
