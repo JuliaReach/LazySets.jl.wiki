@@ -5,6 +5,7 @@
 - [Writing docstrings](#Writing-docstrings)
     - [Documenting functions](#Documenting-functions)
     - [Documenting types](#Documenting-types)
+- [More guidelines](#More-guidelines)
 
 ## Generating the documentation <a name="Generating-the-documentation"></a> 
 
@@ -131,5 +132,7 @@ struct DiscreteSystem <: AbstractSystem
 end
 ```
 
+## More guidelines <a name="More-guidelines"></a> 
 
+- When writing error messages, it is preferred to make the first word lowercase.
 
