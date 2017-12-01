@@ -44,7 +44,7 @@ The docstring of a function should consist of following parts, in the given orde
 
 |Part|Category|Description|
 |-----|-----|-----|
-|Signature | Mandatory|List the function's name and arguments (and mark optional arguments)|
+|Signature | Mandatory|List the function's name and arguments (include the argument types and the return type, i.e., just copy the signature from the source code; mark optional arguments in brackets)|
 |Brief description | Mandatory|One-line purpose of the function|
 |Input|Mandatory|All input arguments, optional or not, and valid keyword arguments|
 |Output|If applicable|The return value(s) of the function and its description|
@@ -56,7 +56,7 @@ Below we provide a complete example:
 
 ```julia
 """
-    monotone_chain!(points)
+    monotone_chain!(points::Vector{S}) where{S<:AbstractVector{N}} where{N<:Real}
 
 Compute the convex hull of points in the plane using Andrew's monotone chain method.
 
@@ -97,7 +97,7 @@ The docstring of a type should consist of the following parts:
 
 |Part|Category|Description|
 |-----|-----|-----|
-|Signature |Mandatory|Describe the interface of this type|
+|Signature |Mandatory|Describe the interface of this type (just copy the signature from the source code)|
 |Brief description | Mandatory |One-line purpose of the type|
 |Fields|Mandatory|Describe each field|
 |Notes|Optional|Additional details about the type|
