@@ -136,6 +136,7 @@ end
 ## More guidelines <a name="More-guidelines"></a> 
 
 - When writing error messages, it is preferred to make the first word lowercase.
+- For line breaks in type and function signatures, we try to stay within 80 characters. In some cases (eg. there are many arguments, or they have long names), split them into different rows if it looks better.
 
 ## Writing doctests <a name="Writing-doctests"></a>
 
