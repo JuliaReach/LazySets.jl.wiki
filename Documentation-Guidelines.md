@@ -147,14 +147,13 @@ Here are some additional tips:
 
 ```
 @meta
-CurrentModule = LazySets
 DocTestSetup = quote
     using LazySets
 end
 ```
 
-- To preserve definitions between blocks of code we use labels, [as explained in the documentation](https://juliadocs.github.io/Documenter.jl/stable/man/doctests/#Preserving-definitions-between-blocks-1). For example, use the environment `jldoctest ball2_label`.
+- To preserve definitions between blocks of code you can use labels, [as explained in the documentation](https://juliadocs.github.io/Documenter.jl/stable/man/doctests/#Preserving-definitions-between-blocks-1). For example, use the environment `jldoctest ball2_label`.
 
 - If you use several lines in REPL mode (`julia> ...`), you will have to include empty lines between the commands. Otherwise the variables from the previous commands are not available below.
 
-- The doctests currently take long time (~1min) because they generate some plots using `Plots.jl`. There is a line `doctest = false` in `make.jl` to allow building the documentation but skipping the doctests.
+- The doctests currently take a long time (~1min) because they generate some plots using `Plots.jl`. There is a line `doctest = false` in `make.jl` to allow building the documentation but skipping the doctests.
