@@ -153,3 +153,4 @@ DocTestSetup = quote
 end
 ```
 
+- To preserve definitions between blocks of code we use labels, [as explained in the documentation](https://juliadocs.github.io/Documenter.jl/stable/man/doctests/#Preserving-definitions-between-blocks-1). For example, use the environment `jldoctest ball2_label`.
