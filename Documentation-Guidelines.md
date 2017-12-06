@@ -6,6 +6,7 @@
     - [Documenting functions](#Documenting-functions)
     - [Documenting types](#Documenting-types)
 - [More guidelines](#More-guidelines)
+- [Writing doctests](#Writing-doctests)
 
 ## Generating the documentation <a name="Generating-the-documentation"></a> 
 
@@ -135,4 +136,20 @@ end
 ## More guidelines <a name="More-guidelines"></a> 
 
 - When writing error messages, it is preferred to make the first word lowercase.
+
+## Writing doctests <a name="Writing-doctests"></a>
+
+Using [Documenter.jl](https://juliadocs.github.io/Documenter.jl/stable/), we can docstring examples can be incorporated to the doctesting framework using the `jldoctest` environment, see the [Doctests](https://juliadocs.github.io/Documenter.jl/stable/man/doctests/#Doctests-1) section of the documentation.
+
+Here are some additional tips:
+
+- To have the required modules available in the current file, write the following in triple backticks (eg. in `representations.md`)
+
+```
+@meta
+CurrentModule = LazySets
+DocTestSetup = quote
+    using LazySets
+end
+```
 
