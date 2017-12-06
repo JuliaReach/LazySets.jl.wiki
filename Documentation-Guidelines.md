@@ -139,7 +139,7 @@ end
 
 ## Writing doctests <a name="Writing-doctests"></a>
 
-Using [Documenter.jl](https://juliadocs.github.io/Documenter.jl/stable/), we can docstring examples can be incorporated to the doctesting framework using the `jldoctest` environment, see the [Doctests](https://juliadocs.github.io/Documenter.jl/stable/man/doctests/#Doctests-1) section of the documentation.
+Using [Documenter.jl](https://juliadocs.github.io/Documenter.jl/stable/), docstring examples can be incorporated to the doctesting framework using the `jldoctest` environment, see the [Doctests](https://juliadocs.github.io/Documenter.jl/stable/man/doctests/#Doctests-1) section of the documentation.
 
 Here are some additional tips:
 
