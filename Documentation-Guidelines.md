@@ -143,7 +143,7 @@ Using [Documenter.jl](https://juliadocs.github.io/Documenter.jl/stable/), we can
 
 Here are some additional tips:
 
-- To have the required modules available in the current file, write the following in triple backticks (eg. in `representations.md`)
+- To have the required modules available in the current file, write the following in triple backticks (eg. see `docs/src/lib/representations.md`)
 
 ```
 @meta
