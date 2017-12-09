@@ -17,11 +17,11 @@ $ julia --color=yes docs/make.jl
 ``` 
 This will deploy the docs in `docs/build` with `index.html` being the start page.
 
-Observe that the `docs/build` folder is and should not be included in the `master` branch: in fact, Documenter automatically pushes this folder to the `gh-pages` branch after each commit. This means that each time that a commit is merged into the `master` branch in github, the updated documentation will be available as soon as the continuous integration finishes (this usually takes a couple of minutes).
+Observe that the `docs/build` folder is and should not be included in the `master` branch: in fact, the build system automatically pushes this folder to the `gh-pages` branch after each commit. This means that each time that a commit is merged into the `master` branch in Github, the updated documentation will be available as soon as the continuous integration finishes (this usually takes a couple of minutes).
 
 ## Mathematical notation <a name="Mathematical-notation"></a> 
 
-Mathematical formulas are written in LaTeX. If possible you should use Unicode; otherwise remember that the backslash character should be written twice.
+Mathematical formulas are written in LaTeX inside double backticks. If possible you should use Unicode; otherwise remember that the backslash character should be written twice.
 
 ```
 ``\delta[TAB]A``
@@ -48,7 +48,7 @@ The docstring of a function should consist of following parts, in the given orde
 |Signature | Mandatory|List the function's name and arguments (include the argument types and the return type, i.e., just copy the signature from the source code; mark optional arguments in brackets)|
 |Brief description | Mandatory|One-line purpose of the function|
 |Input|Mandatory|All input arguments, optional or not, and valid keyword arguments|
-|Output|If applicable|The return value(s) of the function and its description|
+|Output|Mandatory|The return value(s) of the function together with a description; "Nothing." if no value is returned.|
 |Notes|Optional|Additional details about the function|
 |Algorithm|Optional but recommended|Details on the implementation and the relation to other functions|
 |Examples|Optional but recommended|Give concrete, self-contained applications of this function|
@@ -57,7 +57,7 @@ Below we provide a complete example:
 
 ```julia
 """
-    monotone_chain!(points::Vector{S}) where{S<:AbstractVector{N}} where{N<:Real}
+    monotone_chain!(points::Vector{S}) where {S<:AbstractVector{N}} where {N<:Real}
 
 Compute the convex hull of points in the plane using Andrew's monotone chain method.
 
@@ -87,7 +87,7 @@ in ``O(n \\log n)`` time.
 For further details see the wikipedia page:
 [Monotone chain](https://en.wikibooks.org/wiki/Algorithm_Implementation/Geometry/Convex_hull/Monotone_chain)
 """
-function monotone_chain!(points::Vector{S}) where{S<:AbstractVector{T}} where{T<:Real}
+function monotone_chain!(points::Vector{S}) where {S<:AbstractVector{T}} where {T<:Real}
 ...
 end
 ```
@@ -144,7 +144,7 @@ Using [Documenter.jl](https://juliadocs.github.io/Documenter.jl/stable/), docstr
 
 Here are some additional tips:
 
-- To have the required modules available in the current file, write the following in triple backticks (eg. see `docs/src/lib/representations.md`)
+- To have the required modules available in the current file, write the following in triple backticks (e.g., see `docs/src/lib/representations.md` or [the documentation](https://juliadocs.github.io/Documenter.jl/stable/man/doctests/#Setup-Code-1)):
 
 ```
 @meta
@@ -153,8 +153,8 @@ DocTestSetup = quote
 end
 ```
 
-- To preserve definitions between blocks of code you can use labels, [as explained in the documentation](https://juliadocs.github.io/Documenter.jl/stable/man/doctests/#Preserving-definitions-between-blocks-1). For example, use the environment `jldoctest ball2_label`.
+- To preserve definitions between blocks of code you can use [labels](https://juliadocs.github.io/Documenter.jl/stable/man/doctests/#Preserving-definitions-between-blocks-1). For example, use the environment `jldoctest ball2_label`.
 
 - If you use several lines in REPL mode (`julia> ...`), you will have to include empty lines between the commands. Otherwise the variables from the previous commands are not available below.
 
-- The doctests currently take a long time (~1min) because they generate some plots using `Plots.jl`. There is a line `doctest = false` in `make.jl` to allow building the documentation but skipping the doctests.
+- The doctests currently take a long time (~1min) because they generate some plots using `Plots.jl`. There is a line `doctest = true` in `make.jl` which you can set to `false` to allow building the documentation but skipping the doctests.
