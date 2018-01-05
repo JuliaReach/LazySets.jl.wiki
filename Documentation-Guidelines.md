@@ -158,3 +158,5 @@ end
 - If you use several lines in REPL mode (`julia> ...`), you will have to include empty lines between the commands. Otherwise the variables from the previous commands are not available below.
 
 - The doctests currently take a long time (~1min) because they generate some plots using `Plots.jl`. There is a line `doctest = true` in `make.jl` which you can set to `false` to allow building the documentation but skipping the doctests.
+
+- By convention we prefer the full `function f() ... end` instead of `f() = ` one-liners.
