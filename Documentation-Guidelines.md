@@ -159,4 +159,4 @@ end
 
 - The doctests currently take a long time (~1min) because they generate some plots using `Plots.jl`. There is a line `doctest = true` in `make.jl` which you can set to `false` to allow building the documentation but skipping the doctests.
 
-- By convention we prefer the full `function f() ... end` instead of `f() = ` one-liners.
+- By convention we use the full `function f() ... end` instead of `f() = ` one-liners. However the short form is preferable in cases such as `⊕(X::LazySet, Y::LazySet) = +(X, Y)` and for aliases.
