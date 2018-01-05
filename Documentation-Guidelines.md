@@ -139,7 +139,7 @@ end
 
 - For line breaks in type and function signatures, we try to stay within 80 characters. In some cases (eg. there are many arguments, or they have long names), split them into different rows if it looks better.
 
-- By convention we use the full `function f() ... end` instead of `f() = ` one-liners. However the short form is preferable in alias constructors such as `×(X::LazySet, Y::LazySet) = CartesianProduct(X, Y)`.
+- By convention we use the full `function f() ... end` instead of `f() = ` one-liners. However the short form is preferable in constructors and aliases such as `×(X::LazySet, Y::LazySet) = CartesianProduct(X, Y)`.
 
 ## Writing doctests <a name="Writing-doctests"></a>
 
