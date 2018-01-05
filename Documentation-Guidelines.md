@@ -183,6 +183,7 @@ julia> subtypes(AbstractHPolygon)
 abstract type AbstractHPolygon{N<:Real} <: AbstractPolygon{N} end
 ```
 
+*Note:* the environment `jldoctest` should be surrounded by triple backticks; it is not writte here because it confuses the Markdown parser.
 
 ## More guidelines <a name="More-guidelines"></a> 
 
