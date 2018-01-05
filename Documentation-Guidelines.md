@@ -133,6 +133,60 @@ struct DiscreteSystem <: AbstractSystem
 end
 ```
 
+The following example has an optional argument, and it is surrounded with square brackets in the docstring by convention.
+
+```julia
+"""
+    radius(H::Hyperrectangle, [p]::Real=Inf)::Real
+
+Return the radius of a hyperrectangle.
+
+### Input
+
+- `H` -- hyperrectangle
+- `p` -- (optional, default: `Inf`) norm
+
+### Output
+
+A real number representing the radius.
+
+### Notes
+
+The radius is defined as the radius of the enclosing ball of the given
+``p``-norm of minimal volume with the same center.
+"""
+function radius(H::Hyperrectangle, p::Real=Inf)::Real
+    # the radius is the same for all corners of the hyperrectangle
+    return norm(H.radius, p)
+end
+```
+
+The following is an example of an abstract type, parametric in `N`, which defines an interface and includes a doctest.
+
+```julia
+"""
+    AbstractHPolygon{N<:Real} <: AbstractPolygon{N}
+
+Abstract type for polygons in H-representation (i.e., constraints).
+
+### Notes
+
+Every concrete `AbstractHPolygon` must have the following fields:
+- `constraints_list::Vector{LinearConstraint{N}}` -- the constraints
+
+```jldoctest
+julia> subtypes(AbstractHPolygon)
+2-element Array{Union{DataType, UnionAll},1}:
+ LazySets.HPolygon   
+ LazySets.HPolygonOpt
+```
+"""
+abstract type AbstractHPolygon{N<:Real} <: AbstractPolygon{N} end
+```
+
+
+
+
 ## More guidelines <a name="More-guidelines"></a> 
 
 - When writing error messages, it is preferred to make the first word lowercase.
