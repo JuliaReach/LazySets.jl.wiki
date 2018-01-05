@@ -174,17 +174,14 @@ Abstract type for polygons in H-representation (i.e., constraints).
 Every concrete `AbstractHPolygon` must have the following fields:
 - `constraints_list::Vector{LinearConstraint{N}}` -- the constraints
 
-```jldoctest
+jldoctest
 julia> subtypes(AbstractHPolygon)
 2-element Array{Union{DataType, UnionAll},1}:
  LazySets.HPolygon   
  LazySets.HPolygonOpt
-```
 """
 abstract type AbstractHPolygon{N<:Real} <: AbstractPolygon{N} end
 ```
-
-
 
 
 ## More guidelines <a name="More-guidelines"></a> 
