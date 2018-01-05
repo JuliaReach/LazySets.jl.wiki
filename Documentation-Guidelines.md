@@ -136,7 +136,10 @@ end
 ## More guidelines <a name="More-guidelines"></a> 
 
 - When writing error messages, it is preferred to make the first word lowercase.
+
 - For line breaks in type and function signatures, we try to stay within 80 characters. In some cases (eg. there are many arguments, or they have long names), split them into different rows if it looks better.
+
+- By convention we use the full `function f() ... end` instead of `f() = ` one-liners. However the short form is preferable in cases such as `×(X::LazySet, Y::LazySet) = CartesianProduct(X, Y)` and for aliases.
 
 ## Writing doctests <a name="Writing-doctests"></a>
 
@@ -158,5 +161,3 @@ end
 - If you use several lines in REPL mode (`julia> ...`), you will have to include empty lines between the commands. Otherwise the variables from the previous commands are not available below.
 
 - The doctests currently take a long time (~1min) because they generate some plots using `Plots.jl`. There is a line `doctest = true` in `make.jl` which you can set to `false` to allow building the documentation but skipping the doctests.
-
-- By convention we use the full `function f() ... end` instead of `f() = ` one-liners. However the short form is preferable in cases such as `×(X::LazySet, Y::LazySet) = CartesianProduct(X, Y)` and for aliases.
