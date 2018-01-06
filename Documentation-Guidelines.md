@@ -53,83 +53,46 @@ The docstring of a function should consist of following parts, in the given orde
 |Algorithm|Optional but recommended|Details on the implementation and the relation to other functions|
 |Examples|Optional but recommended|Give concrete, self-contained applications of this function|
 
-Below we provide a complete example:
+Below we provide a concrete example:
 
 ```julia
 """
-    monotone_chain!(points::Vector{S}) where {S<:AbstractVector{N}} where {N<:Real}
+    monotone_chain!(points::Vector{S}; sort::Bool=true
+                   )::Vector{S} where {S<:AbstractVector{N}} where {N<:Real}
 
-Compute the convex hull of points in the plane using Andrew's monotone chain method.
+Compute the convex hull of points in the plane using Andrew's monotone chain
+method.
 
 ### Input
 
-- `points` -- array of vectors containing the 2D coordinates of the points;
-              is sorted in-place inside this function
+- `points` -- list of 2D vectors; is sorted in-place inside this function
+- `sort`   -- (optional, default: `true`) flag for sorting the vertices
+              lexicographically; sortedness is required for correctness
 
 ### Output
 
-Array of vectors containing the 2D coordinates of the corner points of the
+List of vectors containing the 2D coordinates of the corner points of the
 convex hull.
 
 ### Notes
 
 For large sets of points, it is convenient to use static vectors to get
 maximum performance. For information on how to convert usual vectors
-into static vectors, see the type `SVector` provided by the 
+into static vectors, see the type `SVector` provided by the
 [StaticArrays](http://juliaarrays.github.io/StaticArrays.jl/stable/)
 package.
 
 ### Algorithm
 
-This function implements Andrew's monotone chain convex hull algorithm
-to construct the convex hull of a set of ``n`` points in the plane
-in ``O(n \\log n)`` time.
-For further details see the wikipedia page:
+This function implements Andrew's monotone chain convex hull algorithm to
+construct the convex hull of a set of ``n`` points in the plane in
+``O(n \\log n)`` time.
+For further details see
 [Monotone chain](https://en.wikibooks.org/wiki/Algorithm_Implementation/Geometry/Convex_hull/Monotone_chain)
 """
-function monotone_chain!(points::Vector{S}) where {S<:AbstractVector{T}} where {T<:Real}
-...
-end
-```
-
-### Documenting types <a name="Documenting-types"></a> 
-
-The docstring of a type should consist of the following parts:
-
-|Part|Category|Description|
-|-----|-----|-----|
-|Signature |Mandatory|Describe the interface of this type (just copy the signature from the source code)|
-|Brief description | Mandatory |One-line purpose of the type|
-|Fields|Mandatory|Describe each field|
-|Notes|Optional|Additional details about the type|
-|Examples|Optional but recommended|Construction example (recommended if it has different constructors)|
-
-Below we provide a concrete example:
-
-```julia
-"""
-    DiscreteSystem <: AbstractSystem
-
-Type that represents a system of discrete-time affine ODEs with nondeterministic inputs,
-
-``x_{k+1} = A x_{k} + u_{k}``
-
-where:
-
-- ``A`` is a square matrix
-- ``x(0) ∈ \\mathcal{X}_0`` and ``\\mathcal{X}_0`` is a convex set
-- ``u_{k} ∈ \\mathcal{U}_{k}``, where ``\\{\\mathcal{U}_{k}\\}_k`` is a
-  set-valued sequence defined over ``[0, δ], ..., [(N-1)δ, N δ]`` for some ``δ>0``
-
-### Fields
-
-- `A`  -- square matrix
-- `X0` -- set of initial states
-- `U`  -- nondeterministic inputs
-- `δ`  -- discretization step
-"""
-struct DiscreteSystem <: AbstractSystem
-...
+function monotone_chain!(points::Vector{S}; sort::Bool=true
+                        )::Vector{S} where {S<:AbstractVector{N}} where {N<:Real}
+    ...
 end
 ```
 
@@ -156,14 +119,77 @@ The radius is defined as the radius of the enclosing ball of the given
 ``p``-norm of minimal volume with the same center.
 """
 function radius(H::Hyperrectangle, p::Real=Inf)::Real
-    # the radius is the same for all corners of the hyperrectangle
-    return norm(H.radius, p)
+    ...
+end
+```
+
+### Documenting types <a name="Documenting-types"></a> 
+
+The docstring of a type should consist of the following parts:
+
+|Part|Category|Description|
+|-----|-----|-----|
+|Signature |Mandatory|Describe the interface of this type (just copy the signature from the source code)|
+|Brief description | Mandatory |One-line purpose of the type|
+|Fields|Mandatory|Describe each field|
+|Notes|Optional|Additional details about the type|
+|Examples|Optional but recommended|Construction example (recommended if it has different constructors)|
+
+Below we provide a concrete example:
+
+```julia
+
+"""
+    DiscreteSystem <: AbstractSystem
+
+Type that represents a system of discrete-time affine ODEs with nondeterministic
+inputs,
+
+``x_{k+1} = A x_{k} + u_{k}``
+
+where:
+
+- ``A`` is a square matrix
+- ``x(0) ∈ \\mathcal{X}_0`` and ``\\mathcal{X}_0`` is a convex set
+- ``u_{k} ∈ \\mathcal{U}_{k}``, where ``\\{\\mathcal{U}_{k}\\}_k`` is a
+  set-valued sequence defined over ``[0, δ], ..., [(N-1)δ, N δ]`` for some
+  ``δ>0``
+
+### Fields
+
+- `A`  -- square matrix, possibly of type `SparseMatrixExp`
+- `X0` -- set of initial states
+- `U`  -- nondeterministic inputs
+- `δ`  -- discretization step
+
+### Examples
+
+- `DiscreteSystem(A::Union{AbstractMatrix{Float64}, SparseMatrixExp{Float64}},
+                  X0::LazySet,
+                  δ::Float64,
+                  U::NonDeterministicInput)` -- default constructor
+- `DiscreteSystem(A::Union{AbstractMatrix{Float64}, SparseMatrixExp{Float64}},
+                  X0::LazySet,
+                  δ::Float64)` -- constructor with no inputs
+- `DiscreteSystem(A::Union{AbstractMatrix{Float64}, SparseMatrixExp{Float64}},
+                  X0::LazySet,
+                  δ::Float64,
+                  U::LazySet)` -- constructor that creates a
+  `ConstantNonDeterministicInput`
+- `DiscreteSystem(A::Union{AbstractMatrix{Float64}, SparseMatrixExp{Float64}},
+                  X0::LazySet,
+                  δ::Float64,
+                  U::Vector{<:LazySet})` -- constructor that creates a
+  `TimeVaryingNonDeterministicInput`
+"""
+struct DiscreteSystem <: AbstractSystem
+    ...
 end
 ```
 
 The following is an example of an abstract type, parametric in `N`, which defines an interface and includes a doctest.
 
-```julia
+````julia
 """
     AbstractHPolygon{N<:Real} <: AbstractPolygon{N}
 
@@ -174,22 +200,21 @@ Abstract type for polygons in H-representation (i.e., constraints).
 Every concrete `AbstractHPolygon` must have the following fields:
 - `constraints_list::Vector{LinearConstraint{N}}` -- the constraints
 
-jldoctest
+```jldoctest
 julia> subtypes(AbstractHPolygon)
 2-element Array{Union{DataType, UnionAll},1}:
  LazySets.HPolygon   
  LazySets.HPolygonOpt
+```
 """
 abstract type AbstractHPolygon{N<:Real} <: AbstractPolygon{N} end
-```
-
-*Note:* the environment `jldoctest` should be surrounded by triple backticks; it is not writte here because it confuses the Markdown parser.
+````
 
 ## More guidelines <a name="More-guidelines"></a> 
 
 - When writing error messages, it is preferred to make the first word lowercase.
 
-- For line breaks in type and function signatures, we try to stay within 80 characters. In some cases (eg. there are many arguments, or they have long names), split them into different rows if it looks better.
+- We try to stay within 80 characters both for code and documentation. For type and function signatures this usually requires line breaks if there are many arguments or they have long names. In this case we write each argument in a new line if it looks better.
 
 - By convention we use the full `function f() ... end` instead of `f() = ` one-liners. However the short form is preferable in constructors and aliases such as `×(X::LazySet, Y::LazySet) = CartesianProduct(X, Y)`.
 
