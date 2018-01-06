@@ -1,3 +1,3 @@
-## [[Documentation Guidelines|Documentation-Guidelines]]
+## [[Documentation guidelines|Documentation-Guidelines]]
 
 ## [[Release log tracker|Release-log-tracker]]
