@@ -5,7 +5,7 @@ Here we collect the new features, bug fixes, etc. for the releases.
 * added (high-dimensional) `Polytope` type ([#137](https://github.com/JuliaReach/LazySets.jl/pull/137))
 
 #### Bug fixes
-* fixed 2D Hyperrectangle decomposition ([#124](https://github.com/JuliaReach/LazySets.jl/pull/124))
+* fixed 2D Hyperrectangle decomposition ([#124](https://github.com/JuliaReach/LazySets.jl/pull/124) and [#142](https://github.com/JuliaReach/LazySets.jl/pull/142))
 * fixed inverted behavior of `is_intersection_empty` ([#128](https://github.com/JuliaReach/LazySets.jl/pull/128))
 
 #### Minor changes
