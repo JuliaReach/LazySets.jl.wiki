@@ -7,9 +7,9 @@ Here we collect the new features, bug fixes, etc. for the releases.
 #### Bug fixes
 * fixed 2D Hyperrectangle decomposition ([#124](https://github.com/JuliaReach/LazySets.jl/pull/124) and [#142](https://github.com/JuliaReach/LazySets.jl/pull/142))
 * fixed inverted behavior of `is_intersection_empty` ([#128](https://github.com/JuliaReach/LazySets.jl/pull/128))
-* fixed some plot recipes for numeric types [#144](https://github.com/JuliaReach/LazySets.jl/pull/144)
-* fixed subtype problems for `overapproximate`/`decompose` [#144](https://github.com/JuliaReach/LazySets.jl/pull/144)
+* fixed some plot recipes for numeric types ([#144](https://github.com/JuliaReach/LazySets.jl/pull/144))
+* fixed subtype problems for `overapproximate`/`decompose` ([#144](https://github.com/JuliaReach/LazySets.jl/pull/144))
 
 #### Minor changes
-* added an assertion to check congruence to the `LinearMap` constructor [#131](https://github.com/JuliaReach/LazySets.jl/pull/131)
-* added required numeric type to `LazySet` and all subtypes [#144](https://github.com/JuliaReach/LazySets.jl/pull/144)
+* added an assertion to check congruence to the `LinearMap` constructor ([#131](https://github.com/JuliaReach/LazySets.jl/pull/131))
+* added required numeric type to `LazySet` and all subtypes ([#144](https://github.com/JuliaReach/LazySets.jl/pull/144))
