@@ -4,6 +4,7 @@ Here we collect the new features, bug fixes, etc. for the releases.
 * added `is_intersection_empty` for two `Ball2`s ([#125](https://github.com/JuliaReach/LazySets.jl/pull/125))
 * added (high-dimensional) `Polytope` type ([#137](https://github.com/JuliaReach/LazySets.jl/pull/137))
 * added (partial) lazy `Intersection` type ([#140](https://github.com/JuliaReach/LazySets.jl/pull/140))
+* added lazy `SymmetricIntervalHull` type ([#96](https://github.com/JuliaReach/LazySets.jl/pull/96))
 
 #### Bug fixes
 * fixed 2D Hyperrectangle decomposition ([#124](https://github.com/JuliaReach/LazySets.jl/pull/124) and [#142](https://github.com/JuliaReach/LazySets.jl/pull/142))
