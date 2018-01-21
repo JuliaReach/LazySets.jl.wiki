@@ -14,6 +14,7 @@ Here we collect the new features, bug fixes, etc. for the releases.
 * fixed inverted behavior of `is_intersection_empty` ([#128](https://github.com/JuliaReach/LazySets.jl/pull/128))
 * fixed some plot recipes for numeric types ([#144](https://github.com/JuliaReach/LazySets.jl/pull/144))
 * fixed partial y-axis labels in documentation plots ([#154](https://github.com/JuliaReach/LazySets.jl/pull/154))
+* fixed support vector for `Ball1` ([#171](https://github.com/JuliaReach/LazySets.jl/pull/171))
 
 #### Minor changes
 * added an assertion to check congruence to the `LinearMap` constructor ([#131](https://github.com/JuliaReach/LazySets.jl/pull/131))
