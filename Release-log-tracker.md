@@ -6,6 +6,8 @@ Here we collect the new features, bug fixes, etc. for the releases.
 * added (partial) lazy `Intersection` type ([#140](https://github.com/JuliaReach/LazySets.jl/pull/140))
 * added lazy `SymmetricIntervalHull` type ([#96](https://github.com/JuliaReach/LazySets.jl/pull/96))
 * added `Ellipsoid` type ([#156](https://github.com/JuliaReach/LazySets.jl/pull/156))
+* added `Hyperplane` and `HalfSpace` types ([#160](https://github.com/JuliaReach/LazySets.jl/pull/160))
+* added `ConvexHullArray` type ([#158](https://github.com/JuliaReach/LazySets.jl/pull/158))
 
 #### Bug fixes
 * fixed 2D Hyperrectangle decomposition ([#124](https://github.com/JuliaReach/LazySets.jl/pull/124) and [#142](https://github.com/JuliaReach/LazySets.jl/pull/142))
