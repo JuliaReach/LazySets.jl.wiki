@@ -9,6 +9,7 @@ Here we collect the new features, bug fixes, etc. for the releases.
 * added `Hyperplane` and `HalfSpace` types ([#160](https://github.com/JuliaReach/LazySets.jl/pull/160))
 * added `ConvexHullArray` type ([#158](https://github.com/JuliaReach/LazySets.jl/pull/158))
 * added concrete operations on zonotopes ([#174](https://github.com/JuliaReach/LazySets.jl/pull/174))
+* added external *Polyhedra* library ([#173](https://github.com/JuliaReach/LazySets.jl/pull/173))
 
 #### Bug fixes
 * fixed 2D Hyperrectangle decomposition ([#124](https://github.com/JuliaReach/LazySets.jl/pull/124) and [#142](https://github.com/JuliaReach/LazySets.jl/pull/142))
