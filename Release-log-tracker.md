@@ -14,3 +14,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * fixed plotting of a vector of `Zonotope`s ([2e779b9](https://github.com/JuliaReach/LazySets.jl/commit/2e779b9d428f87fc6f57c9e9df9e452b5e02fa78))
 
 #### Minor changes
+* `Line` became a `LazySet` type ([#233](https://github.com/JuliaReach/LazySets.jl/pull/233))
