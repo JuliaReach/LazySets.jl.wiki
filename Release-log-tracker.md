@@ -7,6 +7,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added `VPolytope` ([#217](https://github.com/JuliaReach/LazySets.jl/pull/217))
 * added `array` getter for n-ary operations ([#226](https://github.com/JuliaReach/LazySets.jl/pull/226))
 * added conversion between some set types ([#225](https://github.com/JuliaReach/LazySets.jl/pull/225), [#227](https://github.com/JuliaReach/LazySets.jl/pull/227))
+* added `PolynomialZonotope` ([#184](https://github.com/JuliaReach/LazySets.jl/pull/184))
 
 #### Bug fixes
 * fixed scalar multiplication of `LinearMap` ([#204](https://github.com/JuliaReach/LazySets.jl/pull/204))
