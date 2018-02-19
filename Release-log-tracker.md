@@ -14,6 +14,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * fixed scalar multiplication of `LinearMap` ([#204](https://github.com/JuliaReach/LazySets.jl/pull/204))
 * fixed sparse direction in support vector computation of `ExponentialMap` ([#207](https://github.com/JuliaReach/LazySets.jl/pull/207))
 * fixed plotting of a vector of `Zonotope`s ([2e779b9](https://github.com/JuliaReach/LazySets.jl/commit/2e779b9d428f87fc6f57c9e9df9e452b5e02fa78))
+* fixed membership test for `Zonotope`s ([#247](https://github.com/JuliaReach/LazySets.jl/pull/247))
 
 #### Minor changes
 * `Line` became a `LazySet` type ([#233](https://github.com/JuliaReach/LazySets.jl/pull/233))
