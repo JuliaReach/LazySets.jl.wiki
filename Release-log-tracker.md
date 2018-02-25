@@ -21,3 +21,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Minor changes
 * `Line` became a `LazySet` type ([#233](https://github.com/JuliaReach/LazySets.jl/pull/233))
 * better error message for support vector of empty `HPolytope` ([#252](https://github.com/JuliaReach/LazySets.jl/pull/252))
+* more consistent array types ([#236](https://github.com/JuliaReach/LazySets.jl/pull/236))
