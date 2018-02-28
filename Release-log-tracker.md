@@ -9,6 +9,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added conversion between some set types ([#225](https://github.com/JuliaReach/LazySets.jl/pull/225), [#227](https://github.com/JuliaReach/LazySets.jl/pull/227))
 * added `PolynomialZonotope` ([#184](https://github.com/JuliaReach/LazySets.jl/pull/184))
 * added a convex hull of zonotopes `overapproximate` method into a zonotope ([#229](https://github.com/JuliaReach/LazySets.jl/pull/229))
+* added `LineSegment` ([#231](https://github.com/JuliaReach/LazySets.jl/pull/231))
 
 #### Bug fixes
 * fixed scalar multiplication of `LinearMap` ([#204](https://github.com/JuliaReach/LazySets.jl/pull/204))
@@ -17,7 +18,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * fixed membership test for `Zonotope`s ([#247](https://github.com/JuliaReach/LazySets.jl/pull/247))
 * fixed `singleton_list` function ([#252](https://github.com/JuliaReach/LazySets.jl/pull/252))
 * fixed containment of `CartesianProductArray` ([#252](https://github.com/JuliaReach/LazySets.jl/pull/252))
-* fixed assertion error in iterative refinement [#260](https://github.com/JuliaReach/LazySets.jl/pull/260)
+* fixed assertion error in iterative refinement ([#260](https://github.com/JuliaReach/LazySets.jl/pull/260))
 
 #### Minor changes
 * `Line` became a `LazySet` type ([#233](https://github.com/JuliaReach/LazySets.jl/pull/233))
