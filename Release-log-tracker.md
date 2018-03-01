@@ -10,6 +10,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added `PolynomialZonotope` ([#184](https://github.com/JuliaReach/LazySets.jl/pull/184)), then moved to [PolynomialZonotopes.jl](https://github.com/JuliaReach/PolynomialZonotopes.jl)
 * added a convex hull of zonotopes `overapproximate` method into a zonotope ([#229](https://github.com/JuliaReach/LazySets.jl/pull/229))
 * added `LineSegment` ([#231](https://github.com/JuliaReach/LazySets.jl/pull/231))
+* generalized decomposition into arbitrary block structures ([#259](https://github.com/JuliaReach/LazySets.jl/pull/259))
 
 #### Bug fixes
 * fixed scalar multiplication of `LinearMap` ([#204](https://github.com/JuliaReach/LazySets.jl/pull/204))
@@ -23,4 +24,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Minor changes
 * `Line` became a `LazySet` type ([#233](https://github.com/JuliaReach/LazySets.jl/pull/233))
 * better error message for support vector of empty `HPolytope` ([#252](https://github.com/JuliaReach/LazySets.jl/pull/252))
-* more consistent array set types ([#236](https://github.com/JuliaReach/LazySets.jl/pull/236))
+* more consistent array set types ([#236](https://github.com/JuliaReach/LazySets.jl/pull/236), [#268](https://github.com/JuliaReach/LazySets.jl/pull/268))
