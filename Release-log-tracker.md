@@ -20,6 +20,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * fixed `singleton_list` function ([#252](https://github.com/JuliaReach/LazySets.jl/pull/252))
 * fixed containment of `CartesianProductArray` ([#252](https://github.com/JuliaReach/LazySets.jl/pull/252))
 * fixed assertion error in iterative refinement ([#260](https://github.com/JuliaReach/LazySets.jl/pull/260))
+* fixed plot recipes for polytopes ([#276](https://github.com/JuliaReach/LazySets.jl/pull/276))
 
 #### Minor changes
 * `Line` became a `LazySet` type ([#233](https://github.com/JuliaReach/LazySets.jl/pull/233))
