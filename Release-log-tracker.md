@@ -10,7 +10,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added `PolynomialZonotope` ([#184](https://github.com/JuliaReach/LazySets.jl/pull/184)), then moved to [PolynomialZonotopes.jl](https://github.com/JuliaReach/PolynomialZonotopes.jl)
 * added a convex hull of zonotopes `overapproximate` method into a zonotope ([#229](https://github.com/JuliaReach/LazySets.jl/pull/229))
 * added `LineSegment` ([#231](https://github.com/JuliaReach/LazySets.jl/pull/231))
-* generalized decomposition into arbitrary block structures ([#259](https://github.com/JuliaReach/LazySets.jl/pull/259))
+* generalized decomposition into arbitrary block structures ([#259](https://github.com/JuliaReach/LazySets.jl/pull/259), [#282](https://github.com/JuliaReach/LazySets.jl/pull/282))
 * added `Interval` ([#277](https://github.com/JuliaReach/LazySets.jl/pull/277))
 
 #### Bug fixes
