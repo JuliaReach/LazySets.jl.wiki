@@ -27,4 +27,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * `Line` became a `LazySet` type ([#233](https://github.com/JuliaReach/LazySets.jl/pull/233))
 * better error message for support vector of empty `HPolytope` ([#252](https://github.com/JuliaReach/LazySets.jl/pull/252))
 * more consistent array set types ([#236](https://github.com/JuliaReach/LazySets.jl/pull/236), [#268](https://github.com/JuliaReach/LazySets.jl/pull/268))
-* `overapproximate(S)` now returns a `Hyperrectangle` ([#271](https://github.com/JuliaReach/LazySets.jl/pull/271))
+* `overapproximate(S)` now returns an n-dimensional `Hyperrectangle` ([#271](https://github.com/JuliaReach/LazySets.jl/pull/271), [#289](https://github.com/JuliaReach/LazySets.jl/pull/289))
