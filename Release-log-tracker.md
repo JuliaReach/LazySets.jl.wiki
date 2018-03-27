@@ -29,3 +29,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * better error message for support vector of empty `HPolytope` ([#252](https://github.com/JuliaReach/LazySets.jl/pull/252))
 * more consistent array set types ([#236](https://github.com/JuliaReach/LazySets.jl/pull/236), [#268](https://github.com/JuliaReach/LazySets.jl/pull/268))
 * `overapproximate(S)` now returns an n-dimensional `Hyperrectangle` ([#271](https://github.com/JuliaReach/LazySets.jl/pull/271), [#289](https://github.com/JuliaReach/LazySets.jl/pull/289))
+* changed output type of `ExponentialMap`'s `get_rows`/`get_columns` to dense matrices ([#304](https://github.com/JuliaReach/LazySets.jl/pull/304))
