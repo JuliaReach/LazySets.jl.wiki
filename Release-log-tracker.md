@@ -11,7 +11,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added a convex hull of zonotopes `overapproximate` method into a zonotope ([#229](https://github.com/JuliaReach/LazySets.jl/pull/229))
 * added `LineSegment` ([#231](https://github.com/JuliaReach/LazySets.jl/pull/231))
 * generalized decomposition into arbitrary block structures ([#259](https://github.com/JuliaReach/LazySets.jl/pull/259), [#282](https://github.com/JuliaReach/LazySets.jl/pull/282))
-* added `Interval` ([#277](https://github.com/JuliaReach/LazySets.jl/pull/277))
+* added `Interval` ([#277](https://github.com/JuliaReach/LazySets.jl/pull/277), [#316](https://github.com/JuliaReach/LazySets.jl/pull/316))
 
 #### Bug fixes
 * fixed scalar multiplication of `LinearMap` ([#204](https://github.com/JuliaReach/LazySets.jl/pull/204))
@@ -30,3 +30,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * more consistent array set types ([#236](https://github.com/JuliaReach/LazySets.jl/pull/236), [#268](https://github.com/JuliaReach/LazySets.jl/pull/268))
 * `overapproximate(S)` now returns an n-dimensional `Hyperrectangle` ([#271](https://github.com/JuliaReach/LazySets.jl/pull/271), [#289](https://github.com/JuliaReach/LazySets.jl/pull/289))
 * changed output type of `ExponentialMap`'s `get_rows`/`get_columns` to dense matrices ([#304](https://github.com/JuliaReach/LazySets.jl/pull/304))
+* revised `SparseMatrixExp` ([#307](https://github.com/JuliaReach/LazySets.jl/pull/307), [#309](https://github.com/JuliaReach/LazySets.jl/pull/309), [#312](https://github.com/JuliaReach/LazySets.jl/pull/312), [#313](https://github.com/JuliaReach/LazySets.jl/pull/313))
