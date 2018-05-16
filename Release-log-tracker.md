@@ -12,5 +12,5 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 * made overapproximate with the same type for any `LazySet` a no-op ([#328](https://github.com/JuliaReach/LazySets.jl/pull/328))
 
-* updated the installation note, since `LazySet` is now registered in [METADATA](https://github.com/JuliaLang/METADATA.jl), the repository of registered Julia packages ([#327](https://github.com/JuliaReach/LazySets.jl/pull/327))
+* updated the installation note, since `LazySets` is now registered in [METADATA](https://github.com/JuliaLang/METADATA.jl), the repository of registered Julia packages ([#327](https://github.com/JuliaReach/LazySets.jl/pull/327))
 
