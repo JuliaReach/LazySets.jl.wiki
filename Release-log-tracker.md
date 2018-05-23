@@ -3,6 +3,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Features
 
 * added an interface to define template directions ([#330](https://github.com/JuliaReach/LazySets.jl/pull/330), [#334](https://github.com/JuliaReach/LazySets.jl/pull/334))
+* added a caching lazy Minkowski sum type ([#349](https://github.com/JuliaReach/LazySets.jl/pull/349))
 
 #### Bug fixes
 
