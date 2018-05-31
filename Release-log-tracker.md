@@ -1,8 +1,7 @@
 Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
-
-* 
+* added benchmarking capabilities ([#356](https://github.com/JuliaReach/LazySets.jl/pull/356))
 
 #### Bug fixes
 
