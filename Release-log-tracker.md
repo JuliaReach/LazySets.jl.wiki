@@ -9,4 +9,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Minor changes
 
-* 
+* fixed Julia v0.7 deprecations for linear algebra ([#358](https://github.com/JuliaReach/LazySets.jl/pull/358))
