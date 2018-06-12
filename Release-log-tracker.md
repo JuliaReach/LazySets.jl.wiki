@@ -5,7 +5,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Bug fixes
 
-* fixed performance regression in LinearMap ([#205](https://github.com/JuliaReach/LazySets.jl/pull/205))
+* fixed performance regression in `LinearMap` ([#205](https://github.com/JuliaReach/LazySets.jl/pull/205))
+* fixed caching issue in `CacheMinkowskiSum` ([#367](https://github.com/JuliaReach/LazySets.jl/pull/367))
 
 #### Minor changes
 
