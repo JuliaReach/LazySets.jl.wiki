@@ -2,6 +2,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
 * added benchmarking capabilities ([#356](https://github.com/JuliaReach/LazySets.jl/pull/356))
+* adde `an_element` function for `LinearMap` ([#254](https://github.com/JuliaReach/LazySets.jl/pull/374))
 
 #### Bug fixes
 
