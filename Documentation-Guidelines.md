@@ -223,6 +223,8 @@ abstract type AbstractHPolygon{N<:Real} <: AbstractPolygon{N} end
 
 - By convention we use the full `function f() ... end` instead of `f() = ` one-liners. However the short form is preferable in constructors and aliases such as `×(X::LazySet, Y::LazySet) = CartesianProduct(X, Y)`.
 
+- To indicate helper functions that are not part of the API, you can use a leading underscore for the function name, as in `_myfun`.
+
 ## Writing doctests <a name="Writing-doctests"></a>
 
 Using [Documenter.jl](https://juliadocs.github.io/Documenter.jl/stable/), docstring examples can be incorporated to the doctesting framework using the `jldoctest` environment, see the [Doctests](https://juliadocs.github.io/Documenter.jl/stable/man/doctests/#Doctests-1) section of the documentation.
