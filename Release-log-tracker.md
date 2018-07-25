@@ -4,6 +4,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added benchmarking capabilities ([#356](https://github.com/JuliaReach/LazySets.jl/pull/356))
 * added `an_element` function for `LinearMap` ([#374](https://github.com/JuliaReach/LazySets.jl/pull/374))
 * added concrete `linear_map` functions for polytopes and singletons ([#373](https://github.com/JuliaReach/LazySets.jl/pull/373))
+* added lazy `IntersectionArray` type ([#390](https://github.com/JuliaReach/LazySets.jl/pull/390))
 
 #### Bug fixes
 
