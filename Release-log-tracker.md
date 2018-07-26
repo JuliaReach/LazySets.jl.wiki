@@ -6,6 +6,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added concrete `linear_map` functions for polytopes and singletons ([#373](https://github.com/JuliaReach/LazySets.jl/pull/373))
 * added lazy `IntersectionArray` type ([#390](https://github.com/JuliaReach/LazySets.jl/pull/390))
 * added functions to convert into `HPolygon` from `VPolygon`, `AbstractSingleton`, and `LineSegment` ([#376](https://github.com/JuliaReach/LazySets.jl/pull/376))
+* added concrete intersection of two hyperrectangles ([#399](https://github.com/JuliaReach/LazySets.jl/pull/399))
 
 #### Bug fixes
 
