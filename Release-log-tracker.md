@@ -13,6 +13,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * fixed performance regression in `LinearMap` ([#205](https://github.com/JuliaReach/LazySets.jl/pull/205))
 * fixed caching issue in `CacheMinkowskiSum` ([#367](https://github.com/JuliaReach/LazySets.jl/pull/367))
 * fixed crash when printin error message in `VPolygon` ([#393](https://github.com/JuliaReach/LazySets.jl/pull/393))
+* fixed change of numeric type in `LinearMap` of `ZeroSet` ([#413](https://github.com/JuliaReach/LazySets.jl/pull/413))
 
 #### Minor changes
 
