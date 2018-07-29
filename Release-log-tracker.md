@@ -20,3 +20,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * fixed Julia v0.7 deprecations for linear algebra ([#358](https://github.com/JuliaReach/LazySets.jl/pull/358), [#404](https://github.com/JuliaReach/LazySets.jl/pull/404))
 * fixed inconcistency in `VPolygon` (renamed `vertices_list` field to `vertices`) ([#385](https://github.com/JuliaReach/LazySets.jl/pull/385))
 * replaced explicit error checks for function inputs by `@assert` ([#392](https://github.com/JuliaReach/LazySets.jl/pull/392))
+* added fixed version numbers for package in REQUIRE ([#418](https://github.com/JuliaReach/LazySets.jl/pull/418))
