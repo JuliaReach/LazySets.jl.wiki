@@ -15,6 +15,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * fixed crash when printin error message in `VPolygon` ([#393](https://github.com/JuliaReach/LazySets.jl/pull/393))
 * fixed change of numeric type in `LinearMap` of `ZeroSet` ([#413](https://github.com/JuliaReach/LazySets.jl/pull/413))
 * fixed `vertices_list` of `HPolytope` ([#425](https://github.com/JuliaReach/LazySets.jl/pull/425))
+* fixed `intersect` to fall back to `Intersection` only for `LazySet` types ([#429](https://github.com/JuliaReach/LazySets.jl/pull/429))
+
 #### Minor changes
 
 * fixed Julia v0.7 deprecations for linear algebra ([#358](https://github.com/JuliaReach/LazySets.jl/pull/358), [#404](https://github.com/JuliaReach/LazySets.jl/pull/404))
