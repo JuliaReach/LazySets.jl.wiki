@@ -23,3 +23,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * fixed inconsistency in `VPolygon` (renamed `vertices_list` field to `vertices`) ([#385](https://github.com/JuliaReach/LazySets.jl/pull/385))
 * replaced explicit error checks for function inputs by `@assert` ([#392](https://github.com/JuliaReach/LazySets.jl/pull/392))
 * added fixed version numbers for package in REQUIRE ([#418](https://github.com/JuliaReach/LazySets.jl/pull/418))
+* changed numeric type of `Ellipsoid` to `AbstractFloat` ([#434](https://github.com/JuliaReach/LazySets.jl/pull/434))
