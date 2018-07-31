@@ -16,6 +16,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * fixed change of numeric type in `LinearMap` of `ZeroSet` ([#413](https://github.com/JuliaReach/LazySets.jl/pull/413))
 * fixed `vertices_list` of `HPolytope` ([#425](https://github.com/JuliaReach/LazySets.jl/pull/425))
 * fixed `intersect` to fall back to `Intersection` only for `LazySet` types ([#429](https://github.com/JuliaReach/LazySets.jl/pull/429))
+* fixed `SymmetricIntervalHull`'s `radius_hyperrectangle` function ([#421](https://github.com/JuliaReach/LazySets.jl/pull/421))
 
 #### Minor changes
 
