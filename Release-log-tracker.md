@@ -7,3 +7,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Minor changes
 * renamed `is_subset` to `⊆` ([#457](https://github.com/JuliaReach/LazySets.jl/pull/457))
 * made `LineSegment` a subtype of `AbstractPointSymmetricPolytope` ([#448](https://github.com/JuliaReach/LazySets.jl/pull/448))
+* made `VPolytope`'s constructor from a `VPolygon` copy the vertices (instead of sharing) ([#464](https://github.com/JuliaReach/LazySets.jl/pull/464))
