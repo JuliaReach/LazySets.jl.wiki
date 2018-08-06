@@ -4,6 +4,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added binary search option to `addconstraint!` and `σ` of `HPolygon`/`HPolygonOpt` ([#379](https://github.com/JuliaReach/LazySets.jl/pull/379))
 
 #### Bug fixes
+* fixed membership check of `ExponentialMap` ([#485](https://github.com/JuliaReach/LazySets.jl/pull/485))
 
 #### Minor changes
 * renamed `is_subset` to `⊆` ([#457](https://github.com/JuliaReach/LazySets.jl/pull/457))
