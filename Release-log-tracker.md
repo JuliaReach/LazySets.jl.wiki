@@ -1,6 +1,7 @@
 Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
+* added binary search option to `addconstraint!` and `σ` of `HPolygon`/`HPolygonOpt` ([#379](https://github.com/JuliaReach/LazySets.jl/pull/379))
 
 #### Bug fixes
 
@@ -9,4 +10,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * made `LineSegment` a subtype of `AbstractPointSymmetricPolytope` ([#448](https://github.com/JuliaReach/LazySets.jl/pull/448))
 * made `VPolytope`'s constructor from a `VPolygon` copy the vertices (instead of sharing) ([#464](https://github.com/JuliaReach/LazySets.jl/pull/464))
 * reordered and added type parameters of `LinearMap` ([#472](https://github.com/JuliaReach/LazySets.jl/pull/472))
-* unified interface of function `σ` (support vector), particularly by requiring the same numeric type for direction and set ([#478](https://github.com/JuliaReach/LazySets.jl/pull/478))
+* unified signature of `σ`, particularly by requiring the same numeric type for direction and set ([#478](https://github.com/JuliaReach/LazySets.jl/pull/478))
