@@ -1,5 +1,8 @@
 Here we collect the new features, bug fixes, etc. for the next release.
 
+#### Announcements
+* We added support for the new Julia version (v0.7/v1). The previous Julia version (v0.6) is still supported.
+
 #### Features
 * added binary search option to `addconstraint!` and `σ` of `HPolygon`/`HPolygonOpt` ([#379](https://github.com/JuliaReach/LazySets.jl/pull/379))
 
