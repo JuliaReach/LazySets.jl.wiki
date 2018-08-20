@@ -5,6 +5,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Bug fixes
 * fixed membership check of `ExponentialMap` ([#485](https://github.com/JuliaReach/LazySets.jl/pull/485))
+* fixed inconsistent index caching of `HPolygonOpt` ([#553](https://github.com/JuliaReach/LazySets.jl/pull/553))
 
 #### Minor changes
 * renamed `is_subset` to `⊆` ([#457](https://github.com/JuliaReach/LazySets.jl/pull/457))
