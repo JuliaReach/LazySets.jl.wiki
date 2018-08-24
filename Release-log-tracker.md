@@ -10,4 +10,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * 
 
 #### Minor changes
-* placeholder ([#000](https://github.com/JuliaReach/LazySets.jl/pull/000))
+* renamed interfaces `AbstractPointSymmetric` and -`Polytope` to `AbstractCentrallySymmetric` and -`Polytope` ([#588](https://github.com/JuliaReach/LazySets.jl/pull/588))
