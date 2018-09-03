@@ -13,3 +13,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * renamed interfaces `AbstractPointSymmetric` and -`Polytope` to `AbstractCentrallySymmetric` and -`Polytope` ([#588](https://github.com/JuliaReach/LazySets.jl/pull/588))
 * Improved norm for hyperrectangular sets ([#592](https://github.com/JuliaReach/LazySets.jl/pull/592))
 * Faster vertices_list implementation for centrally symmetric polytopes with radius 0 ([#590](https://github.com/JuliaReach/LazySets.jl/pull/590))
+* revised plotting of polytopic set types (enabled plotting of 2D `VPolytope`s without loading `Polyhedra.jl`; always plot the exact polytope by default (instead of a box approximation)) ([#602](https://github.com/JuliaReach/LazySets.jl/pull/602))
