@@ -4,7 +4,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * 
 
 #### Features
-* 
+* added `tohrep`/`tovrep` for `HPolytope`/`VPolytope` (also fixes `σ` for `VPolytope`) ([#603](https://github.com/JuliaReach/LazySets.jl/pull/603))
 
 #### Bug fixes
 * renamed `intersect` to `intersection ` for `HPolytope`/`VPolytope` (to be consistent with other concrete intersections) ([#596](https://github.com/JuliaReach/LazySets.jl/pull/596))
