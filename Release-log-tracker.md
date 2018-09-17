@@ -7,6 +7,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added `tohrep`/`tovrep` for `HPolytope`/`VPolytope` (also fixes `σ` for `VPolytope`) ([#603](https://github.com/JuliaReach/LazySets.jl/pull/603))
 * added `==` comparison between set types ([#604](https://github.com/JuliaReach/LazySets.jl/pull/604))
 * added conversion from an `AbstractHyperrectangle` to a polygon or a polytope in constraint representation ([#615](https://github.com/JuliaReach/LazySets.jl/pull/615))
+* added `low` and `high` methods for all `AbstractHyperrectangle` types ([#618](https://github.com/JuliaReach/LazySets.jl/pull/618))
 
 #### Bug fixes
 * renamed `intersect` to `intersection ` for `HPolytope`/`VPolytope` (to be consistent with other concrete intersections) ([#596](https://github.com/JuliaReach/LazySets.jl/pull/596))
