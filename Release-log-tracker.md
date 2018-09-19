@@ -10,6 +10,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added `low` and `high` methods for all `AbstractHyperrectangle` types ([#618](https://github.com/JuliaReach/LazySets.jl/pull/618))
 * added emptiness check for `HPolytope`s/`VPolytope`s and their intersection ([#624](https://github.com/JuliaReach/LazySets.jl/pull/624))
 * added a function to control the backend for `Polyhedra`-related operations (default for `Rational` numeric types: `:exact`) ([#625](https://github.com/JuliaReach/LazySets.jl/pull/625))
+* added concrete `intersection` for `HPolytope` and `VPolytope` ([#633](https://github.com/JuliaReach/LazySets.jl/pull/633))
 
 #### Bug fixes
 * renamed `intersect` to `intersection ` for `HPolytope`/`VPolytope` (to be consistent with other concrete intersections) ([#596](https://github.com/JuliaReach/LazySets.jl/pull/596))
