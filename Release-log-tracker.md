@@ -22,3 +22,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * Faster vertices_list implementation for centrally symmetric polytopes with radius 0 ([#590](https://github.com/JuliaReach/LazySets.jl/pull/590))
 * revised plotting of polytopic set types (enabled plotting of 2D `VPolytope`s without loading `Polyhedra.jl`; always plot the exact polytope by default (instead of a box approximation)) ([#602](https://github.com/JuliaReach/LazySets.jl/pull/602))
 * removed dependencies `Plots.jl` and `GR.jl` ([#648](https://github.com/JuliaReach/LazySets.jl/pull/648))
+* added aliases `CompactSet` and `NonCompactSet` ([#649](https://github.com/JuliaReach/LazySets.jl/pull/649))
