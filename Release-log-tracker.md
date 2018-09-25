@@ -14,6 +14,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added concrete `intersection` for polytopic sets (relying on `Polyhedra.jl`) ([#646](https://github.com/JuliaReach/LazySets.jl/pull/646))
 * added empty intersection check for compact set with `Hyperplane` ([#650](https://github.com/JuliaReach/LazySets.jl/pull/650))
 * added concrete `intersection` for `HPolygons` ([#651](https://github.com/JuliaReach/LazySets.jl/pull/651))
+* added many `convert` methods for polytopes ([#636](https://github.com/JuliaReach/LazySets.jl/pull/636))
 
 #### Bug fixes
 * renamed `intersect` to `intersection ` for `HPolytope`/`VPolytope` (to be consistent with other concrete intersections) ([#596](https://github.com/JuliaReach/LazySets.jl/pull/596))
@@ -26,3 +27,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * removed dependencies `Plots.jl` and `GR.jl` ([#648](https://github.com/JuliaReach/LazySets.jl/pull/648))
 * added aliases `CompactSet` and `NonCompactSet` ([#649](https://github.com/JuliaReach/LazySets.jl/pull/649))
 * added alias `isdisjoint` for `is_intersection_empty` ([#655](https://github.com/JuliaReach/LazySets.jl/pull/655))
+* `linear_map` tries to preserve the input type for polytopes ([#636](https://github.com/JuliaReach/LazySets.jl/pull/636))
