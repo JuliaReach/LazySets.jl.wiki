@@ -18,6 +18,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Bug fixes
 * renamed `intersect` to `intersection ` for `HPolytope`/`VPolytope` (to be consistent with other concrete intersections) ([#596](https://github.com/JuliaReach/LazySets.jl/pull/596))
+* fixed support for Julia v1.0 ([#668](https://github.com/JuliaReach/LazySets.jl/pull/668))
 
 #### Minor changes
 * renamed interfaces `AbstractPointSymmetric` and -`Polytope` to `AbstractCentrallySymmetric` and -`Polytope` ([#588](https://github.com/JuliaReach/LazySets.jl/pull/588))
