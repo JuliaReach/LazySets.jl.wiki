@@ -7,6 +7,7 @@
     - [Documenting types](#Documenting-types)
 - [More guidelines](#More-guidelines)
 - [Writing doctests](#Writing-doctests)
+- [Adding entries to the online documentation](#Adding-documentation)
 
 ## Generating the documentation <a name="Generating-the-documentation"></a> 
 
@@ -245,3 +246,56 @@ end
 - If you use several lines in REPL mode (`julia> ...`), you will have to include empty lines between the commands. Otherwise the variables from the previous commands are not available below.
 
 - The doctests currently take a long time (~1min) because they generate some plots using `Plots.jl`. There is a line `doctest = true` in `make.jl` which you can set to `false` to allow building the documentation but skipping the doctests.
+
+## Adding entries to the online documentation <a name="Adding-documentation"></a> 
+
+To add a function or a type in the online documentation, put the function's signature or type in a `@docs` block on the appropriate markdown (`.md`) file of the `/docs/src` folder.
+
+For example, let the function
+
+```julia
+function dim(P::AbstractPolygon)::Int
+   ...
+end
+```
+
+It is added in the documentation of the `AbstractPolygon` interface, `/docs/src/lib/interfaces.md`, in the following way:
+
+```julia
+@docs
+...
+dim(P::AbstractPolygon)
+```
+
+Note that output type annotations is not needed. Also the variable's name is not needed and one could equally have written `dim(::AbstractPolygon)`.
+
+In some cases, the function to be added contains an optional input. In those cases only the required arguments are needed. For instance, let:
+
+```julia
+    linear_map(M::AbstractMatrix, P::AbstractPolygon{N};
+               output_type::Type{<:LazySet}=typeof(P)) where {N}
+```
+
+This function can be documented in a `@docs` block as:
+
+```julia
+linear_map(::AbstractMatrix, P::AbstractPolygon{N}) where N
+```
+
+In cases when there is no function overload, it is sufficient to write the function's name. For example, the function with signature
+
+```julia
+function convex_hull!(points::Vector{S};
+                      algorithm::String="monotone_chain"
+                     )::Vector{S} where {N<:Real, S<:AbstractVector{N}}
+...
+end
+```
+
+Is documented in `/docs/src/lib/operations.md` as:
+
+```julia
+@docs
+...
+convex_hull!
+```
