@@ -32,3 +32,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added aliases `CompactSet` and `NonCompactSet` ([#649](https://github.com/JuliaReach/LazySets.jl/pull/649))
 * added alias `isdisjoint` for `is_intersection_empty` ([#655](https://github.com/JuliaReach/LazySets.jl/pull/655))
 * `linear_map` tries to preserve the input type for polytopes ([#636](https://github.com/JuliaReach/LazySets.jl/pull/636))
+* made `Interval` an `AbstractHyperrectangle` ([#687](https://github.com/JuliaReach/LazySets.jl/pull/687))
