@@ -17,6 +17,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added many `convert` methods for polytopes ([#636](https://github.com/JuliaReach/LazySets.jl/pull/636))
 * added `vertices_list` for `CartesianProduct`(`Array`), `LinearMap`, and `ExponentialMap` ([#670](https://github.com/JuliaReach/LazySets.jl/pull/670))
 * added lazy intersection (support function only) for a compact set with a `HalfSpace` and `Hyperplane` ([#677](https://github.com/JuliaReach/LazySets.jl/pull/677), [#685](https://github.com/JuliaReach/LazySets.jl/pull/685))
+* added approximate lazy intersection (support function only) for a compact set with a polytope ([#688](https://github.com/JuliaReach/LazySets.jl/pull/688))
 
 #### Bug fixes
 * renamed `intersect` to `intersection ` for `HPolytope`/`VPolytope` (to be consistent with other concrete intersections) ([#596](https://github.com/JuliaReach/LazySets.jl/pull/596))
