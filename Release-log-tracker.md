@@ -25,6 +25,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * fixed `vertices_list` for `Zonotope`s in non-2D dimensions ([#673](https://github.com/JuliaReach/LazySets.jl/pull/673))
 
 #### Minor changes
+
 * renamed interfaces `AbstractPointSymmetric` and -`Polytope` to `AbstractCentrallySymmetric` and -`Polytope` ([#588](https://github.com/JuliaReach/LazySets.jl/pull/588))
 * Improved norm for hyperrectangular sets ([#592](https://github.com/JuliaReach/LazySets.jl/pull/592))
 * Faster vertices_list implementation for centrally symmetric polytopes with radius 0 ([#590](https://github.com/JuliaReach/LazySets.jl/pull/590))
@@ -34,3 +35,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added alias `isdisjoint` for `is_intersection_empty` ([#655](https://github.com/JuliaReach/LazySets.jl/pull/655))
 * `linear_map` tries to preserve the input type for polytopes ([#636](https://github.com/JuliaReach/LazySets.jl/pull/636))
 * made `Interval` an `AbstractHyperrectangle` ([#687](https://github.com/JuliaReach/LazySets.jl/pull/687))
+* added boundedness check for support vector of polytope ([#711](https://github.com/JuliaReach/LazySets.jl/pull/711))
