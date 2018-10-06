@@ -19,7 +19,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added lazy intersection (support function only) for a compact set with a `HalfSpace` and `Hyperplane` ([#677](https://github.com/JuliaReach/LazySets.jl/pull/677), [#685](https://github.com/JuliaReach/LazySets.jl/pull/685), [#694](https://github.com/JuliaReach/LazySets.jl/pull/694))
 * added approximate lazy intersection (support function only) for a compact set with a polytope ([#688](https://github.com/JuliaReach/LazySets.jl/pull/688))
 * added support function for most lazy operations ([#716](https://github.com/JuliaReach/LazySets.jl/pull/716), [#717](https://github.com/JuliaReach/LazySets.jl/pull/717), [#719](https://github.com/JuliaReach/LazySets.jl/pull/719))
-* added support function that overapproximates ([#721](https://github.com/JuliaReach/LazySets.jl/pull/721))
+* added overestimating support function ([#721](https://github.com/JuliaReach/LazySets.jl/pull/721))
+* added conservative emptiness check option for `Intersection` ([#723](https://github.com/JuliaReach/LazySets.jl/pull/723))
 
 #### Bug fixes
 * renamed `intersect` to `intersection ` for `HPolytope`/`VPolytope` (to be consistent with other concrete intersections) ([#596](https://github.com/JuliaReach/LazySets.jl/pull/596))
