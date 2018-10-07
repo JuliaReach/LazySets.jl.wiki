@@ -40,3 +40,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * `linear_map` tries to preserve the input type for polytopes ([#636](https://github.com/JuliaReach/LazySets.jl/pull/636))
 * made `Interval` an `AbstractHyperrectangle` ([#687](https://github.com/JuliaReach/LazySets.jl/pull/687))
 * added boundedness check for support vector of polytope ([#711](https://github.com/JuliaReach/LazySets.jl/pull/711))
+* added `constraints_list` to `AbstractPolytope` interface ([#734](https://github.com/JuliaReach/LazySets.jl/pull/734))
