@@ -23,6 +23,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added conservative emptiness check option for `Intersection` ([#723](https://github.com/JuliaReach/LazySets.jl/pull/723))
 * added `constraints_list` methods for `VPolygon`/`VPolytope` ([#726](https://github.com/JuliaReach/LazySets.jl/pull/726)), `LineSegment` ([#728](https://github.com/JuliaReach/LazySets.jl/pull/728)), `Zonotope` ([#732](https://github.com/JuliaReach/LazySets.jl/pull/732)), and `Ball1` ([#735](https://github.com/JuliaReach/LazySets.jl/pull/735))
 * added `upper_bound` argument to overapproximation methods ([#740](https://github.com/JuliaReach/LazySets.jl/pull/740))
+* added `isempty` method for `EmptySet` ([#741](https://github.com/JuliaReach/LazySets.jl/pull/741))
 
 #### Bug fixes
 * renamed `intersect` to `intersection ` for `HPolytope`/`VPolytope` (to be consistent with other concrete intersections) ([#596](https://github.com/JuliaReach/LazySets.jl/pull/596))
