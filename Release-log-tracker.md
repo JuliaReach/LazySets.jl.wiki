@@ -29,6 +29,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * renamed `intersect` to `intersection ` for `HPolytope`/`VPolytope` (to be consistent with other concrete intersections) ([#596](https://github.com/JuliaReach/LazySets.jl/pull/596))
 * fixed support for Julia v1.0 ([#668](https://github.com/JuliaReach/LazySets.jl/pull/668))
 * fixed `vertices_list` for `Zonotope`s in non-2D dimensions ([#673](https://github.com/JuliaReach/LazySets.jl/pull/673))
+* fixed support vector for `HalfSpace` ([#748](https://github.com/JuliaReach/LazySets.jl/pull/748))
 
 #### Minor changes
 
