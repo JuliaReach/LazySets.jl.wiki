@@ -44,3 +44,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * made `Interval` an `AbstractHyperrectangle` ([#687](https://github.com/JuliaReach/LazySets.jl/pull/687))
 * added boundedness check for support vector of polytope ([#711](https://github.com/JuliaReach/LazySets.jl/pull/711))
 * added `constraints_list` to `AbstractPolytope` interface ([#734](https://github.com/JuliaReach/LazySets.jl/pull/734))
+* support vector for empty `HPolytope` now raises an error message ([#752](https://github.com/JuliaReach/LazySets.jl/pull/752))
