@@ -43,3 +43,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added boundedness check for support vector of polytope ([#711](https://github.com/JuliaReach/LazySets.jl/pull/711))
 * added `constraints_list` to `AbstractPolytope` interface ([#734](https://github.com/JuliaReach/LazySets.jl/pull/734))
 * support vector for empty `HPolytope` now raises an error message ([#752](https://github.com/JuliaReach/LazySets.jl/pull/752))
+* added a cache to `Intersection`; now emptiness is determined only once ([#796](https://github.com/JuliaReach/LazySets.jl/pull/796))
