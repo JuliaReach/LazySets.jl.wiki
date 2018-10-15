@@ -22,6 +22,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added `isempty` method for `EmptySet` ([#741](https://github.com/JuliaReach/LazySets.jl/pull/741))
 * added `constrained_dimensions` method for unbounded sets ([#760](https://github.com/JuliaReach/LazySets.jl/pull/760))
 * added `HPolyhedron` set type ([#767](https://github.com/JuliaReach/LazySets.jl/pull/767))
+* added `swap` method for `Intersection ([#819](https://github.com/JuliaReach/LazySets.jl/pull/819))
 
 #### Bug fixes
 * renamed `intersect` to `intersection ` for `HPolytope`/`VPolytope` (to be consistent with other concrete intersections) ([#596](https://github.com/JuliaReach/LazySets.jl/pull/596))
