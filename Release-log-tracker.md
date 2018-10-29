@@ -22,13 +22,15 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added `isempty` method for `EmptySet` ([#741](https://github.com/JuliaReach/LazySets.jl/pull/741))
 * added `constrained_dimensions` method for unbounded sets ([#760](https://github.com/JuliaReach/LazySets.jl/pull/760))
 * added `HPolyhedron` set type ([#767](https://github.com/JuliaReach/LazySets.jl/pull/767))
-* added `swap` method for `Intersection ([#819](https://github.com/JuliaReach/LazySets.jl/pull/819))
+* added `swap` method for `Intersection` ([#819](https://github.com/JuliaReach/LazySets.jl/pull/819))
+* added `isempty` methods for most set types  ([#859](https://github.com/JuliaReach/LazySets.jl/pull/859))
 
 #### Bug fixes
 * renamed `intersect` to `intersection ` for `HPolytope`/`VPolytope` (to be consistent with other concrete intersections) ([#596](https://github.com/JuliaReach/LazySets.jl/pull/596))
 * fixed support for Julia v1.0 ([#668](https://github.com/JuliaReach/LazySets.jl/pull/668))
 * fixed `vertices_list` for `Zonotope`s in non-2D dimensions ([#673](https://github.com/JuliaReach/LazySets.jl/pull/673))
 * fixed support vector for `HalfSpace` ([#748](https://github.com/JuliaReach/LazySets.jl/pull/748))
+* fixed binary method ambiguities ([#857](https://github.com/JuliaReach/LazySets.jl/pull/857), [#860](https://github.com/JuliaReach/LazySets.jl/pull/860))
 
 #### Minor changes
 
@@ -45,3 +47,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added `constraints_list` to `AbstractPolytope` interface ([#734](https://github.com/JuliaReach/LazySets.jl/pull/734))
 * support vector for empty `HPolytope` now raises an error message ([#752](https://github.com/JuliaReach/LazySets.jl/pull/752))
 * added a cache to `Intersection`; now emptiness is determined only once ([#796](https://github.com/JuliaReach/LazySets.jl/pull/796))
+* generalized default `is_intersection_empty` method ([#850](https://github.com/JuliaReach/LazySets.jl/pull/850))
