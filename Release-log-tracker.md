@@ -4,11 +4,13 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
 
-- Add concrete intersection of intervals ([#890](https://github.com/JuliaReach/LazySets.jl/pull/890))
+- added concrete intersection of `Interval`s ([#890](https://github.com/JuliaReach/LazySets.jl/pull/890))
+- added `rand` for creating random sets ([#870](https://github.com/JuliaReach/LazySets.jl/pull/870))
 
 #### Bug fixes
 
-- Fix one and two vertex corner cases of convex hull ([#889](https://github.com/JuliaReach/LazySets.jl/pull/889))
-- Fix radius hyperrectangle of interval ([#866](https://github.com/JuliaReach/LazySets.jl/pull/886))
+- fixed radius hyperrectangle of interval ([#866](https://github.com/JuliaReach/LazySets.jl/pull/886))
+- fixed one and two vertex corner cases of convex hull ([#889](https://github.com/JuliaReach/LazySets.jl/pull/889))
+- fixed concrete intersection of `HPpolygon`s ([#884](https://github.com/JuliaReach/LazySets.jl/pull/884))
 
 #### Minor changes
