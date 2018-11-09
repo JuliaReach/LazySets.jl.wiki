@@ -14,3 +14,5 @@ Here we collect the new features, bug fixes, etc. for the next release.
 - fixed concrete intersection of `HPpolygon`s ([#884](https://github.com/JuliaReach/LazySets.jl/pull/884))
 
 #### Minor changes
+
+- constraints of new `HPolygon`s are now sorted by default ([#896](https://github.com/JuliaReach/LazySets.jl/pull/896))
