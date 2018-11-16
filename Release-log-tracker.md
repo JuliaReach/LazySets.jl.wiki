@@ -12,6 +12,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 - fixed radius hyperrectangle of interval ([#866](https://github.com/JuliaReach/LazySets.jl/pull/886))
 - fixed one and two vertex corner cases of convex hull ([#889](https://github.com/JuliaReach/LazySets.jl/pull/889))
 - fixed concrete intersection of `HPpolygon`s ([#884](https://github.com/JuliaReach/LazySets.jl/pull/884))
+- fixed usage of `isdefined` when importing from different modules ([#910](https://github.com/JuliaReach/LazySets.jl/pull/910))
 
 #### Minor changes
 
