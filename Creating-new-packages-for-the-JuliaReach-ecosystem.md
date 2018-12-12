@@ -4,6 +4,8 @@ To create an empty repository, go to your user name and click on `New`. If you h
 
 ## Creating the Julia package 
 
+An easy way to create an empty package is to use [PkgTemplates](https://github.com/invenia/PkgTemplates.jl). An example is given below:
+
 ```julia
 julia> using PkgTemplates
 
@@ -13,6 +15,11 @@ julia> t = Template(; user="JuliaReach", license="MIT",
 
 julia> generate("MathematicalSets", t)
 ```
+
+Some settings are used in JuliaReach's projects: 
+
+- update the README
+- add the style for docs in `docs/assets/juliareach.css`
 
 ## Integrating the repository with gitter
 
