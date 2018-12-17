@@ -33,3 +33,9 @@ Github uses [Webhooks](https://developer.github.com/webhooks/) to set up GitHub 
 
 4. In the tab "Pick which repositories you want to subscribe to.", select the new created project. *Note.* If the project is hosted under the org, gitter should have been granted write access to it; see [this FAQ](https://gitlab.com/gitlab-org/gitter/webapp/blob/develop/docs/faq.md#what-happens-if-i-rename-something-on-github-org-repo) for details.
 
+## Adding requirements
+
+These are links we have found useful:
+
+- https://julialang.github.io/Pkg.jl/dev/creating-packages/#Test-specific-dependencies-1
+- https://discourse.julialang.org/t/pkg-api-for-getting-uuid-of-another-package/15061/2
