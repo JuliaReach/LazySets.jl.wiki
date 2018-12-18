@@ -11,3 +11,9 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Minor changes
 * added lazy `decompose` method using `LinearMap` ([#935](https://github.com/JuliaReach/LazySets.jl/pull/935))
+* added dimensionality assertions in `convex_hull` ([#945](https://github.com/JuliaReach/LazySets.jl/pull/945
+))
+* remove redundant vertices by default in higher-dimensional convex hull with Polyhedra ([#944](https://github.com/JuliaReach/LazySets.jl/pull/944))
+* update plotting recipes for polytopes ([#937](https://github.com/JuliaReach/LazySets.jl/pull/937))
+
+
