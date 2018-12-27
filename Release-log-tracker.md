@@ -17,5 +17,6 @@ Here we collect the new features, bug fixes, etc. for the next release.
 ))
 * remove redundant vertices by default in higher-dimensional convex hull with Polyhedra ([#944](https://github.com/JuliaReach/LazySets.jl/pull/944))
 * update plotting recipes for polytopes ([#937](https://github.com/JuliaReach/LazySets.jl/pull/937))
+* `low`/`high` for `Interval` is now consistent with corresponding methods for other `AbstractHyperrectangle` set types; use `min`/`max` for the old behavior ([#959](https://github.com/JuliaReach/LazySets.jl/pull/959))
 
 
