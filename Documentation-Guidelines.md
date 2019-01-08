@@ -58,8 +58,8 @@ Below we provide a concrete example:
 
 ```julia
 """
-    monotone_chain!(points::Vector{S}; sort::Bool=true
-                   )::Vector{S} where {S<:AbstractVector{N}} where {N<:Real}
+    monotone_chain!(points::Vector{VN}; sort::Bool=true
+                   )::Vector{VN} where {VN<:AbstractVector{N}} where {N<:Real}
 
 Compute the convex hull of points in the plane using Andrew's monotone chain
 method.
@@ -91,8 +91,8 @@ construct the convex hull of a set of ``n`` points in the plane in
 For further details see
 [Monotone chain](https://en.wikibooks.org/wiki/Algorithm_Implementation/Geometry/Convex_hull/Monotone_chain)
 """
-function monotone_chain!(points::Vector{S}; sort::Bool=true
-                        )::Vector{S} where {S<:AbstractVector{N}} where {N<:Real}
+function monotone_chain!(points::Vector{VN}; sort::Bool=true
+                        )::Vector{VN} where {VN<:AbstractVector{N}} where {N<:Real}
     ...
 end
 ```
@@ -213,18 +213,24 @@ abstract type AbstractHPolygon{N<:Real} <: AbstractPolygon{N} end
 
 ## More guidelines <a name="More-guidelines"></a> 
 
-- When writing error messages, it is preferred to make the first word lowercase.
+- In error messages, make the first word lowercase and do not add a period in the end.
 
-- We try to stay within 80 characters both for code and documentation. For type and function signatures this usually requires line breaks if there are many arguments or they have long names. In this case we write each argument in a new line if it looks better. If the offending line is a string, you can divide it into smaller chunks with `*`, as in:
+- Try to stay within 80 characters both for code and documentation. For type and function signatures this usually requires line breaks if there are many arguments or they have long names. In this case we write each argument in a new line if it looks better. If the offending line is a string, you can divide it into smaller chunks with `*`, as in:
 
 ```julia
     @assert dim(P) == size(M, 2) "a linear map of size $(size(M)) cannot be " *
                                  "applied to a set of dimension $(dim(P))"
 ```
 
-- By convention we use the full `function f() ... end` instead of `f() = ` one-liners. However the short form is preferable in constructors and aliases such as `×(X::LazySet, Y::LazySet) = CartesianProduct(X, Y)`.
+- Use the full `function f() ... end` instead of `f() = ...`. However, the short form is preferable in constructors and aliases such as `×(X::LazySet, Y::LazySet) = CartesianProduct(X, Y)`.
 
-- To indicate helper functions that are not part of the API, you can use a leading underscore for the function name, as in `_myfun`.
+- Use the following conventions for type parameters:
+  * `N` for numeric types
+  * `VN` for vectors of numeric type `N`
+  * `MN` for matrices of numeric type `N`
+  * `S` for set types
+
+- To indicate helper functions that are not part of the API, use a leading underscore for the function name, as in `_myfun`.
 
 ## Writing doctests <a name="Writing-doctests"></a>
 
@@ -285,9 +291,9 @@ linear_map(::AbstractMatrix, P::AbstractPolygon{N}) where N
 In cases when there is no function overload, it is sufficient to write the function's name. For example, the function with signature
 
 ```julia
-function convex_hull!(points::Vector{S};
+function convex_hull!(points::Vector{VN};
                       algorithm::String="monotone_chain"
-                     )::Vector{S} where {N<:Real, S<:AbstractVector{N}}
+                     )::Vector{VN} where {N<:Real, VN<:AbstractVector{N}}
 ...
 end
 ```
