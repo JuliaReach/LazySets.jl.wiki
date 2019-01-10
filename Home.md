@@ -1,6 +1,3 @@
-## [[Documentation guidelines|Documentation-Guidelines]]
-
-## [[Guidelines for adding new packages|Creating-new-packages-for-the-JuliaReach-ecosystem]]
-
+We keep a shared wiki [here](https://github.com/JuliaReach/JuliaReachDevDocs/).
 
 ## [[Release log tracker|Release-log-tracker]]
