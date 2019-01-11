@@ -4,6 +4,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
 
+* added parallel module with box approximation implementation ([#905](https://github.com/JuliaReach/LazySets.jl/pull/905))
+
 #### Bug fixes
 
 #### Enhancements
