@@ -14,4 +14,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 * allow abstract vector in `Singleton` ([#970](https://github.com/JuliaReach/LazySets.jl/pull/970))
 * make `low`/`high` methods of `Interval` faster ([#971](https://github.com/JuliaReach/LazySets.jl/pull/971))
-* added copy method to the `LazySet` interface ([#1002](https://github.com/JuliaReach/LazySets.jl/pull/1002))
+* added `copy` method to the `LazySet` interface ([#1002](https://github.com/JuliaReach/LazySets.jl/pull/1002))
