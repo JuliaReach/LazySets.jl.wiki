@@ -7,7 +7,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added parallel module with box approximation implementation ([#905](https://github.com/JuliaReach/LazySets.jl/pull/905))
 * added `UnionSet` type ([#922](https://github.com/JuliaReach/LazySets.jl/pull/922))
 * added numeric conversion of `HalfSpace` ([#985](https://github.com/JuliaReach/LazySets.jl/pull/985))
-
+* added binary convex hull (polygons, v-polytopes) ([#953](https://github.com/JuliaReach/LazySets.jl/pull/953))
+ 
 #### Bug fixes
 
 #### Enhancements
