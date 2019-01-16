@@ -11,6 +11,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
  
 #### Bug fixes
 
+* accept sparse vectors in polyhedron/polytope's LP ([#1013](https://github.com/JuliaReach/LazySets.jl/pull/1013))
+
 #### Enhancements
 
 * allow abstract vector in `Singleton` ([#970](https://github.com/JuliaReach/LazySets.jl/pull/970))
