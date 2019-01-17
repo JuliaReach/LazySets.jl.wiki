@@ -20,3 +20,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added `copy` method to the `LazySet` interface ([#1002](https://github.com/JuliaReach/LazySets.jl/pull/1002))
 * added comparisons in floating point with approximately-zero checks ([#929](https://github.com/JuliaReach/LazySets.jl/pull/929))
 * added faster box approximation of a `Zonotope` ([#1019](https://github.com/JuliaReach/LazySets.jl/pull/1019))
+* faster conversion from `Zonotope` to `HPolytope` ([#958](https://github.com/JuliaReach/LazySets.jl/pull/958))
