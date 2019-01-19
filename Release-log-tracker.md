@@ -8,6 +8,7 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 
 * efficient concrete intersection with `AbstractSingleton` ([#1027](https://github.com/JuliaReach/LazySets.jl/pull/1027))
 * added most standard methods for `UnionSet` and `UnionSetArray` ([#1012](https://github.com/JuliaReach/LazySets.jl/pull/1012))
+* added membership test for `VPolytope` ([#999](https://github.com/JuliaReach/LazySets.jl/pull/999))
  
 #### Bug fixes
 
