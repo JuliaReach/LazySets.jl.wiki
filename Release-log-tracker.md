@@ -11,7 +11,8 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 * added subset test for `HPolyhedron` ([#975](https://github.com/JuliaReach/LazySets.jl/pull/975))
 * added `linear_map` for `HPolyhedron` (requires map to be invertible) and `HPolytope` ([#980](https://github.com/JuliaReach/LazySets.jl/pull/980))
 * added `split` method for zonotopes ([#1018](https://github.com/JuliaReach/LazySets.jl/pull/1018))
-* added option to `isbounded` for thoroughly checking for boundedness of `HPolytope` and `HPolyton` (plus a respective option in the constructor) ([#978](https://github.com/JuliaReach/LazySets.jl/pull/978))
+* added `use_type_assumption` option to `isbounded` for thoroughly checking for boundedness of `HPolytope` and `HPolygon` ([#978](https://github.com/JuliaReach/LazySets.jl/pull/978))
+* added `chexk_boundedness` option to the constructor of `HPolytope` and `HPolygon` ([#978](https://github.com/JuliaReach/LazySets.jl/pull/978))
 
 #### Bug fixes
 
