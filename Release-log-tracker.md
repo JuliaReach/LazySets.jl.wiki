@@ -6,13 +6,15 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 
 #### Features
 
-* efficient concrete intersection with `AbstractSingleton` ([#1027](https://github.com/JuliaReach/LazySets.jl/pull/1027))
 * added most standard methods for `UnionSet` and `UnionSetArray` ([#1012](https://github.com/JuliaReach/LazySets.jl/pull/1012))
 * added membership test for `VPolytope` ([#999](https://github.com/JuliaReach/LazySets.jl/pull/999))
 * added subset test for `HPolyhedron` ([#975](https://github.com/JuliaReach/LazySets.jl/pull/975))
 * added `linear_map` for `HPolyhedron` (requires map to be invertible) and `HPolytope` ([#980](https://github.com/JuliaReach/LazySets.jl/pull/980))
- 
+ * added `split` method for zonotopes ([#1018](https://github.com/JuliaReach/LazySets.jl/pull/1018))
+
 #### Bug fixes
 
 #### Enhancements
+
+* efficient concrete intersection with `AbstractSingleton` ([#1027](https://github.com/JuliaReach/LazySets.jl/pull/1027))
 
