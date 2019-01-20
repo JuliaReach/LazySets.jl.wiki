@@ -16,7 +16,7 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 
 #### Bug fixes
 
-* fix a bug in linear map of polytope ([#1035](https://github.com/JuliaReach/LazySets.jl/pull/1035))
+* 
 
 #### Enhancements
 
