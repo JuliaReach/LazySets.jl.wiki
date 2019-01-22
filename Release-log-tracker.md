@@ -17,7 +17,7 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 
 #### Bug fixes
 
-* 
+* fixed `isdisjoint` between polyhedra ([#1044](https://github.com/JuliaReach/LazySets.jl/pull/1044))
 
 #### Enhancements
 
