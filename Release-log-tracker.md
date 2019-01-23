@@ -23,3 +23,4 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 
 * efficient concrete intersection with `AbstractSingleton` ([#1027](https://github.com/JuliaReach/LazySets.jl/pull/1027))
 * intersection of polyhedra now makes use of `remove_redundant_constraints` by default, and it returns an empty set if the intersection is detected to be empty ([#1040](https://github.com/JuliaReach/LazySets.jl/pull/1040)); use the `use_polyhedra_interface=true` keyword in `intersection` to get the old behavior
+* `isempty` for `HPolyhedron` and `HPolytope` does not require `Polyhedra` anymore ([#1056](https://github.com/JuliaReach/LazySets.jl/pull/1056))
