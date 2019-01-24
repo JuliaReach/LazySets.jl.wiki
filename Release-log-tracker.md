@@ -13,7 +13,7 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 * added `split` method for zonotopes ([#1018](https://github.com/JuliaReach/LazySets.jl/pull/1018))
 * added `use_type_assumption` option to `isbounded` for thoroughly checking for boundedness of `HPolytope` and `HPolygon` ([#978](https://github.com/JuliaReach/LazySets.jl/pull/978))
 * added `check_boundedness` option to the constructor of `HPolytope` and `HPolygon` ([#978](https://github.com/JuliaReach/LazySets.jl/pull/978))
-* added `constraints_list` for `Hyperplane` and `Line` ([#1046](https://github.com/JuliaReach/LazySets.jl/pull/1046))
+* added `constraints_list` for `Hyperplane` and `Line` ([#1058](https://github.com/JuliaReach/LazySets.jl/pull/1046)) and `LinearMap` ([#1046](https://github.com/JuliaReach/LazySets.jl/pull/1058))
 
 #### Bug fixes
 
