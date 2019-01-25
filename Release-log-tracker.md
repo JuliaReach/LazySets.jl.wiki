@@ -16,7 +16,6 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 * added `constraints_list` for `Hyperplane` and `Line` ([#1046](https://github.com/JuliaReach/LazySets.jl/pull/1046)), `LinearMap` ([#1058](https://github.com/JuliaReach/LazySets.jl/pull/1058)), `Intersection` and `IntersectionArray` ([#1053](https://github.com/JuliaReach/LazySets.jl/pull/1053))
 * added `tosimplehrep` ([#1053](https://github.com/JuliaReach/LazySets.jl/pull/1053))
 * added `remove_redundant_constraints` and `remove_redundant_constraints!` ([#1053](https://github.com/JuliaReach/LazySets.jl/pull/1053))
-* added more concrete linear map, `linear_map`, methods (empty set [#1065](https://github.com/JuliaReach/LazySets.jl/pull/1065), lazy intersection [#1062](https://github.com/JuliaReach/LazySets.jl/pull/1062))
 
 #### Bug fixes
 
