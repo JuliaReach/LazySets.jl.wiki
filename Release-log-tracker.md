@@ -20,13 +20,15 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 * added `constraints_list` for `Hyperplane` and `Line` ([#1046](https://github.com/JuliaReach/LazySets.jl/pull/1046)), `LinearMap` ([#1058](https://github.com/JuliaReach/LazySets.jl/pull/1058)), `Intersection` and `IntersectionArray` ([#1053](https://github.com/JuliaReach/LazySets.jl/pull/1053))
 * added `tosimplehrep` ([#1053](https://github.com/JuliaReach/LazySets.jl/pull/1053))
 * added `remove_redundant_constraints` and `remove_redundant_constraints!` ([#1053](https://github.com/JuliaReach/LazySets.jl/pull/1053))
+* added concrete `intersection` with `LinearMap` ([#1069](https://github.com/JuliaReach/LazySets.jl/pull/1069))
 
 #### Bug fixes
 
 * fixed `isdisjoint` between polyhedra ([#1044](https://github.com/JuliaReach/LazySets.jl/pull/1044))
+* fixed `tohrep` of `VPolygon` ([#1072](https://github.com/JuliaReach/LazySets.jl/pull/1072))
 
 #### Enhancements
 
-* efficient concrete intersection with `AbstractSingleton` ([#1027](https://github.com/JuliaReach/LazySets.jl/pull/1027))
+* efficient concrete `intersection` with `AbstractSingleton` ([#1027](https://github.com/JuliaReach/LazySets.jl/pull/1027))
 * intersection of polyhedra now makes use of `remove_redundant_constraints` by default, and it returns an empty set if the intersection is detected to be empty ([#1040](https://github.com/JuliaReach/LazySets.jl/pull/1040)); use the `use_polyhedra_interface=true` keyword in `intersection` to get the old behavior
 * `isempty` for `HPolyhedron` and `HPolytope` does not require `Polyhedra` anymore ([#1056](https://github.com/JuliaReach/LazySets.jl/pull/1056))
