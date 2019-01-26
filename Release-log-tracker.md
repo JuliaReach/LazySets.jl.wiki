@@ -26,7 +26,7 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 
 * fixed `isdisjoint` between polyhedra ([#1044](https://github.com/JuliaReach/LazySets.jl/pull/1044))
 * fixed `tohrep` of `VPolygon` ([#1072](https://github.com/JuliaReach/LazySets.jl/pull/1072))
-* intersection with bounded set computes an unbounded support value ([#1075](https://github.com/JuliaReach/LazySets.jl/pull/1075))
+* fixed an unbounded support value for an `Intersection` with a bounded set and an `HPolyhedron` ([#1075](https://github.com/JuliaReach/LazySets.jl/pull/1075))
 
 #### Enhancements
 
