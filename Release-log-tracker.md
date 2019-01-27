@@ -21,6 +21,7 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 * added `tosimplehrep` ([#1053](https://github.com/JuliaReach/LazySets.jl/pull/1053))
 * added `remove_redundant_constraints` and `remove_redundant_constraints!` ([#1053](https://github.com/JuliaReach/LazySets.jl/pull/1053))
 * added concrete `intersection` with `LinearMap` ([#1069](https://github.com/JuliaReach/LazySets.jl/pull/1069))
+* added `AbstractPolyhedron` interface ([#1077](https://github.com/JuliaReach/LazySets.jl/pull/1077))
 
 #### Bug fixes
 
