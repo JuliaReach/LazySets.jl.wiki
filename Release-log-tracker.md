@@ -14,4 +14,4 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 
 #### Enhancements
 
-* 
+* added a section on the `LazySets` manual about lazy intersections ([#1089](https://github.com/JuliaReach/LazySets.jl/pull/1089))
