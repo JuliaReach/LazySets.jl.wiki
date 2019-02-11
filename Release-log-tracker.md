@@ -7,6 +7,7 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 #### Features
 
 * added `remove_redundant_constraints` for removing redundant constraints of an `HPolygon`, which is now used by default ([#898](https://github.com/JuliaReach/LazySets.jl/pull/898))
+* added `Universe` set type ([#1098](https://github.com/JuliaReach/LazySets.jl/pull/1098))
 
 #### Bug fixes
 
