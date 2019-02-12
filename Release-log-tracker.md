@@ -17,3 +17,4 @@ Note: this release is fully compatible with Julia v0.7/1.0 and also with Julia v
 #### Enhancements
 
 * added a new section on the `LazySets` manual about lazy intersections ([#1089](https://github.com/JuliaReach/LazySets.jl/pull/1089))
+* add the optional argument `use_inv` in the concrete linear map of polyhedra, to allow using either the pre-calculated full matrix inverse, `inv(M)`, or to use left division over each normal direction ([#1080](https://github.com/JuliaReach/LazySets.jl/pull/1080))
