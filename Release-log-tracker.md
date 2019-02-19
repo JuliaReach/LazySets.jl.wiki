@@ -7,7 +7,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 #### Features
 
 * added `remove_redundant_constraints` for removing redundant constraints of an `HPolygon`, which is now used by default ([#898](https://github.com/JuliaReach/LazySets.jl/pull/898))
-* added `Universe` set type ([#1098](https://github.com/JuliaReach/LazySets.jl/pull/1098))
+* added `Universe` set type ([#1098](https://github.com/JuliaReach/LazySets.jl/pull/1098), [#1121](https://github.com/JuliaReach/LazySets.jl/pull/1121))
 * added `constraints_list` from matrix and vector, and corresponding constructors for `HPolygon`/`HPolygonOpt` ([#1102](https://github.com/JuliaReach/LazySets.jl/pull/1102))
 * added lazy `Resetmap` operation type ([#1114](https://github.com/JuliaReach/LazySets.jl/pull/1114))
 * added concrete `intersection` between `AbstractPolyhedron` ([#1120](https://github.com/JuliaReach/LazySets.jl/pull/1120))
