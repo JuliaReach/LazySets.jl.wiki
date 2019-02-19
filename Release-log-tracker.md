@@ -14,9 +14,13 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 
 #### Bug fixes
 
-* 
+* fixed crash for `isinvertible` for sparse matrices (by converting to a dense matrix) ([#1093](https://github.com/JuliaReach/LazySets.jl/pull/1093))
 
 #### Enhancements
 
 * added a new section on the `LazySets` manual about lazy intersections ([#1089](https://github.com/JuliaReach/LazySets.jl/pull/1089))
-* added the optional argument `use_inv` in the concrete `linear_map` of polyhedra to allow using either the pre-calculated full matrix inverse, `inv(M)`, or to use left division over each normal direction ([#1080](https://github.com/JuliaReach/LazySets.jl/pull/1080))
+* added the optional argument `use_inv` in the concrete `linear_map` of polyhedra to allow using either the pre-calculated full matrix inverse, `inv(M)`, or to use left division over each normal direction ([#1080](https://github.com/JuliaReach/LazySets.jl/pull/1080), [#1093](https://github.com/JuliaReach/LazySets.jl/pull/1093))
+
+### Breaking changes
+
+* The output type of the concrete `linear_map` of polytopes has changed in some cases. In particular, in 2D we now create polygon types (`HPolygon`/`VPolygon`), and we try to stay close to the input type. We have also removed the option `output_type`. Use `convert` on the result to imitate the old behavior. ([#1093](https://github.com/JuliaReach/LazySets.jl/pull/1093))
