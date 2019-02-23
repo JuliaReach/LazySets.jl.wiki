@@ -13,7 +13,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 
 #### Enhancements
 
-* 
+* `×` is now exported correctly ([#1149](https://github.com/JuliaReach/LazySets.jl/pull/1149))
 
 #### Breaking changes
 
