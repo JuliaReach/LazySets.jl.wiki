@@ -15,6 +15,8 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 
 * `×` is now exported correctly ([#1149](https://github.com/JuliaReach/LazySets.jl/pull/1149))
 * conversion from polytopic types to `HPolytope` now call the `constraints_list` method (required by the interface), see  ([#1155](https://github.com/JuliaReach/LazySets.jl/pull/1155))
+* conversion from one-dimensional hyperrectangular sets to interval ([#1157](https://github.com/JuliaReach/LazySets.jl/pull/1157))
+* overapproximation of hyperrectangular sets with intervals is faster, now falling back to a specific `convert` method ([#1157](https://github.com/JuliaReach/LazySets.jl/pull/1157))
 
 #### Breaking changes
 
