@@ -12,6 +12,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 
 * fixed an index problem in `constraints_list` of `Zonotope` ([#1153](https://github.com/JuliaReach/LazySets.jl/pull/1153))
 * fixed a crash in `linear_map` for polyhedra if the matrix was non-square ([#1164](https://github.com/JuliaReach/LazySets.jl/pull/1164))
+* fixed return type for rectangular linear maps ([#1167](https://github.com/JuliaReach/LazySets.jl/pull/1167))
 
 #### Enhancements
 
