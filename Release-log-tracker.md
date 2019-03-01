@@ -22,6 +22,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 * overapproximation of hyperrectangular sets with intervals is faster, now falling back to a specific `convert` method ([#1157](https://github.com/JuliaReach/LazySets.jl/pull/1157))
 * faster overapproximation of CartesianProductArray of hyperrectangular sets ([#1162](https://github.com/JuliaReach/LazySets.jl/pull/1162))
 * faster hyperrectangular approximation of the lazy linear map of a hyperrectangular set ([#1172](https://github.com/JuliaReach/LazySets.jl/pull/1172))
+* faster `overapproximate` with `HPolygon` and box directions ([#1180](https://github.com/JuliaReach/LazySets.jl/pull/1180))
 
 #### Breaking changes
 
