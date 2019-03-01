@@ -7,6 +7,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 #### Features
 
 * the unary function `convex_hull(::Vector{AbstractVector})` now accepts points of arbitrary dimension >= 1, using specific algorithms for the uni-dimensional, two-dimensional and higher dimensional cases ([#1168](https://github.com/JuliaReach/LazySets.jl/pull/1168))
+* use promotion for the concrete linear map of polyhedra, allowing to use mixed numeric types ([#1153](https://github.com/JuliaReach/LazySets.jl/pull/1156))
 
 #### Bug fixes
 
