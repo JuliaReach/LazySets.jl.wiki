@@ -14,7 +14,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 
 #### Enhancements
 
-* fixed the documentation about "Polyhedral Computation" (Lotov's -> Kamenev's method) and added a new reference [#1135](https://github.com/JuliaReach/LazySets.jl/pull/1135)
+* fixed the documentation about "Polyhedral Computation" (Lotov's -> Kamenev's method) and added a new reference ([#1135](https://github.com/JuliaReach/LazySets.jl/pull/1135))
 
 #### Breaking changes
 
