@@ -15,7 +15,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 
 #### Enhancements
 
-*
+* `overapproximate` for template directions now also accepts the raw type (i.e., without instantiating the dimension) ([#1197](https://github.com/JuliaReach/LazySets.jl/pull/1197))
 
 #### Breaking changes
 
