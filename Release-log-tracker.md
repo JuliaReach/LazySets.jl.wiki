@@ -18,6 +18,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 #### Enhancements
 
 * `overapproximate` for template directions now also accepts the raw type (i.e., without instantiating the dimension) ([#1197](https://github.com/JuliaReach/LazySets.jl/pull/1197))
+* the overapproximation of the convex hull of two zonotopes with another zonotope can now be used with zonotopes of different order [#1205](https://github.com/JuliaReach/LazySets.jl/pull/1205)
 
 #### Breaking changes
 
