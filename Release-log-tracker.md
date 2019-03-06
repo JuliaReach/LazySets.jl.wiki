@@ -8,6 +8,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 
 * added a lazy `Translation` and a concrete `translate` operation ([#1173](https://github.com/JuliaReach/LazySets.jl/pull/1173), [#1192](https://github.com/JuliaReach/LazySets.jl/pull/1192))
 * added an extension to the `subtypes` function, to be used as `subtypes(interface, concrete::Bool)` that returns all concrete subtypes of a given interface ([#1185](https://github.com/JuliaReach/LazySets.jl/pull/1185))
+* added a lazy `Complement` operation ([#1204](https://github.com/JuliaReach/LazySets.jl/pull/1204))
 
 #### Bug fixes
 
