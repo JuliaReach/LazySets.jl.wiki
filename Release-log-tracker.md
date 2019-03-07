@@ -14,6 +14,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 
 * `HPolyhedron`'s `isempty` method does not require the package `Polyhedra` anymore ([#1195](https://github.com/JuliaReach/LazySets.jl/pull/1195))
 * fixed `dim` of a `UnionSet` ([#1200](https://github.com/JuliaReach/LazySets.jl/pull/1200))
+* fixed `constrained_dimensions` of `HalfSpace` with sparse normal vector ([#1212](https://github.com/JuliaReach/LazySets.jl/pull/1212))
 
 #### Enhancements
 
