@@ -10,6 +10,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 * added `⊆` for `CartesianProductArray`s ([#1225](https://github.com/JuliaReach/LazySets.jl/pull/1225))
 * added `convert` from `CartesianProduct` of `Zonotope`s to a new `Zonotope` ([#1228](https://github.com/JuliaReach/LazySets.jl/pull/1228))
 * added `convert` of the lazy linear map of a hyperrectangular set to a zonotope ([#1232](https://github.com/JuliaReach/LazySets.jl/pull/1232)), and linear map of a cartesian product to a zonotope ([#1237](https://github.com/JuliaReach/LazySets.jl/pull/1237))
+* added `constraints_list` for `Zonotope`s of order < 1 (just falls back to vertex representation) ([#1241](https://github.com/JuliaReach/LazySets.jl/pull/1241))
 
 #### Bug fixes
 
