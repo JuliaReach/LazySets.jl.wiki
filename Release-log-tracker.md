@@ -20,6 +20,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 
 * revised usage of `import` and `using` (and hence fewer conflicts with other packages) ([#1218](https://github.com/JuliaReach/LazySets.jl/pull/1218))
 * added faster `constraints_list` for `ResetMap` of a hyperrectangular set ([#1217](https://github.com/JuliaReach/LazySets.jl/pull/1217))
+* `Zonotope`s now automatically remove zero generators ([#1246](https://github.com/JuliaReach/LazySets.jl/pull/1246))
 
 #### Breaking changes
 
