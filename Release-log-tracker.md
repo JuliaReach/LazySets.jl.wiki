@@ -11,6 +11,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 #### Features
 
 * added new template directions: `SphericalDirections` ([#1255](https://github.com/JuliaReach/LazySets.jl/pull/1255))
+* added a `split` method for abstract hyperrectangles ([#1264](https://github.com/JuliaReach/LazySets.jl/pull/1264))
 
 #### Bug fixes
 
