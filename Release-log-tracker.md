@@ -10,11 +10,11 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 
 #### Features
 
-* added new template directions: `SphericalDirections` ([#1255](https://github.com/JuliaReach/LazySets.jl/pull/1255))
+* added new template directions: `SphericalDirections` ([#1255](https://github.com/JuliaReach/LazySets.jl/pull/1255)), `PolarDirections` ([#1259](https://github.com/JuliaReach/LazySets.jl/pull/1259))
 * added a `split` method for abstract hyperrectangles ([#1264](https://github.com/JuliaReach/LazySets.jl/pull/1264))
 * added support function methods for `Zonotope` and `Ellipsoid` ([#1273](https://github.com/JuliaReach/LazySets.jl/pull/1273))
 * added `isdisjoint` for two `Zonotope`s ([#1269](https://github.com/JuliaReach/LazySets.jl/pull/1269))
-
+* 
 #### Bug fixes
 
 * fixed an ambiguity in the overapproximation of the lazy `Intersection` between two polytopes ([#1257](https://github.com/JuliaReach/LazySets.jl/pull/1257))
