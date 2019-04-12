@@ -25,3 +25,4 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 #### Enhancements
 
 * added a plot recipe for `EmptySet` ([#1254](https://github.com/JuliaReach/LazySets.jl/pull/1254))
+* improve convex hull docs and better error messages ([#1282](https://github.com/JuliaReach/LazySets.jl/pull/1282))
