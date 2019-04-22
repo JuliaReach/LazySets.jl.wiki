@@ -26,3 +26,4 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 
 * added a plot recipe for `EmptySet` ([#1254](https://github.com/JuliaReach/LazySets.jl/pull/1254))
 * improve convex hull docs and better error messages ([#1282](https://github.com/JuliaReach/LazySets.jl/pull/1282), [#1285](https://github.com/JuliaReach/LazySets.jl/pull/1285))
+* set inclusion between a `LazySet` and an `AbstractPolyhedron` now uses the robust comparison method `_leq` from `src/comparisons.jl` ([#1297](https://github.com/JuliaReach/LazySets.jl/pull/1297)) 
