@@ -21,6 +21,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 
 * fixed an ambiguity in the overapproximation of the lazy `Intersection` between two polytopes ([#1257](https://github.com/JuliaReach/LazySets.jl/pull/1257))
 * fixed a `BoundsError` when trying to plot polytopes which are empty ([#1274](https://github.com/JuliaReach/LazySets.jl/pull/1274))
+* a translation of a set `X` along a vector `v` can be applied from the left (`v + X`) as well as from the right (`X + v`) ([#1299](https://github.com/JuliaReach/LazySets.jl/pull/1299))
 
 #### Enhancements
 
