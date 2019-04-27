@@ -7,6 +7,7 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 #### Breaking changes
 
 * the keyword argument `use_polyhedra_library` in the intersection of two `AbstractPolyhedron` was removed; instead use `intersection(P, Q, backend=...)` with an appropriate Polyhedra backend, or use `backend=GLPKSolverLP()` to run a feasibility LP ([#1253](https://github.com/JuliaReach/LazySets.jl/pull/1253))
+* `Expokit`, used in `LazySets` for working with matrix exponentials, is now an optional dependency; users have to load this package manually if they want to use that functionality ([#1290](https://github.com/JuliaReach/LazySets.jl/pull/1290))
 
 #### Features
 
@@ -29,3 +30,4 @@ Note: this release is fully compatible with Julia v0.6/v0.7/v1.0/v1.1.
 * improve convex hull docs and better error messages ([#1282](https://github.com/JuliaReach/LazySets.jl/pull/1282), [#1285](https://github.com/JuliaReach/LazySets.jl/pull/1285))
 * better error messages for inclusion and membership that cover the common misuses ([#1299](https://github.com/JuliaReach/LazySets.jl/pull/1299))
 * set inclusion between a `LazySet` and an `AbstractPolyhedron` now uses the robust comparison method `_leq` from `src/comparisons.jl` ([#1297](https://github.com/JuliaReach/LazySets.jl/pull/1297))
+* made `Expokit` an optional dependency ([#1290](https://github.com/JuliaReach/LazySets.jl/pull/1290))
