@@ -7,6 +7,7 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 #### Breaking changes
 
 * Added `Project.toml` and removed the REQUIRE file ([#1322](https://github.com/JuliaReach/LazySets.jl/pull/1322)) and dropped support for Julia versions earlier than v1.0
+* Plot recipes now use iterative refinement by default ([#1303](https://github.com/JuliaReach/LazySets.jl/pull/1303))
 
 #### Features
 
