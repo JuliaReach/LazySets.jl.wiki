@@ -18,4 +18,4 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 
 #### Enhancements
 
-*
+* Faster disjointness check for intervals ([#1323](https://github.com/JuliaReach/LazySets.jl/pull/1323))
