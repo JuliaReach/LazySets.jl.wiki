@@ -24,3 +24,4 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 * Faster disjointness check for intervals ([#1323](https://github.com/JuliaReach/LazySets.jl/pull/1323))
 * Added a `generators` getter for `Zonotope`s ([#1313](https://github.com/JuliaReach/LazySets.jl/pull/1313))
 * Robust point-in-polygon check ([#1340](https://github.com/JuliaReach/LazySets.jl/pull/1340))
+* In conversion from HPolytope to HPolygon, set the `prune` option such that it removes redundant constraints by default ([#1342](https://github.com/JuliaReach/LazySets.jl/pull/1342))
