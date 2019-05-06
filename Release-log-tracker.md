@@ -13,6 +13,7 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 #### Features
 
 * Conversion of hyperrectangles to cartesian products of intervals ([#1336](https://github.com/JuliaReach/LazySets.jl/pull/1336))
+* Set difference between intervals ([#1330](https://github.com/JuliaReach/LazySets.jl/pull/1330))
 
 #### Bug fixes
 
