@@ -26,3 +26,4 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 * Robust point-in-polygon check ([#1340](https://github.com/JuliaReach/LazySets.jl/pull/1340))
 * In conversion from HPolytope to HPolygon, set the `prune` option such that it removes redundant constraints by default ([#1342](https://github.com/JuliaReach/LazySets.jl/pull/1342))
 * We revised plot recipes defaults, letting `alpha < 1` and `aspectratio=1`, and properly used the no-alias version of the argument names ([#1304](https://github.com/JuliaReach/LazySets.jl/pull/1304)) 
+* Compute vertices of `HPolytope` in two-dimensions using the algorithm for convex polygons ([#1338](https://github.com/JuliaReach/LazySets.jl/pull/1338))
