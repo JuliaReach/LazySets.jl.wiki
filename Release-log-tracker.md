@@ -18,7 +18,7 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 
 #### Bug fixes
 
-* Fix diagonal matrix time `UnitVector` ([#1362](https://github.com/JuliaReach/LazySets.jl/pull/1362))
+* Fix diagonal matrix times `UnitVector` ([#1362](https://github.com/JuliaReach/LazySets.jl/pull/1362))
 
 #### Enhancements
 
