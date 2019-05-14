@@ -15,6 +15,7 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 * Conversion of hyperrectangles to cartesian products of intervals ([#1336](https://github.com/JuliaReach/LazySets.jl/pull/1336))
 * Set difference between intervals ([#1330](https://github.com/JuliaReach/LazySets.jl/pull/1330))
 * Set membership for lazy translation ([#1363](https://github.com/JuliaReach/LazySets.jl/pull/1363))
+* Concrete `intersection` between an `Interval` and general `LazySet`s ([#1345](https://github.com/JuliaReach/LazySets.jl/pull/1345))
 
 #### Bug fixes
 
@@ -29,3 +30,4 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 * We revised plot recipes defaults, letting `alpha < 1` and `aspectratio=1`, and properly used the no-alias version of the argument names ([#1304](https://github.com/JuliaReach/LazySets.jl/pull/1304)) 
 * Compute vertices of `HPolytope` in two-dimensions using the algorithm for convex polygons ([#1338](https://github.com/JuliaReach/LazySets.jl/pull/1338))
 * Added `_isapprox` for general `Real`s ([#1367](https://github.com/JuliaReach/LazySets.jl/pull/1367))
+* Faster concrete `intersection` between an `Interval` and a polyhedron ([#1345](https://github.com/JuliaReach/LazySets.jl/pull/1345))
