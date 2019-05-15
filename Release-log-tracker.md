@@ -22,6 +22,7 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 
 * Fix diagonal matrix times `UnitVector` ([#1362](https://github.com/JuliaReach/LazySets.jl/pull/1362))
 * `tohrep` of an empty `VPolytope`/`VPolygon` now returns an `EmptySet` ([#1371](https://github.com/JuliaReach/LazySets.jl/pull/1371))
+* The convex hull of empty `VPolytope`'s is an empty `VPolytope` ([#1369](https://github.com/JuliaReach/LazySets.jl/pull/1369))
 
 #### Enhancements
 
@@ -33,3 +34,4 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 * Compute vertices of `HPolytope` in two-dimensions using the algorithm for convex polygons ([#1338](https://github.com/JuliaReach/LazySets.jl/pull/1338))
 * Added `_isapprox` for general `Real`s ([#1367](https://github.com/JuliaReach/LazySets.jl/pull/1367))
 * Faster concrete `intersection` between an `Interval` and a polyhedron ([#1345](https://github.com/JuliaReach/LazySets.jl/pull/1345))
+* Improve binary convex hull of `VPolytope`, using specializations for dimensions 1 and 2 ([#1369](https://github.com/JuliaReach/LazySets.jl/pull/1369))
