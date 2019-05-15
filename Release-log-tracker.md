@@ -16,6 +16,7 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 * Set difference between intervals ([#1330](https://github.com/JuliaReach/LazySets.jl/pull/1330))
 * Set membership for lazy translation ([#1363](https://github.com/JuliaReach/LazySets.jl/pull/1363))
 * Concrete `intersection` between an `Interval` and general `LazySet`s ([#1345](https://github.com/JuliaReach/LazySets.jl/pull/1345))
+* Add `PolynomialZonotope` set representation ([#1370](https://github.com/JuliaReach/LazySets.jl/pull/1370))
 
 #### Bug fixes
 
