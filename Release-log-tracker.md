@@ -23,6 +23,7 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 * Fix diagonal matrix times `UnitVector` ([#1362](https://github.com/JuliaReach/LazySets.jl/pull/1362))
 * `tohrep` of an empty `VPolytope`/`VPolygon` now returns an `EmptySet` ([#1371](https://github.com/JuliaReach/LazySets.jl/pull/1371))
 * The convex hull of empty `VPolytope`'s is an empty `VPolytope` ([#1369](https://github.com/JuliaReach/LazySets.jl/pull/1369))
+* Conversion to `polyhedron` now doesn't break with an empty `VPolytope` ([#1373](https://github.com/JuliaReach/LazySets.jl/pull/1373))
 
 #### Enhancements
 
