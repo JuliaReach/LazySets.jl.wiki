@@ -17,6 +17,7 @@ Note: this release is fully compatible with Julia v1.0/v1.1.
 * Set membership for lazy translation ([#1363](https://github.com/JuliaReach/LazySets.jl/pull/1363))
 * Concrete `intersection` between an `Interval` and general `LazySet`s ([#1345](https://github.com/JuliaReach/LazySets.jl/pull/1345))
 * Added `PolynomialZonotope` set representation ([#1370](https://github.com/JuliaReach/LazySets.jl/pull/1370))
+* Concrete `minkowski_sum` for `VPolygon`s ([#1377](https://github.com/JuliaReach/LazySets.jl/pull/1377))
 
 #### Bug fixes
 
