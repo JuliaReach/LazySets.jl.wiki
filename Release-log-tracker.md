@@ -13,4 +13,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * 
 #### Enhancements
 
-* 
+* `VPolygon` has a new field parametric in the type of vector for the vertices.
