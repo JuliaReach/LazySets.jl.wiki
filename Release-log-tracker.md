@@ -3,6 +3,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Breaking changes
 
 * `SparseMatrixExp` and `ProjectionSparseMatrixExp` received new type parameters for the matrices ([#1401](https://github.com/JuliaReach/LazySets.jl/pull/1401))
+* removed `Compat` requirement and dropped remaining support for pre-v1.0-Julia versions ([#1406](https://github.com/JuliaReach/LazySets.jl/pull/1406))
 
 #### Features
 
