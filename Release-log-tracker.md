@@ -4,6 +4,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 * `SparseMatrixExp` and `ProjectionSparseMatrixExp` received new type parameters for the matrices ([#1401](https://github.com/JuliaReach/LazySets.jl/pull/1401))
 * removed `Compat` requirement and dropped remaining support for pre-v1.0-Julia versions ([#1406](https://github.com/JuliaReach/LazySets.jl/pull/1406))
+* added a type parameter to `HalfSpace` for the direction vector; removed the numeric-type `convert` method for `HalfSpace` ([#1412](https://github.com/JuliaReach/LazySets.jl/pull/1412))
 
 #### Features
 
