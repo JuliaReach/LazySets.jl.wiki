@@ -18,3 +18,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * `VPolygon` has a new parameter for the type of vector of the vertices ([#1385](https://github.com/JuliaReach/LazySets.jl/pull/1385))
 * generalized sparse-matrix types (`SparseMatrixExp`, `ProjectionSparseMatrixExp`, `isinvertible`) ([#1401](https://github.com/JuliaReach/LazySets.jl/pull/1401))
 * improved plotting of `LazySet`s (1D sets can be plotted; vectors of sets now use individual plot recipes, which can be circumvented with a new `fast` option if compilation is too heavy) ([#1400](https://github.com/JuliaReach/LazySets.jl/pull/1400))
+* Convex hull of a triangle ([#1411](https://github.com/JuliaReach/LazySets.jl/pull/1411))
