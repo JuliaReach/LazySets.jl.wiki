@@ -14,7 +14,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Bug fixes
 
-* 
+* consistently return an `EmptySet` if the concrete `intersection` of two `AbstractPolyhedron` instances is empty ([#1414](https://github.com/JuliaReach/LazySets.jl/pull/1414))
+
 #### Enhancements
 
 * `VPolygon` has a new parameter for the type of vector of the vertices ([#1385](https://github.com/JuliaReach/LazySets.jl/pull/1385))
