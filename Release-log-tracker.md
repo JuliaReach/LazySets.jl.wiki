@@ -9,6 +9,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Features
 
 * added lazy `Rectification` operation ([#1372](https://github.com/JuliaReach/LazySets.jl/pull/1372), [#1376](https://github.com/JuliaReach/LazySets.jl/pull/1376))
+* added `isapprox` (`≈`) between `LazySet`s ([#1409](https://github.com/JuliaReach/LazySets.jl/pull/1409))
 
 #### Bug fixes
 
