@@ -22,3 +22,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * generalized sparse-matrix types (`SparseMatrixExp`, `ProjectionSparseMatrixExp`, `isinvertible`) ([#1401](https://github.com/JuliaReach/LazySets.jl/pull/1401))
 * improved plotting of `LazySet`s (1D sets can be plotted; vectors of sets now use individual plot recipes, which can be circumvented with a new `fast` option if compilation is too heavy) ([#1400](https://github.com/JuliaReach/LazySets.jl/pull/1400), [#1426](https://github.com/JuliaReach/LazySets.jl/pull/1426))
 * faster convex hull of a triangle ([#1411](https://github.com/JuliaReach/LazySets.jl/pull/1411))
+* the list of vertices of a lazy linear map now computes their convex hull by default and is controlled with the `prune` keyword argument ([#1428](https://github.com/JuliaReach/LazySets.jl/pull/1428))
