@@ -5,7 +5,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * 
 #### Features
 
-* 
+* added concrete `linear_map` of a lazy `Translation` ([#1442](https://github.com/JuliaReach/LazySets.jl/pull/1442))
 
 #### Bug fixes
 
