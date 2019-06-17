@@ -13,4 +13,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Enhancements
 
-* 
+* (internal refactoring) outsourced package-requirement messages to a central place ([#1445](https://github.com/JuliaReach/LazySets.jl/pull/1445))
