@@ -6,6 +6,10 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Features
 
 * added concrete `linear_map` of a lazy `Translation` ([#1442](https://github.com/JuliaReach/LazySets.jl/pull/1442))
+* added `is_intersection_empty` between two `CartesianProductArray`s and between `CartesianProductArray` and `HPolyhedron` ([#1421](https://github.com/JuliaReach/LazySets.jl/pull/1421))
+* added concrete `intersection` between two `CartesianProductArray`s ([#1421](https://github.com/JuliaReach/LazySets.jl/pull/1421))
+* added decomposed intersection between `CartesianProductArray` and `AbstractPolyhedron` ([#1421](https://github.com/JuliaReach/LazySets.jl/pull/1421))
+*added `AbstractZonotope` interface ([#1443](https://github.com/JuliaReach/LazySets.jl/pull/1443))
 
 #### Bug fixes
 
