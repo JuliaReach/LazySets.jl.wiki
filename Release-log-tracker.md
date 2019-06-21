@@ -3,6 +3,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Breaking changes
 
 * 
+
 #### Features
 
 * added concrete `linear_map` of a lazy `Translation` ([#1442](https://github.com/JuliaReach/LazySets.jl/pull/1442))
@@ -13,7 +14,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Bug fixes
 
-*
+* added a precondition check to `constraints_list` of `Zonotope`s ([#1451](https://github.com/JuliaReach/LazySets.jl/pull/1451))
 
 #### Enhancements
 
