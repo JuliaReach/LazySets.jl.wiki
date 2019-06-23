@@ -5,6 +5,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * moved some internal helper functions to new `Arrays` module ([#1452](https://github.com/JuliaReach/LazySets.jl/pull/1452))
 * renamed `delete_zero_columns` -> `delete_zero_columns!` and moved to new `Arrays` module ([#1452](https://github.com/JuliaReach/LazySets.jl/pull/1452))
 * renamed `UnitVector` -> `SingleEntryVector` and moved to new `Arrays` module ([#1452](https://github.com/JuliaReach/LazySets.jl/pull/1452))
+* renamed `iscounterclockwise` -> `is_cyclic_permutation` ([#1464](https://github.com/JuliaReach/LazySets.jl/pull/1464))
 
 #### Features
 
