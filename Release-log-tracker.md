@@ -18,7 +18,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Bug fixes
 
-* added a precondition check to `constraints_list` of `Zonotope`s ([#1451](https://github.com/JuliaReach/LazySets.jl/pull/1451))
+* added a precondition check to `constraints_list` of `Zonotope`s ([#1451](https://github.com/JuliaReach/LazySets.jl/pull/1451)), for which we also defined `rank` for sparse matrices ([#1469](https://github.com/JuliaReach/LazySets.jl/pull/1469))
 
 #### Enhancements
 
