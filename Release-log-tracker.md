@@ -20,6 +20,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 * added a precondition check to `constraints_list` of `Zonotope`s ([#1451](https://github.com/JuliaReach/LazySets.jl/pull/1451)), for which we also defined `rank` for sparse matrices ([#1469](https://github.com/JuliaReach/LazySets.jl/pull/1469))
 * fixed witness production in `isdisjoint` for hyperrectangles ([#1465](https://github.com/JuliaReach/LazySets.jl/pull/1465))
+* fixed a bug in the concrete Minkowski sum of polygons in vertex representation ([#1474](https://github.com/JuliaReach/LazySets.jl/pull/1474))
 
 #### Enhancements
 
