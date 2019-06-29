@@ -15,6 +15,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added decomposed intersection between `CartesianProductArray` and `AbstractPolyhedron` ([#1421](https://github.com/JuliaReach/LazySets.jl/pull/1421))
 * added `AbstractZonotope` interface ([#1443](https://github.com/JuliaReach/LazySets.jl/pull/1443))
 * added concrete `minkowski_sum` for `AbstractZonotope` ([#1444](https://github.com/JuliaReach/LazySets.jl/pull/1444))
+* approximate membership test for vectors ([#1484](https://github.com/JuliaReach/LazySets.jl/pull/1484))
+* approximate `ispermutation` test for numbers in floating point ([#1484](https://github.com/JuliaReach/LazySets.jl/pull/1484))
 
 #### Bug fixes
 
