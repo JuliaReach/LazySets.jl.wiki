@@ -31,3 +31,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * (internal refactoring) outsourced package-requirement messages to a central place ([#1445](https://github.com/JuliaReach/LazySets.jl/pull/1445))
 * added efficient version of `convex_hull` for four vertices in 2D ([#1434](https://github.com/JuliaReach/LazySets.jl/pull/1434))
 * faster support function for `AbstractHyperrectangle`, `AbstractSingleton`, `Interval`, and `ZeroSet` ([#1454](https://github.com/JuliaReach/LazySets.jl/pull/1454))
+* let identity version of `overapproximate` accept additional arguments ([#1489](https://github.com/JuliaReach/LazySets.jl/pull/1489))
