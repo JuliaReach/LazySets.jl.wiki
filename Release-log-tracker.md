@@ -18,7 +18,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added concrete `minkowski_sum` for `AbstractZonotope` ([#1444](https://github.com/JuliaReach/LazySets.jl/pull/1444))
 * approximate membership test for vectors ([#1484](https://github.com/JuliaReach/LazySets.jl/pull/1484))
 * approximate `ispermutation` test for numbers in floating point ([#1484](https://github.com/JuliaReach/LazySets.jl/pull/1484))
-* added concrete minkowski sum between polytopes ([#1479](https://github.com/JuliaReach/LazySets.jl/pull/1479)), see also for the `remove_redundant_constraints` function ([#1490](https://github.com/JuliaReach/LazySets.jl/pull/1490))
+* added concrete minkowski sum between polytopes ([#1479](https://github.com/JuliaReach/LazySets.jl/pull/1479)), and updated the `remove_redundant_constraints` function ([#1490](https://github.com/JuliaReach/LazySets.jl/pull/1490))
 
 #### Bug fixes
 
