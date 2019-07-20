@@ -14,4 +14,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Enhancements
 
-* 
+* Binary search strategy for `VPolygon` support vector ([#1475](https://github.com/JuliaReach/LazySets.jl/pull/1475))
