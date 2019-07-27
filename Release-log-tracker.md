@@ -17,3 +17,5 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 * added binary search strategy for `VPolygon` support vector ([#1475](https://github.com/JuliaReach/LazySets.jl/pull/1475))
 * added `Universe` to `CompactSet` interface ([#1529](https://github.com/JuliaReach/LazySets.jl/pull/1529))
+* added negation (unary `-`) of `SingleEntryVector` ([#1523](https://github.com/JuliaReach/LazySets.jl/pull/1523))
+* use dispatch for `isuniversal` of unbounded set types ([#1527](https://github.com/JuliaReach/LazySets.jl/pull/1527))
