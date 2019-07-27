@@ -8,6 +8,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Features
 
 * Muller's algorithm to uniformly sample balls and spheres, and application to sample a `Ball2` ([#1503](https://github.com/JuliaReach/LazySets.jl/pull/1503))
+* added `isflat` method for `BallInf` and `Hyperrectangle` ([#1524](https://github.com/JuliaReach/LazySets.jl/pull/1524))
 
 #### Bug fixes
 
