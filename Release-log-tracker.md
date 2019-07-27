@@ -3,6 +3,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Breaking changes
 
 * renamed internal `_to_minus_vector` -> `to_negative_vector` function ([#1504](https://github.com/JuliaReach/LazySets.jl/pull/1504))
+* added explicit non-zero requirement to normal direction of `Line`/`Hyperplane`/`HalfSpace` (note that this was already required implicitly before) ([#1528](https://github.com/JuliaReach/LazySets.jl/pull/1528))
 
 #### Features
 
@@ -14,4 +15,5 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Enhancements
 
-* Binary search strategy for `VPolygon` support vector ([#1475](https://github.com/JuliaReach/LazySets.jl/pull/1475))
+* added binary search strategy for `VPolygon` support vector ([#1475](https://github.com/JuliaReach/LazySets.jl/pull/1475))
+* added `Universe` to `CompactSet` interface ([#1529](https://github.com/JuliaReach/LazySets.jl/pull/1529))
