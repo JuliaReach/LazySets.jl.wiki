@@ -11,10 +11,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 * added Muller's algorithm to uniformly sample balls and spheres, and application to sample a `Ball2` ([#1503](https://github.com/JuliaReach/LazySets.jl/pull/1503))
 * added `isflat` method for `BallInf` and `Hyperrectangle` ([#1524](https://github.com/JuliaReach/LazySets.jl/pull/1524))
 * added `swap` methods to binary lazy set operations ([#1526](https://github.com/JuliaReach/LazySets.jl/pull/1526))
-
-#### Bug fixes
-
-*
+* added 3D plotting with Makie and Polyhedra's `Mesh` ([#1260](https://github.com/JuliaReach/LazySets.jl/pull/1260))
 
 #### Enhancements
 
