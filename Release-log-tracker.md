@@ -11,6 +11,10 @@ applied to a bounded set
 `Hyperrectangle` constructor
 ([#1520](https://github.com/JuliaReach/LazySets.jl/pull/1520))
 
+#### Features
+
+* optional global tolerance setting ([#1510](https://github.com/JuliaReach/LazySets.jl/pull/1510)]
+
 #### Enhancements
 
 * generalized some `is_intersection_empty` methods to
