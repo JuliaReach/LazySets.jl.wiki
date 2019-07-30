@@ -20,6 +20,7 @@ applied to a bounded set
 ([#1514](https://github.com/JuliaReach/LazySets.jl/pull/1514))
 * defined absorbing elements for map types
 ([#1519](https://github.com/JuliaReach/LazySets.jl/pull/1519))
+* generalized `isdisjoint(::CPA, ::HPolyhedron)` to `AbstractPolyhedron` ([#1502](https://github.com/JuliaReach/LazySets.jl/pull/1502))
 
 #### Bugfixes
 
