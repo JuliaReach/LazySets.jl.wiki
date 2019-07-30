@@ -11,7 +11,7 @@ applied to a bounded set
 `Hyperrectangle` constructor
 ([#1520](https://github.com/JuliaReach/LazySets.jl/pull/1520))
 
-#### Features
+#### Enhancements
 
 * generalized some `is_intersection_empty` methods to
 `AbstractPolyhedron`
@@ -21,7 +21,7 @@ applied to a bounded set
 * defined absorbing elements for map types
 ([#1519](https://github.com/JuliaReach/LazySets.jl/pull/1519))
 
-### Bugfixes
+#### Bugfixes
 
 * fixed `is_intersection_empty` of `Universe` and `Hyperplane`
 ([#1501](https://github.com/JuliaReach/LazySets.jl/pull/1501))
