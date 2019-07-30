@@ -2,6 +2,39 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Breaking changes
 
+* we now return a `Diagonal` matrix for `get_A(::ResetMap)`
+([#1522](https://github.com/JuliaReach/LazySets.jl/pull/1522))
+* added explicit requirement that `SymmetricIntervalHull` is only
+applied to a bounded set
+([#1525](https://github.com/JuliaReach/LazySets.jl/pull/1525))
+* we now explicitly check that `low < high` in the corresponding
+`Hyperrectangle` constructor
+([#1520](https://github.com/JuliaReach/LazySets.jl/pull/1520))
+
+#### Features
+
+* generalized some `is_intersection_empty` methods to
+`AbstractPolyhedron`
+([#1501](https://github.com/JuliaReach/LazySets.jl/pull/1501))
+* added internal methods `right_turn(u, v)` and `is_right_turn(O, u, v)`
+([#1514](https://github.com/JuliaReach/LazySets.jl/pull/1514))
+* defined absorbing elements for map types
+([#1519](https://github.com/JuliaReach/LazySets.jl/pull/1519))
+
+### Bugfixes
+
+* fixed `is_intersection_empty` of `Universe` and `Hyperplane`
+([#1501](https://github.com/JuliaReach/LazySets.jl/pull/1501))
+
+
+
+----
+
+
+## RELEASE LOG FOR v1.15.0
+
+#### Breaking changes
+
 * renamed internal `_to_minus_vector` -> `to_negative_vector` function ([#1504](https://github.com/JuliaReach/LazySets.jl/pull/1504))
 * added explicit non-zero requirement to normal direction of `Line`/`Hyperplane`/`HalfSpace` (note that this was already required implicitly before) ([#1528](https://github.com/JuliaReach/LazySets.jl/pull/1528))
 * removed `algorithm` argument from support-vector method of `VPolytope` ([#1530](https://github.com/JuliaReach/LazySets.jl/pull/1530))
