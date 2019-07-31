@@ -29,6 +29,7 @@ applied to a bounded set
 * generalized `isdisjoint(::CPA, ::HPolyhedron)` to `AbstractPolyhedron` ([#1502](https://github.com/JuliaReach/LazySets.jl/pull/1502))
 * declared neutral element of `UnionSet` ([#1516](https://github.com/JuliaReach/LazySets.jl/pull/1516))
 * asserted compactness in some support-function methods of `Intersection` and generalized to `AbstractPolyhedron` ([#1517](https://github.com/JuliaReach/LazySets.jl/pull/1517))
+* faster intersection check between `CartesianProductArray` and `AbstractHyperrectangle` ([#1458](https://github.com/JuliaReach/LazySets.jl/pull/1458))
 
 #### Bugfixes
 
