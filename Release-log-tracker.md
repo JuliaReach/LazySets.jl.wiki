@@ -14,7 +14,8 @@ applied to a bounded set
 #### Features
 
 * optional global tolerance setting for numeric comparisons([#1510](https://github.com/JuliaReach/LazySets.jl/pull/1510))
-* concrete Minkowski sum in halfspace representation ([#1508](https://github.com/JuliaReach/LazySets.jl/pull/1508/))
+* concrete Minkowski sum in halfspace representation ([#1508](https://github.com/JuliaReach/LazySets.jl/pull/1508))
+* added lazy `AffineMap` set type ([#1360](https://github.com/JuliaReach/LazySets.jl/pull/1360))
 
 #### Enhancements
 
