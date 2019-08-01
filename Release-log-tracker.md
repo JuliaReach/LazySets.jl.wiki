@@ -33,6 +33,7 @@ applied to a bounded set
 * faster intersection check between `CartesianProductArray` and `AbstractHyperrectangle` ([#1458](https://github.com/JuliaReach/LazySets.jl/pull/1458))
 * faster support vector/function for `BallInf` ([#1466](https://github.com/JuliaReach/LazySets.jl/pull/1466))
 * use `LazySets._rtol` in the `Approximations` module instead of `TOL` ([#1554](https://github.com/JuliaReach/LazySets.jl/pull/1554))
+* faster `vertices_list` for `AbstractHyperrectangle`s (particularly flat ones) ([#1467](https://github.com/JuliaReach/LazySets.jl/pull/1467))
 
 #### Bugfixes
 
