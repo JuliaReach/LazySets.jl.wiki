@@ -31,7 +31,7 @@ applied to a bounded set
 * asserted compactness in some support-function methods of `Intersection` and generalized to `AbstractPolyhedron` ([#1517](https://github.com/JuliaReach/LazySets.jl/pull/1517))
 * faster intersection check between `CartesianProductArray` and `AbstractHyperrectangle` ([#1458](https://github.com/JuliaReach/LazySets.jl/pull/1458))
 * faster support vector/function for `BallInf` ([#1466](https://github.com/JuliaReach/LazySets.jl/pull/1466))
-* use `_rtol` in Approximations module ([#1554](https://github.com/JuliaReach/LazySets.jl/pull/1554))
+* use `_rtol` in Approximations module, which is now easy to set ([#1554](https://github.com/JuliaReach/LazySets.jl/pull/1554))
 
 #### Bugfixes
 
