@@ -18,6 +18,7 @@ applied to a bounded set
 * added lazy `AffineMap` set type ([#1360](https://github.com/JuliaReach/LazySets.jl/pull/1360))
 * support function for `Rectification` ([#1381](https://github.com/JuliaReach/LazySets.jl/pull/1381))
 * added `CustomDirections` and `isbounding` methods for `AbstractDirections` ([#1293](https://github.com/JuliaReach/LazySets.jl/pull/1293))
+* added concrete rectification for hyperrectangular sets ([#1552](https://github.com/JuliaReach/LazySets.jl/pull/1552))
 
 #### Enhancements
 
