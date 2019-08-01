@@ -17,6 +17,7 @@ applied to a bounded set
 * concrete Minkowski sum in halfspace representation ([#1508](https://github.com/JuliaReach/LazySets.jl/pull/1508))
 * added lazy `AffineMap` set type ([#1360](https://github.com/JuliaReach/LazySets.jl/pull/1360))
 * support function for `Rectification` ([#1381](https://github.com/JuliaReach/LazySets.jl/pull/1381))
+* added `CustomDirections` and `isbounding` methods for `AbstractDirections` ([#1293](https://github.com/JuliaReach/LazySets.jl/pull/1293))
 
 #### Enhancements
 
