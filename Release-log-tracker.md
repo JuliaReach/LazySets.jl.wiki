@@ -38,4 +38,4 @@ applied to a bounded set
 * fixed `is_intersection_empty` of `Universe` and `Hyperplane`
 ([#1501](https://github.com/JuliaReach/LazySets.jl/pull/1501))
 * conversion from a `Polyhedra.Halfspace` whose normal direction is ignored ([#1542](https://github.com/JuliaReach/LazySets.jl/pull/1542))
-* fixed repeated-constraint removal in HPolyhedron ([#1549](https://github.com/JuliaReach/LazySets.jl/pull/1549))
+* fixed repeated-constraint removal from list of constraints ([#1549](https://github.com/JuliaReach/LazySets.jl/pull/1549))
