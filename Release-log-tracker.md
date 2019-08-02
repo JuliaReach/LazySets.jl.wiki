@@ -1,5 +1,9 @@
 Here we collect the new features, bug fixes, etc. for the next release.
 
+#### Announcements
+
+* the functionality of the `Approximations` module is now exported (this adds the new package requirement `Reexport`) ([#1567](https://github.com/JuliaReach/LazySets.jl/pull/1567))
+
 #### Breaking changes
 
 * we now return a `Diagonal` matrix for `get_A(::ResetMap)`
