@@ -23,6 +23,7 @@ applied to a bounded set
 * support function for `Rectification` ([#1381](https://github.com/JuliaReach/LazySets.jl/pull/1381))
 * added `CustomDirections` and `isbounding` methods for `AbstractDirections` ([#1293](https://github.com/JuliaReach/LazySets.jl/pull/1293))
 * added concrete rectification for hyperrectangular sets ([#1552](https://github.com/JuliaReach/LazySets.jl/pull/1552))
+* added `constraints_list` of a polyhedral `MinkowskiSum` ([#1569](https://github.com/JuliaReach/LazySets.jl/pull/1569))
 
 #### Enhancements
 
