@@ -37,6 +37,7 @@ applied to a bounded set
 * use `LazySets._rtol` in the `Approximations` module instead of `TOL` ([#1554](https://github.com/JuliaReach/LazySets.jl/pull/1554))
 * faster `vertices_list` for `AbstractHyperrectangle`s (particularly flat ones) ([#1467](https://github.com/JuliaReach/LazySets.jl/pull/1467))
 * remove redundancies in zonotope's vertices list ([#1550](https://github.com/JuliaReach/LazySets.jl/pull/1550))
+* generalized inclusion check of a `LazySet` in a polyhedral `LazySet` (previously: `LazySet` in an `AbstractPolyhedron`) ([#1566](https://github.com/JuliaReach/LazySets.jl/pull/1566))
 
 #### Bugfixes
 
