@@ -14,6 +14,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 # RELEASE LOG FOR v1.16.0
 
+This release was prepared during JuliaReachDays1, for more information see https://github.com/JuliaReach/JuliaReach-website/wiki#juliareach-days-1---ist-austria-july-29-aug-2-2019.
+
 #### Announcements
 
 * the functionality of the `Approximations` module is now exported (this adds the new package requirement `Reexport`) ([#1567](https://github.com/JuliaReach/LazySets.jl/pull/1567))
