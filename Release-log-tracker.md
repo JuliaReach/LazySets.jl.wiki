@@ -8,6 +8,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Enhancements
 
+- the function `project` is now exported by default from the `LazySets.Approximations` module https://github.com/JuliaReach/LazySets.jl/pull/1571
+
 #### Bugfixes
 
 ---
