@@ -15,7 +15,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 ---
 
-# RELEASE LOG FOR v1.16.0
+# RELEASE [LOG FOR v1.16.0](https://github.com/JuliaRegistries/General/pull/2487)
 
 This release was prepared during JuliaReachDays1, for more information see https://github.com/JuliaReach/JuliaReach-website/wiki#juliareach-days-1---ist-austria-july-29-aug-2-2019.
 
