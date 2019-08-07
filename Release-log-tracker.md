@@ -9,6 +9,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Enhancements
 
 - the function `project` is now exported from the `LazySets.Approximations` module ([#1571](https://github.com/JuliaReach/LazySets.jl/pull/1571))
+- more efficient `ngens` method for `AbstractHyperrectangle` ([#1573](https://github.com/JuliaReach/LazySets.jl/pull/1573))
 
 #### Bugfixes
 
