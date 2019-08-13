@@ -8,6 +8,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
 
+* a new `underapproximate` function to compute underapproximations of convex sets ([#1551](https://github.com/JuliaReach/LazySets.jl/pull/1551))
+
 #### Enhancements
 
 - the function `project` is now exported from the `LazySets.Approximations` module ([#1571](https://github.com/JuliaReach/LazySets.jl/pull/1571))
