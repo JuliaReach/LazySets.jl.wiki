@@ -19,3 +19,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Bugfixes
 
 - fixed `CDDLib` interface for `Rational` numbers ([#1596](https://github.com/JuliaReach/LazySets.jl/pull/1596))
+- fixed the `minkowski_sum` method for general `LazySets` ([#1595](https://github.com/JuliaReach/LazySets.jl/pull/1595))
