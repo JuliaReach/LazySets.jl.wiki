@@ -17,3 +17,5 @@ Here we collect the new features, bug fixes, etc. for the next release.
 - Robust set membership for AbstractHyperrectangle ([#1577](https://github.com/JuliaReach/LazySets.jl/pull/1577))
 
 #### Bugfixes
+
+- fixed `CDDLib` interface for `Rational` numbers ([#1596](https://github.com/JuliaReach/LazySets.jl/pull/1596))
