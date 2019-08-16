@@ -9,6 +9,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Features
 
 * a new `underapproximate` function to compute underapproximations of convex sets ([#1551](https://github.com/JuliaReach/LazySets.jl/pull/1551))
+* added `overapproximate` for an interval linear map of a zonotope ([#1427](https://github.com/JuliaReach/LazySets.jl/pull/1427))
 
 #### Enhancements
 
