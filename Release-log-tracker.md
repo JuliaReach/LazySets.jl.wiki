@@ -16,12 +16,13 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 - the function `project` is now exported from the `LazySets.Approximations` module ([#1571](https://github.com/JuliaReach/LazySets.jl/pull/1571))
 - more efficient `ngens` method for `AbstractHyperrectangle` ([#1573](https://github.com/JuliaReach/LazySets.jl/pull/1573))
-- Robust set membership for AbstractHyperrectangle ([#1577](https://github.com/JuliaReach/LazySets.jl/pull/1577))
+- robust set membership for AbstractHyperrectangle ([#1577](https://github.com/JuliaReach/LazySets.jl/pull/1577))
+- make `Translation` of `LinearMap` an `AffineMap` ([#1553](https://github.com/JuliaReach/LazySets.jl/pull/1553))
 
 #### Bugfixes
 
 - fixed the concrete minkowski sum of polygons with small number of vertices ([#1601](https://github.com/JuliaReach/LazySets.jl/pull/1601))
-
 - fixed `CDDLib` interface for `Rational` numbers ([#1596](https://github.com/JuliaReach/LazySets.jl/pull/1596))
 - fixed the `minkowski_sum` method for general `LazySets` ([#1595](https://github.com/JuliaReach/LazySets.jl/pull/1595))
 - fixed a typo in `export minkowsi_sum` ([#1598](https://github.com/JuliaReach/LazySets.jl/pull/1598))
+- fixed missing type parameter in `Translation` constructor (could cause an _unreachable reached_ error) ([#1553](https://github.com/JuliaReach/LazySets.jl/pull/1553))
