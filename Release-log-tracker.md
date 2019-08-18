@@ -12,7 +12,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 ---
 
-# RELEASE LOG FOR LazySets v0.1.17.0
+# RELEASE LOG FOR LazySets v1.17.0
 
 #### Announcements
 
