@@ -5,6 +5,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Breaking changes
 
 - removed `CartesianProduct` constructor from an array; use `CartesianProductArray` instead ([#1580](https://github.com/JuliaReach/LazySets.jl/pull/1580))
+- the previous `default_lp_solver` got renamed to `default_lp_solver_polyhedra` ([#1620](https://github.com/JuliaReach/LazySets.jl/pull/1620))
+- we use a new default LP solver for `Rational` numbers, which may break previously-working code; if that causes problems, consider converting to `Float64` first ([#1620](https://github.com/JuliaReach/LazySets.jl/pull/1620))
 
 #### Features
 
@@ -18,6 +20,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 - more efficient `ngens` method for `AbstractHyperrectangle` ([#1573](https://github.com/JuliaReach/LazySets.jl/pull/1573))
 - robust set membership for AbstractHyperrectangle ([#1577](https://github.com/JuliaReach/LazySets.jl/pull/1577))
 - make `Translation` of `LinearMap` an `AffineMap` ([#1553](https://github.com/JuliaReach/LazySets.jl/pull/1553))
+- the default LP solver is now chosen centrally in `default_lp_solver`, which uses an `:Exact` solver for `Rational`s ([#1620](https://github.com/JuliaReach/LazySets.jl/pull/1620))
 
 #### Bugfixes
 
