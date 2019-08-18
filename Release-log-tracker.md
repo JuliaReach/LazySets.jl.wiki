@@ -2,6 +2,20 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Announcements
 
+#### Breaking changes
+
+#### Features
+
+#### Enhancements
+
+#### Bug-fixes
+
+---
+
+# RELEASE LOG FOR LazySets v0.1.17.0
+
+#### Announcements
+
 First-time contributors:
 
 - [@ueliwechsler](https://github.com/ueliwechsler)
