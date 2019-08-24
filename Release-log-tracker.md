@@ -6,6 +6,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
 
+* added `hausdorff_distance` function to compute the Hausdorff distance between two sets ([#1538](https://github.com/JuliaReach/LazySets.jl/pull/1538))
+
 #### Enhancements
 
 #### Bug-fixes
