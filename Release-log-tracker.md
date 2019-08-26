@@ -7,7 +7,10 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Features
 
 * added `hausdorff_distance` function to compute the Hausdorff distance between two sets ([#1538](https://github.com/JuliaReach/LazySets.jl/pull/1538))
-* alternative `Zonotope` overapproximation of the convex hull of two zonotopes ([#1397](https://github.com/JuliaReach/LazySets.jl/pull/1397))
+* added alternative `Zonotope` overapproximation of the convex hull of two zonotopes ([#1397](https://github.com/JuliaReach/LazySets.jl/pull/1397))
+* added concrete `intersection` between `CartesianProductArray` and `AbstractPolyhedron` ([#1608](https://github.com/JuliaReach/LazySets.jl/pull/1608))
+* added concrete `convex_hull` of polytopic sets ([#1637](https://github.com/JuliaReach/LazySets.jl/pull/1637))
+* added `implementing_sets` function to obtain the list of `LazySet` types that implement a set operation ([#1616](https://github.com/JuliaReach/LazySets.jl/pull/1616))
 
 #### Enhancements
 
