@@ -17,3 +17,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Bug-fixes
 
 * fixed ambiguities for lazy `Intersection` of polyhedra ([#1354](https://github.com/JuliaReach/LazySets.jl/pull/1354))
+* fixed set membership test for `VPolytope` ([#1646](https://github.com/JuliaReach/LazySets.jl/pull/1646))
