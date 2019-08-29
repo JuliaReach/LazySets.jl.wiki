@@ -6,6 +6,22 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
 
+#### Enhancements
+
+#### Bug-fixes
+
+* fixed compilation problems on Windows due to type parameters ([#1640](https://github.com/JuliaReach/LazySets.jl/pull/1640))
+
+---
+
+RELEASE LOG FOR v1.18
+
+#### Announcements
+
+#### Breaking changes
+
+#### Features
+
 * added `hausdorff_distance` function to compute the Hausdorff distance between two sets ([#1538](https://github.com/JuliaReach/LazySets.jl/pull/1538))
 * added alternative `Zonotope` overapproximation of the convex hull of two zonotopes ([#1397](https://github.com/JuliaReach/LazySets.jl/pull/1397))
 * added concrete `intersection` between `CartesianProductArray` and `AbstractPolyhedron` ([#1608](https://github.com/JuliaReach/LazySets.jl/pull/1608))
@@ -19,19 +35,3 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 * fixed ambiguities for lazy `Intersection` of polyhedra ([#1354](https://github.com/JuliaReach/LazySets.jl/pull/1354))
 * fixed set membership test for `VPolytope` ([#1646](https://github.com/JuliaReach/LazySets.jl/pull/1646))
-
----
-
-# New release log
-
-#### Announcements
-
-#### Breaking changes
-
-#### Features
-
-#### Enhancements
-
-#### Bug-fixes
-
-* fixed compilation problems on Windows due to type parameters ([#1640](https://github.com/JuliaReach/LazySets.jl/pull/1640))
