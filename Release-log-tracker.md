@@ -11,6 +11,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Enhancements
 
 - revised lazy-map constructors ([#1627](https://github.com/JuliaReach/LazySets.jl/pull/1627))
+- added a dimensional check in the zonotope constructor ([#1664](https://github.com/JuliaReach/LazySets.jl/pull/1664))
 
 #### Bug-fixes
 
