@@ -8,6 +8,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
 
+- rejection sampling for an arbitrary `LazySet` ([#1612](https://github.com/JuliaReach/LazySets.jl/pull/1612))
+
 #### Enhancements
 
 - revised lazy-map constructors ([#1627](https://github.com/JuliaReach/LazySets.jl/pull/1627))
@@ -15,3 +17,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Bug-fixes
 
+- 
