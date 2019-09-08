@@ -19,4 +19,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Bug-fixes
 
-- 
+- fix a 4-point convex hull special case when the points are aligned ([#1673](https://github.com/JuliaReach/LazySets.jl/pull/1673))
