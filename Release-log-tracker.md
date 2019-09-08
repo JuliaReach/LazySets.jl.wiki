@@ -9,6 +9,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Features
 
 - rejection sampling for an arbitrary `LazySet` ([#1612](https://github.com/JuliaReach/LazySets.jl/pull/1612))
+- overapproximation of `ResetMap` by `CartesianProductArray` ([#1677](https://github.com/JuliaReach/LazySets.jl/pull/1677))
 
 #### Enhancements
 
