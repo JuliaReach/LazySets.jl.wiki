@@ -18,4 +18,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Bug-fixes
 
-- 
+- fixed plotting of empty polyhedra ([#1706](https://github.com/JuliaReach/LazySets.jl/pull/1706))
