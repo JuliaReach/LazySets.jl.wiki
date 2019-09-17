@@ -4,7 +4,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Breaking changes
 
-- 
+- upgrade `JuMP` to v0.20 ([#1668](https://github.com/JuliaReach/LazySets.jl/pull/1668))
 
 #### Features
 
