@@ -15,6 +15,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Enhancements
 
 - fixed compatibility for Julia v1.2 ([#1675](https://github.com/JuliaReach/LazySets.jl/pull/1675))
+- allow creation of `Polyhedra` backend with arbitrary numeric type ([#1710](https://github.com/JuliaReach/LazySets.jl/pull/1710))
 
 #### Bug-fixes
 
