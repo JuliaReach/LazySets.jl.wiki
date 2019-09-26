@@ -6,7 +6,7 @@ This release is compatible with the new Julia version 1.2 and the upcoming Julia
 
 #### Breaking changes
 
-- 
+- allow `AbstractVector`s in `Hyperrectangle` fields ([#1717](https://github.com/JuliaReach/LazySets.jl/pull/1717))
 
 #### Features
 
