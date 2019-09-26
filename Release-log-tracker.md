@@ -18,4 +18,4 @@ This release is compatible with the new Julia version 1.2 and the upcoming Julia
 
 #### Bug-fixes
 
--
+- remove duplicate vertex when applying `convex_hull` to a set consisting of a single point ([#1718](https://github.com/JuliaReach/LazySets.jl/pull/1718))
