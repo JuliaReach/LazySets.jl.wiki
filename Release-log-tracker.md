@@ -14,7 +14,7 @@ This release is compatible with the new Julia version 1.2 and the upcoming Julia
 
 #### Enhancements
 
-- 
+- faster method for `isdisjoint(::CartesianProductArray, ::HalfSpace)` ([#1730](https://github.com/JuliaReach/LazySets.jl/pull/1730))
 
 #### Bug-fixes
 
