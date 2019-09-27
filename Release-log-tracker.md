@@ -12,6 +12,7 @@ This release is compatible with the new Julia version 1.2 and the upcoming Julia
 #### Features
 
 - added functions to (de)activate assertions ([#1732](https://github.com/JuliaReach/LazySets.jl/pull/1732))
+- added `isoperation` and `isoperationtype` functions ([#1734](https://github.com/JuliaReach/LazySets.jl/pull/1734))
 
 #### Enhancements
 
