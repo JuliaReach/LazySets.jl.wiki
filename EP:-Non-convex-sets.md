@@ -1,6 +1,6 @@
 LazySets enhancement proposal: Non-convex sets (DRAFT)
 
-**Problem:** Certain set representations existing in LazySets admit non-convex instances, such as `UnionSet`. Can we do something about this, to further integrate these set representations into the library?
+**Problem:** Certain set representations existing in LazySets admit non-convex instances, such as `UnionSet`. However, they do not subtype `LazySet` hence lots of functionality which makes sense mathematically is not available. Can we do something about this, to further integrate these set representations into the library?
 
 **Related issues:**
 
