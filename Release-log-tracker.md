@@ -18,6 +18,7 @@ This release is compatible with the new Julia version 1.2 and the upcoming Julia
 
 - faster method for `isdisjoint(::CartesianProductArray, ::HalfSpace)` ([#1730](https://github.com/JuliaReach/LazySets.jl/pull/1730))
 - made `box_approximation` and `ballinf_approximation` aliases of `overapproximate` ([#1716](https://github.com/JuliaReach/LazySets.jl/pull/1716))
+- added option to compute support function for lazy `Intersection` containing a polyhedron with the (imprecise but cheap) fallback implementation ([#1749](https://github.com/JuliaReach/LazySets.jl/pull/1749))
 
 #### Bug-fixes
 
