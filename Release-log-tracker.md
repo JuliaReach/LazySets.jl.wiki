@@ -25,3 +25,4 @@ Continuous integration under Windows has been added ([#1739](https://github.com/
 #### Bug-fixes
 
 - remove duplicate vertex when applying `convex_hull` to a set or list consisting of a single point ([#1718](https://github.com/JuliaReach/LazySets.jl/pull/1718))
+- fixed `constrained_dimensions` of an empty polyhedron ([#1752](https://github.com/JuliaReach/LazySets.jl/pull/1752))
