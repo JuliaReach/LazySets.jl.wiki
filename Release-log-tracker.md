@@ -21,6 +21,7 @@ Continuous integration under Windows has been added ([#1739](https://github.com/
 - made `box_approximation` and `ballinf_approximation` aliases of `overapproximate` ([#1716](https://github.com/JuliaReach/LazySets.jl/pull/1716))
 - added option to compute support function for lazy `Intersection` containing a polyhedron with the (imprecise but cheap) fallback implementation ([#1749](https://github.com/JuliaReach/LazySets.jl/pull/1749))
 - inner constructor check in `SparseMatrixExp` ([#1743](https://github.com/JuliaReach/LazySets.jl/pull/1743))
+- faster support function/vector for `CartesianProductArray` and sparse direction vector ([#1735](https://github.com/JuliaReach/LazySets.jl/pull/1735))
 
 #### Bug-fixes
 
