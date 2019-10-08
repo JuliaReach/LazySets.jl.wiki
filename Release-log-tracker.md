@@ -24,8 +24,10 @@ Continuous integration under Windows has been added ([#1739](https://github.com/
 - inner constructor check in `SparseMatrixExp` ([#1743](https://github.com/JuliaReach/LazySets.jl/pull/1743))
 - faster support function/vector for `CartesianProductArray` and sparse direction vector ([#1735](https://github.com/JuliaReach/LazySets.jl/pull/1735))
 - conversion from `IntervalArithmetic.IntervalBox` to `LazySets.Hyperrectangle` now preserves the representation of intervals as static arrays ([#1763](https://github.com/JuliaReach/LazySets.jl/pull/1763))
+- various documentation improvements ([#1762](https://github.com/JuliaReach/LazySets.jl/pull/1762), [#1750](https://github.com/JuliaReach/LazySets.jl/pull/1750))
 
 #### Bug-fixes
+
 
 - remove duplicate vertex when applying `convex_hull` to a set or list consisting of a single point ([#1718](https://github.com/JuliaReach/LazySets.jl/pull/1718))
 - fixed `constrained_dimensions` of a polyhedron without constraints ([#1752](https://github.com/JuliaReach/LazySets.jl/pull/1752))
