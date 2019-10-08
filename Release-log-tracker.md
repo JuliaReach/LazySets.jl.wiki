@@ -14,6 +14,7 @@ Continuous integration under Windows has been added ([#1739](https://github.com/
 
 - added functions to (de)activate assertions ([#1732](https://github.com/JuliaReach/LazySets.jl/pull/1732))
 - added `isoperation` and `isoperationtype` functions ([#1734](https://github.com/JuliaReach/LazySets.jl/pull/1734))
+- added conversion between `LazySets.Interval` and `IntervalArithmetic.Interval` ([#1764](https://github.com/JuliaReach/LazySets.jl/pull/1764))
 
 #### Enhancements
 
