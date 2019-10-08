@@ -6,7 +6,11 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 This release is compatible with the new Julia version 1.2 and the upcoming Julia version 1.3.
 Continuous integration under Windows has been added ([#1739](https://github.com/JuliaReach/LazySets.jl/pull/1739)).
- 
+
+First-time contributors for this release:
+
+@tacuaaa
+
 #### Breaking changes
 
 - allow `AbstractVector`s in `Hyperrectangle` fields ([#1717](https://github.com/JuliaReach/LazySets.jl/pull/1717))
