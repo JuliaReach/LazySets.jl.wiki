@@ -19,5 +19,5 @@ This release is compatible with the current stable Julia v1.2 and the upcoming J
 
 #### Bug-fixes
 
-
-- fix division by zero in constraints list of Zonotope ([#1773](https://github.com/JuliaReach/LazySets.jl/pull/1773))
+- fixed division by zero in `constraints_list` of `Zonotope`s ([#1773](https://github.com/JuliaReach/LazySets.jl/pull/1773))
+- fixed `constraints_list` of `Zonotope`s with sparse generator matrix ([#1774](https://github.com/JuliaReach/LazySets.jl/pull/1774))
