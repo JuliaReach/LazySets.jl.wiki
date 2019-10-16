@@ -15,7 +15,7 @@ This release is compatible with the current stable Julia v1.2 and the upcoming J
 #### Enhancements
 
 - added options to `linear_map` for 1) using the constraint representation without invertibility check, 2) using the vertex representation for invertible matrices, and 3) passing the inverse matrix directly ([#1713](https://github.com/JuliaReach/LazySets.jl/pull/1713))
-- overload `overapproximate` for the reduction of the order of a zonotope ((https://github.com/JuliaReach/LazySets.jl/pull/1766)[#1766])
+- overload `overapproximate` for the reduction of the order of a zonotope ([#1766](https://github.com/JuliaReach/LazySets.jl/pull/1766))
 
 #### Bug-fixes
 
