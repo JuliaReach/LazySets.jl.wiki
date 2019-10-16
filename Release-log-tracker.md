@@ -20,4 +20,4 @@ This release is compatible with the current stable Julia v1.2 and the upcoming J
 #### Bug-fixes
 
 
-- 
+- fix division by zero in constraints list of Zonotope ([#1773](https://github.com/JuliaReach/LazySets.jl/pull/1773))
