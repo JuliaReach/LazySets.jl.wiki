@@ -6,7 +6,7 @@ This release is compatible with the current stable Julia v1.2 and the upcoming J
 
 #### Breaking changes
 
-- changed interface of `linear_map` for polyhedra (option `use_inv` is now part of the more general option `algorithm`) ([#1713](https://github.com/JuliaReach/LazySets.jl/pull/1713))
+- changed interface of `linear_map` for polyhedra: option `use_inv` is now part of the more general option `algorithm` ([#1713](https://github.com/JuliaReach/LazySets.jl/pull/1713)) and the default algorithm is chosen consistently (in particular we check for full row rank for `"division"` algorithm) ([#1777](https://github.com/JuliaReach/LazySets.jl/pull/1777))
 
 #### Features
 
