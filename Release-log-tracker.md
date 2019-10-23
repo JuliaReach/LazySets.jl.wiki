@@ -11,6 +11,7 @@ This release is compatible with the current stable Julia v1.2 and the upcoming J
 #### Features
 
 - added `chebyshev_center` function for polyhedra and `Ball2` ([#1696](https://github.com/JuliaReach/LazySets.jl/pull/1696))
+- added lazy `Bloating` operation ([#1778](https://github.com/JuliaReach/LazySets.jl/pull/1778))
 
 #### Enhancements
 
