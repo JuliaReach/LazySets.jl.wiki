@@ -3,6 +3,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Announcements
 
 This release is compatible with the current stable Julia v1.2 and the upcoming Julia v1.3.
+Upper bounds have been added to all dependencies ([#1782](https://github.com/JuliaReach/LazySets.jl/pull/1782)), as required by the new [automatic merging mechanism for the General registry](https://discourse.julialang.org/t/announcement-automatic-merging-for-the-general-registry/29961).
 
 #### Breaking changes
 
