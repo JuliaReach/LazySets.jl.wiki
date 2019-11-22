@@ -11,7 +11,9 @@ LazySets enhancement proposal: Non-convex sets (DRAFT)
 **Idea:**
 
 Define a function `isconvextype` such that:
+
     - it is `true` if the given type is known to admit convex instances only,
+
     - otherwise it is `false`
 
 In addition (is this needed at all? is it hard to compute?) define a new `isconvex` that works on *instances* of set tyes.
