@@ -7,7 +7,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
 
-- Set difference between axis-aligned boxes ([#1790](https://github.com/JuliaReach/LazySets.jl/pull/1790))
+- x([#x](https://github.com/JuliaReach/LazySets.jl/pull/x))
 
 #### Enhancements
 
