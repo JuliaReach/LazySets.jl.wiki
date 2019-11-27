@@ -7,7 +7,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
 
-- x([#x](https://github.com/JuliaReach/LazySets.jl/pull/x))
+- Membership check for lazy M-sum of abstract singleton and set ([#1795](https://github.com/JuliaReach/LazySets.jl/pull/1795))
 
 #### Enhancements
 
