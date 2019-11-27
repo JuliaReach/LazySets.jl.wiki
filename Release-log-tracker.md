@@ -11,7 +11,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Enhancements
 
-- 
+- The inclusion check of a polytopic set `P` and a set `S` now uses the *constraints* lists of `S` as default, and support function evaluation of `P`, if possible; otherwise uses the vertices list of `P` as before ([#1796](https://github.com/JuliaReach/LazySets.jl/pull/1796))
 
 #### Bug-fixes
 
