@@ -18,6 +18,8 @@ Define a function `isconvextype` such that:
 
 Note: one could also define an `isconvex` that works on values. However, that may be hard to decide for some types.
 
+Make non-convex sets be `<:LazySet` as well.
+
 ## Motivations
 
 - Doing `UnionSet <: LazySet` will automatically give more functionality to this (and other non-convex representations).
