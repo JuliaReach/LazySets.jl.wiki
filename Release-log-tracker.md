@@ -15,4 +15,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Bug-fixes
 
--
+- Inclusion check between hyperrectangular set is now robust ([#1810](https://github.com/JuliaReach/LazySets.jl/pull/1810))
