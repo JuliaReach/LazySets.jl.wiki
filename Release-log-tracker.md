@@ -8,6 +8,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Features
 
 - Membership check for lazy M-sum of abstract singleton and set ([#1795](https://github.com/JuliaReach/LazySets.jl/pull/1795))
+- Conversion of lazy convex hull of singletons to VPolytope ([#1817](https://github.com/JuliaReach/LazySets.jl/pull/1817))
 
 #### Enhancements
 
