@@ -20,7 +20,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 - Membership function for a `Ball2` now uses `Tolerance` ([#1825](https://github.com/JuliaReach/LazySets.jl/pull/1825))
 - Faster hyperrectangle support function for a vector with a single component ([#1785](https://github.com/JuliaReach/LazySets.jl/pull/1785))
 - Concretely type linear constraint arrays in internal usage ([#1803](https://github.com/JuliaReach/LazySets.jl/pull/1803))
-
+- Update some manual examples with respect to the refinement argument ([#1830](https://github.com/JuliaReach/LazySets.jl/pull/1830))
+ 
 #### Bug-fixes
 
 - Inclusion check between hyperrectangular set is now robust ([#1810](https://github.com/JuliaReach/LazySets.jl/pull/1810))
