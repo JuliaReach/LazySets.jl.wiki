@@ -19,6 +19,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 - The inclusion check of a polytopic set `P` and a set `S` now uses the *constraints* lists of `S` as default, and support function evaluation of `P`, if possible; otherwise uses the vertices list of `P` as before. A new `algorithm` keyword allows to choose which method to use. ([#1796](https://github.com/JuliaReach/LazySets.jl/pull/1796))
 - Membership function for a `Ball2` now uses `Tolerance` ([#1825](https://github.com/JuliaReach/LazySets.jl/pull/1825))
 - Faster hyperrectangle support function for a vector with a single component ([#1785](https://github.com/JuliaReach/LazySets.jl/pull/1785))
+- Concretely type linear constraint arrays in internal usage ([#1803](https://github.com/JuliaReach/LazySets.jl/pull/1803))
 
 #### Bug-fixes
 
