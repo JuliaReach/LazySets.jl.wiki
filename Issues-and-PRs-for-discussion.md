@@ -4,6 +4,8 @@
 
 - https://github.com/JuliaReach/LazySets.jl/issues/1485 : We need to test if changing the tolerance works as expected.
 
+- https://github.com/JuliaReach/LazySets.jl/issues/215
+
 ## Docs
 
 - https://github.com/JuliaReach/LazySets.jl/wiki/EP:-Documentation
