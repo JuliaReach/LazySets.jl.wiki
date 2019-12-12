@@ -7,3 +7,7 @@
 ## Docs
 
 - https://github.com/JuliaReach/LazySets.jl/wiki/EP:-Documentation
+
+## Technical issues
+
+- https://github.com/JuliaReach/LazySets.jl/pull/1818
