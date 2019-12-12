@@ -25,3 +25,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 - Inclusion check between hyperrectangular set is now robust ([#1810](https://github.com/JuliaReach/LazySets.jl/pull/1810))
 - Fix order 0 for taylor model to zonotope conversion ([#1820](https://github.com/JuliaReach/LazySets.jl/pull/1820))
+- Add missing function for approximate permutation check ([#1833](https://github.com/JuliaReach/LazySets.jl/pull/1833))
