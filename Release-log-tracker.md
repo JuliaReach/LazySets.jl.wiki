@@ -12,6 +12,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 - Robust equivalence check for sets, using double inclusion ([#1819](https://github.com/JuliaReach/LazySets.jl/pull/1819))
 - Volume function for hyperrectangular sets ([#1812](https://github.com/JuliaReach/LazySets.jl/pull/1812))
 - Volume function for the ball in the 2-norm ([#1829](https://github.com/JuliaReach/LazySets.jl/pull/1829))
+- Concrete minkowski sum with singleton ([#1831](https://github.com/JuliaReach/LazySets.jl/pull/1831))
 
 #### Enhancements
 
