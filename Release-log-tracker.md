@@ -22,6 +22,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 - Concretely type linear constraint arrays in internal usage ([#1803](https://github.com/JuliaReach/LazySets.jl/pull/1803))
 - Update some manual examples with respect to the refinement argument ([#1830](https://github.com/JuliaReach/LazySets.jl/pull/1830))
 - Robust getfield comparison ([#1824](https://github.com/JuliaReach/LazySets.jl/pull/1824))
+- We now print an informative error message if a required external package is missing ([#1808](https://github.com/JuliaReach/LazySets.jl/pull/1808))
 
 #### Bug-fixes
 
