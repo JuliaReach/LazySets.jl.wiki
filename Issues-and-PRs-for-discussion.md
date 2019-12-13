@@ -12,6 +12,8 @@
 
 ## Technical issues
 
-- https://github.com/JuliaReach/LazySets.jl/pull/1818
+- Volume computation using branch and prune:
+    - https://github.com/JuliaReach/LazySets.jl/pull/1818
+
 - Using JuMP
     - Example to avoid doing the same problem from scratch if a similar problem is used multiple times: https://discourse.julialang.org/t/how-can-i-significantly-improve-the-speed-of-this-linear-programming-problem-in-jump/32125/4
