@@ -1,7 +1,12 @@
 Here we collect the new features, bug fixes, etc. for the next release.
 
+## Release log for v1.24.0
+
 #### Announcements
 
+First time contributor:
+
+- @dfcaporale
 
 #### Breaking changes
 
