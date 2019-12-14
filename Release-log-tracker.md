@@ -4,7 +4,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 Contributors for this release:
 
-- Marcelo Forets ([@dfcaporale](https://github.com/mforets))
+- Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
 
 #### Features
@@ -20,13 +20,14 @@ Contributors for this release:
 
 First time contributor:
 
-- Daniel Freire ([dfcaporale](https://github.com/dfcaporale))
+- Daniel Freire ([@dfcaporale](https://github.com/dfcaporale))
 
 Contributors for this release:
 
-- Marcelo Forets ([@dfcaporale](https://github.com/mforets))
+- Marcelo Forets ([@mforets](https://github.com/mforets))
+- Daniel Freire ([@dfcaporale](https://github.com/dfcaporale))
 - Christian Schilling ([@schillic](https://github.com/schillic))
-- Ueli Wechsler ([ueliwechsler](https://github.com/ueliwechsler))
+- Ueli Wechsler ([@ueliwechsler](https://github.com/ueliwechsler))
 
 #### Breaking changes
 
