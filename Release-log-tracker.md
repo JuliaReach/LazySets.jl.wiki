@@ -1,6 +1,13 @@
 Here we collect the new features, bug fixes, etc. for the next release.
 
-## Release log for v1.24.0
+#### Features
+
+- Added the function `isconvextype` to check if a given set type is guaranteed to be convex ([#1834](https://github.com/JuliaReach/LazySets.jl/pull/1834)).
+
+-----
+-----
+
+## RELEASE LOG FOR v1.24.0
 
 #### Announcements
 
