@@ -12,6 +12,7 @@ Contributors for this release:
 #### Features
 
 - Added the function `isconvextype` to check if a given set type is guaranteed to be convex ([#1834](https://github.com/JuliaReach/LazySets.jl/pull/1834)).
+- Special cases for `isconvextype` of the set complement ([#1847](https://github.com/JuliaReach/LazySets.jl/pull/1847))
 
 #### Enhancements
 
