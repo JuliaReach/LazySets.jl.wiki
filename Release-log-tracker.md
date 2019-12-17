@@ -16,4 +16,6 @@ Contributors for this release:
 
 #### Enhancements
 
+- Faster support vector for hyperrectangular sets if the direction is a single entry vector ([#1850](https://github.com/JuliaReach/LazySets.jl/pull/1850))
+
 #### Bug-fixes
