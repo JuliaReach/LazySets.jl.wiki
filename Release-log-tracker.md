@@ -4,6 +4,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 Contributors for this release:
 
+- Daniel Freire ([@dfcaporale](https://github.com/dfcaporale))
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
 
