@@ -12,11 +12,12 @@ Contributors for this release:
 
 #### Features
 
-- Added the function `isconvextype` to check if a given set type is guaranteed to be convex ([#1834](https://github.com/JuliaReach/LazySets.jl/pull/1834)).
+- Added the function `isconvextype` to check if a given set type is guaranteed to be convex ([#1834](https://github.com/JuliaReach/LazySets.jl/pull/1834))
 - Special cases for `isconvextype` of the set complement ([#1847](https://github.com/JuliaReach/LazySets.jl/pull/1847))
 
 #### Enhancements
 
 - Faster support vector for hyperrectangular sets if the direction is a single entry vector ([#1850](https://github.com/JuliaReach/LazySets.jl/pull/1850))
+- Fallback implementation of `overapproximate` with an `HPolytope`, and better error messages ([#1854](https://github.com/JuliaReach/LazySets.jl/pull/1854))
 
 #### Bug-fixes
