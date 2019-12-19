@@ -21,3 +21,5 @@ Contributors for this release:
 - Fallback implementation of `overapproximate` with an `HPolytope`, and better error messages ([#1854](https://github.com/JuliaReach/LazySets.jl/pull/1854))
 
 #### Bug-fixes
+
+- Various fixes in `isconvextype` ([#1860](https://github.com/JuliaReach/LazySets.jl/pull/1860))
