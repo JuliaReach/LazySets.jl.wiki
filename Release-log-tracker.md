@@ -20,6 +20,7 @@ Contributors for this release:
 - Faster support vector for hyperrectangular sets if the direction is a single entry vector ([#1850](https://github.com/JuliaReach/LazySets.jl/pull/1850))
 - Fallback implementation of `overapproximate` with an `HPolytope`, and better error messages ([#1854](https://github.com/JuliaReach/LazySets.jl/pull/1854))
 - Methods for lazy convex hull array of singletons ([#1852](https://github.com/JuliaReach/LazySets.jl/pull/1852))
+- Update documentation of iterative refinement overapproximation ([#1861](https://github.com/JuliaReach/LazySets.jl/pull/1861))
 
 #### Bug-fixes
 
