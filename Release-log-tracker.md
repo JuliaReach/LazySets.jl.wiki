@@ -22,6 +22,7 @@ Contributors for this release:
 - Fallback implementation of `overapproximate` with an `HPolytope`, and better error messages ([#1854](https://github.com/JuliaReach/LazySets.jl/pull/1854))
 - Methods for lazy convex hull array of singletons ([#1852](https://github.com/JuliaReach/LazySets.jl/pull/1852))
 - Update documentation of iterative refinement overapproximation ([#1861](https://github.com/JuliaReach/LazySets.jl/pull/1861))
+- Efficient convert methods for identity ([#1864](https://github.com/JuliaReach/LazySets.jl/pull/1864))
 
 #### Bug-fixes
 
