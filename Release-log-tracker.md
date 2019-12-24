@@ -26,3 +26,7 @@ Contributors for this release:
 #### Bug-fixes
 
 - Various fixes in `isconvextype` ([#1860](https://github.com/JuliaReach/LazySets.jl/pull/1860))
+
+#### Internal changes
+
+- Move `CartesianProductArray` to its own file ([#1865](https://github.com/JuliaReach/LazySets.jl/pull/1865))
