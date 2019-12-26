@@ -24,6 +24,7 @@ Contributors for this release:
 - Update documentation of iterative refinement overapproximation ([#1861](https://github.com/JuliaReach/LazySets.jl/pull/1861))
 - Efficient convert methods for identity ([#1864](https://github.com/JuliaReach/LazySets.jl/pull/1864))
 - Improved docs for `an_element` of a LazySet ([#1869](https://github.com/JuliaReach/LazySets.jl/pull/1869))
+- Add `an_element` function for Polyhedron ([#1868](https://github.com/JuliaReach/LazySets.jl/pull/1868))
 
 #### Bug-fixes
 
