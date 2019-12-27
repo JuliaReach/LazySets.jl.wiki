@@ -33,3 +33,4 @@ Contributors for this release:
 #### Internal changes
 
 - Move `CartesianProductArray` to its own file ([#1865](https://github.com/JuliaReach/LazySets.jl/pull/1865))
+- Move `reflect()` to `LazySet.jl` ([#1873](https://github.com/JuliaReach/LazySets.jl/pull/1873))
