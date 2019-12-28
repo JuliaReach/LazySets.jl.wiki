@@ -29,6 +29,7 @@ Contributors for this release:
 #### Bug-fixes
 
 - Various fixes in `isconvextype` ([#1860](https://github.com/JuliaReach/LazySets.jl/pull/1860))
+- Fixed `vertices_list` of `Zonotope` without generators ([#1882](https://github.com/JuliaReach/LazySets.jl/pull/1882))
 
 #### Internal changes
 
