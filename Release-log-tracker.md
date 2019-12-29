@@ -36,6 +36,6 @@ Contributors for this release:
 
 #### Internal changes
 
-- Move `CartesianProductArray` and `ConvexHullArray` to their own files ([#1865](https://github.com/JuliaReach/LazySets.jl/pull/1865), [#1883](https://github.com/JuliaReach/LazySets.jl/pull/1883))
+- Move `CartesianProductArray`, `ConvexHullArray`, `MinkowskiSumArray`, `UnionSetArray` and `IntersectionArray` to their own files ([#1865](https://github.com/JuliaReach/LazySets.jl/pull/1865), [#1883](https://github.com/JuliaReach/LazySets.jl/pull/1883))
 - Move `reflect()` to `LazySet.jl` ([#1873](https://github.com/JuliaReach/LazySets.jl/pull/1873))
 - Upgrade to using Julia v1.3 in docs builds ([#1877](https://github.com/JuliaReach/LazySets.jl/pull/1877))
