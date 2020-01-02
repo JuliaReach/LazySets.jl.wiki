@@ -9,7 +9,8 @@ Contributors for this release:
 
 #### Breaking changes
 
--
+- Rename `CacheMinkowskiSum` to `CachedMinkowskiSumArray` ([#1891](https://github.com/JuliaReach/LazySets.jl/pull/1891))
+
 
 #### Features
 
