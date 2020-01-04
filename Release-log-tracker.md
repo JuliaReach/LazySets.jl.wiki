@@ -18,7 +18,8 @@ Contributors for this release:
 
 #### Enhancements
 
--
+- Add conversion from M-sum of M-sum array to M-sum array ([#1893](https://github.com/JuliaReach/LazySets.jl/pull/1893))
+
 
 #### Bug-fixes
 
