@@ -30,3 +30,4 @@ Contributors for this release:
 #### Internal changes
 
 - Revision of `Ball1` ([#1894](https://github.com/JuliaReach/LazySets.jl/pull/1894))
+- Remove output-type annotations ([#1897](https://github.com/JuliaReach/LazySets.jl/pull/1897))
