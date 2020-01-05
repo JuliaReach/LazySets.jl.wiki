@@ -19,6 +19,8 @@ Contributors for this release:
 #### Enhancements
 
 - Add conversion from M-sum of M-sum array to M-sum array ([#1893](https://github.com/JuliaReach/LazySets.jl/pull/1893))
+- Add a parameter in iterative refinement structs (`LocalApproximation`, `PolygonalApproximation`) ([#1892](https://github.com/JuliaReach/LazySets.jl/pull/1892))
+
 
 
 #### Bug-fixes
