@@ -29,4 +29,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Revision of `Ball1` ([#1894](https://github.com/JuliaReach/LazySets.jl/pull/1894))
