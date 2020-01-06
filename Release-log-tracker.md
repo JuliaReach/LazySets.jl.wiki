@@ -9,8 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Rename `CacheMinkowskiSum` to `CachedMinkowskiSumArray` ([#1891](https://github.com/JuliaReach/LazySets.jl/pull/1891))
-
+-
 
 #### Features
 
@@ -18,10 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- Add conversion from M-sum of M-sum array to M-sum array ([#1893](https://github.com/JuliaReach/LazySets.jl/pull/1893))
-- Add a parameter in iterative refinement structs (`LocalApproximation`, `PolygonalApproximation`) ([#1892](https://github.com/JuliaReach/LazySets.jl/pull/1892))
-
-
+-
 
 #### Bug-fixes
 
@@ -29,5 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- Revision of `Ball1` ([#1894](https://github.com/JuliaReach/LazySets.jl/pull/1894))
-- Remove output-type annotations ([#1897](https://github.com/JuliaReach/LazySets.jl/pull/1897))
+-
