@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
--
+- Concrete scale of interval ([#1906](https://github.com/JuliaReach/LazySets.jl/pull/1906))
 
 #### Enhancements
 
