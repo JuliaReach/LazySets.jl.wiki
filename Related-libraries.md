@@ -1,5 +1,5 @@
 The following table collects software libraries / tools that are related to the topics covered by LazySets.
-If would like to suggest a missing tool, do not hesitate to open an issue.
+If you would like to suggest a missing tool, do not hesitate to open an issue.
 
 |Tool name|Language|Documentation|
 |---------|--------|----|
@@ -7,3 +7,5 @@ If would like to suggest a missing tool, do not hesitate to open an issue.
 |[polytope](https://github.com/tulip-control/polytope)|Python||
 |[pypoman](https://github.com/stephane-caron/pypoman)|Python||
 |[Stabilitypy](https://github.com/haudren/stabilipy)|Python||
+
+
