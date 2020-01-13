@@ -4,7 +4,7 @@
 
 - https://github.com/JuliaReach/LazySets.jl/issues/1485 : We need to test if changing the tolerance works as expected.
 
-- https://github.com/JuliaReach/LazySets.jl/issues/215 (minor list) << needs to be reviewed again, after v1.26.0
+- https://github.com/JuliaReach/LazySets.jl/issues/215 (minor list) << needs to be reviewed again, after LazySets v1.26.0
 
 - https://github.com/JuliaReach/LazySets.jl/pull/1848 ??
 
