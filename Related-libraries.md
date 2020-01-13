@@ -1,3 +1,5 @@
+The following table collects software libraries that are related to the topics covered by LazySets.
+
 |Tool name|Language|Documentation|
 |---------|--------|----|
 |[HyPro](https://github.com/hypro/hypro)|C++||
