@@ -5,6 +5,7 @@ If you would like to suggest a missing tool, do not hesitate to open an issue.
 |---------|--------|----|
 |[HyPro](https://github.com/hypro/hypro)|C++||
 |[polytope](https://github.com/tulip-control/polytope)|Python||
+|[Polly](https://www.pollylabs.org/)|||
 |[pypoman](https://github.com/stephane-caron/pypoman)|Python||
 |[Stabilitypy](https://github.com/haudren/stabilipy)|Python||
 
