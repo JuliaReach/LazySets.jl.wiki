@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Faster constraints list for interval ([#1908](https://github.com/JuliaReach/LazySets.jl/pull/1908))
+- Faster concrete linear map for interval ([#1907](https://github.com/JuliaReach/LazySets.jl/pull/1907))
 
 
 #### Bug-fixes
