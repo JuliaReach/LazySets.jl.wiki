@@ -5,6 +5,7 @@
 - https://github.com/JuliaReach/LazySets.jl/pull/1896
 - https://github.com/JuliaReach/LazySets.jl/pull/1876
 - https://github.com/JuliaReach/LazySets.jl/pull/1859
+- https://github.com/JuliaReach/LazySets.jl/pull/1918
 
 ## Close issues?
 
