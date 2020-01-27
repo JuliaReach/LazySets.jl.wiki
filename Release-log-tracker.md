@@ -14,6 +14,8 @@ Contributors for this release:
 #### Features
 
 - Concrete scale of interval ([#1906](https://github.com/JuliaReach/LazySets.jl/pull/1906))
+- Plot recipe for unbounded sets ([#1910](https://github.com/JuliaReach/LazySets.jl/pull/1910))
+- Plot recipe for `UnionSet` and `UnionSetArray` ([#1918](https://github.com/JuliaReach/LazySets.jl/pull/1918))
 
 #### Enhancements
 
