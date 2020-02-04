@@ -33,4 +33,4 @@ Contributors for this release:
 
 #### Internal changes
 
--
+- Refactor boundness check for `HPolygon`, making `isbounded(::HPolygon, false)` more efficient ([#1931](https://github.com/JuliaReach/LazySets.jl/pull/1931))
