@@ -5,6 +5,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
+- Marten Lienen ([@cqql](https://github.com/cqql))
 - Christian Schilling ([@schillic](https://github.com/schillic))
 
 #### Breaking changes
@@ -14,6 +15,7 @@ Contributors for this release:
 #### Features
 
 - Array function to extend a matrix by its orthogonal complement ([#1938](https://github.com/JuliaReach/LazySets.jl/pull/1938))
+- New algorithm `"lift"` for the concrete linear map of a polytopic set in half-space representation, and non-invertible (rectangular) matrix `M` with `size(M, 1) > size(M, 2)` ([#1939](https://github.com/JuliaReach/LazySets.jl/pull/1939))
 
 
 #### Enhancements
