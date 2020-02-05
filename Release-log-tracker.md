@@ -13,7 +13,8 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Array function to extend a matrix by its orthogonal complement ([#1938](https://github.com/JuliaReach/LazySets.jl/pull/1938))
+
 
 #### Enhancements
 
