@@ -19,10 +19,10 @@ Contributors for this release:
 - `basetype` function ([#1947](https://github.com/JuliaReach/LazySets.jl/pull/1947))
 - Concrete decomposition using `linear_map` ([#1956](https://github.com/JuliaReach/LazySets.jl/pull/1956))
 
-
 #### Enhancements
 
-- 
+- Extend concrete projection to arbitrary `HalfSpace`s ([#1957](https://github.com/JuliaReach/LazySets.jl/pull/1957))
+- Extend projection to polyhedral sets ([#1957](https://github.com/JuliaReach/LazySets.jl/pull/1957))
 
 #### Bug-fixes
 
