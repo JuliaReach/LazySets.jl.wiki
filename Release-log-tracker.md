@@ -17,6 +17,7 @@ Contributors for this release:
 - Array function to extend a matrix by its orthogonal complement ([#1938](https://github.com/JuliaReach/LazySets.jl/pull/1938))
 - New algorithm `"lift"` for the concrete linear map of a polytopic set in half-space representation, and non-invertible (rectangular) matrix `M` with `size(M, 1) > size(M, 2)` ([#1939](https://github.com/JuliaReach/LazySets.jl/pull/1939))
 - `basetype` function ([#1947](https://github.com/JuliaReach/LazySets.jl/pull/1947))
+- Concrete decomposition using `linear_map` ([#1956](https://github.com/JuliaReach/LazySets.jl/pull/1956))
 
 
 #### Enhancements
