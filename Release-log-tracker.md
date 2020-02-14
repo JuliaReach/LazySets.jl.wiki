@@ -23,6 +23,8 @@ Contributors for this release:
 
 - Extend concrete projection to arbitrary `HalfSpace`s ([#1957](https://github.com/JuliaReach/LazySets.jl/pull/1957))
 - Extend projection to polyhedral sets ([#1957](https://github.com/JuliaReach/LazySets.jl/pull/1957))
+- Pass constructor argument, `remove_redundant_generators`, in the concrete minkowski sum of
+  zonotopes ([#1962](https://github.com/JuliaReach/LazySets.jl/pull/1962)).
 
 #### Bug-fixes
 
