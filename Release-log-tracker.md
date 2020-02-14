@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
--
+- Add a dimension to `EmptySet` ([#1896](https://github.com/JuliaReach/LazySets.jl/pull/1896))
 
 #### Features
 
