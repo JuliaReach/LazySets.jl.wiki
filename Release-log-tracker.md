@@ -1,5 +1,7 @@
 Here we collect the new features, bug fixes, etc. for the next release.
 
+# RELEASE LOG FOR v1.28.0
+
 #### Announcements
 
 Contributors for this release:
