@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Minor type-annotation changes in functions ([#1971](https://github.com/JuliaReach/LazySets.jl/pull/1971))
