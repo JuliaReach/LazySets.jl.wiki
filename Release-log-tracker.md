@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Support `RecipesBase` v0.8 ([#1972](https://github.com/JuliaReach/LazySets.jl/pull/1972))
+- Bump bounds on dependencies ([#1974](https://github.com/JuliaReach/LazySets.jl/pull/1974))
 
 #### Bug-fixes
 
