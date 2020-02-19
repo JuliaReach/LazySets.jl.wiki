@@ -10,11 +10,13 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- The default algorithms in the concrete `linear_map` function for polyhedral sets have been revised and updated, and also their keyword names; the available options are `"inverse"` (or `"inv"`), `"inverse_right"` (or `"inv_right`"), `"elimination"` (or `"elim"`), `"lift"` and `"vrep"` see the documentation of `linear_map` for algorithmic details
+([#1950](https://github.com/JuliaReach/LazySets.jl/pull/1950))
 
 #### Features
 
-- 
+- Concrete projection for unbounded sets ([#1959](https://github.com/JuliaReach/LazySets.jl/pull/1959))
+- Concrete linear map using variable elimination ([#1935](https://github.com/JuliaReach/LazySets.jl/issues/1935))
 
 #### Enhancements
 
