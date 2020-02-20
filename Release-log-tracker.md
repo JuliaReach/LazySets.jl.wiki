@@ -18,7 +18,9 @@ Contributors for this release:
 #### Enhancements
 
 - Efficient way to obtain precise Interval bounds in 1D ([#1976](https://github.com/JuliaReach/LazySets.jl/pull/1976))
-- Add more examples in half-space docstring ([#1992](https://github.com/JuliaReach/LazySets.jl/pull/1992))
+- Add docstrings:
+    - Examples in half-space docstring ([#1992](https://github.com/JuliaReach/LazySets.jl/pull/1992))
+    - Cross references ([#1993](https://github.com/JuliaReach/LazySets.jl/pull/1993))
 
 #### Bug-fixes
 
