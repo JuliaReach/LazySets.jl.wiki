@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Efficient way to obtain precise Interval bounds in 1D ([#1976](https://github.com/JuliaReach/LazySets.jl/pull/1976))
 
 #### Bug-fixes
 
