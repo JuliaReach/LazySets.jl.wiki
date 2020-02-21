@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
--
+- Add `togrep` methods for `AbstractZonotope`s ([#1884](https://github.com/JuliaReach/LazySets.jl/pull/1884))
 
 #### Enhancements
 
