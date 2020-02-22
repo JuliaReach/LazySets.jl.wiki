@@ -9,11 +9,12 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Rename `get_A(::ResetMap)` and `get_b(::ResetMap)` to `matrix` and `vector` ([#1965](https://github.com/JuliaReach/LazySets.jl/pull/1965))
 
 #### Features
 
 - Add `togrep` methods for `AbstractZonotope`s ([#1884](https://github.com/JuliaReach/LazySets.jl/pull/1884))
+- Add `AbstractAffineMap` interface ([#1965](https://github.com/JuliaReach/LazySets.jl/pull/1965))
 
 #### Enhancements
 
