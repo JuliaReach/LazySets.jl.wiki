@@ -13,7 +13,8 @@ Contributors for this release:
 
 #### Features
 
-- 
+- New lazy `Projection` constructor ([#1967](https://github.com/JuliaReach/LazySets.jl/pull/1967))
+
 
 #### Enhancements
 
