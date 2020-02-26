@@ -18,7 +18,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- More efficient `genmat_fallback` implementation ([#1981](https://github.com/JuliaReach/LazySets.jl/pull/1981))
 
 #### Bug-fixes
 
