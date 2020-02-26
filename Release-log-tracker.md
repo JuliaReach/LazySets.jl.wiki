@@ -15,7 +15,7 @@ Contributors for this release:
 
 - New lazy `Projection` constructor ([#1967](https://github.com/JuliaReach/LazySets.jl/pull/1967))
 - New `VPolytope` constructor from the columns of a matrix ([#2005](https://github.com/JuliaReach/LazySets.jl/pull/2005))
-- Make `posdef` an optional flag in the `Ellipsoid` constructor ([#2007](https://github.com/JuliaReach/LazySets.jl/pull/2007))
+- Add `check_posdef` for checking positive definiteness an optional flag in the `Ellipsoid` constructor ([#2007](https://github.com/JuliaReach/LazySets.jl/pull/2007))
 
 #### Enhancements
 
