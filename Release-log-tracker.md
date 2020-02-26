@@ -14,7 +14,7 @@ Contributors for this release:
 #### Features
 
 - New lazy `Projection` constructor ([#1967](https://github.com/JuliaReach/LazySets.jl/pull/1967))
-
+- New `VPolytope` constructor from the columns of a matrix ([#2005](https://github.com/JuliaReach/LazySets.jl/pull/2005))
 
 #### Enhancements
 
