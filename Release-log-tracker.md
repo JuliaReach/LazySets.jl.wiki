@@ -9,7 +9,15 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Remove constructors with type parameters ([#1946](https://github.com/JuliaReach/LazySets.jl/pull/1946)); example:
+```julia
+julia> L = rand(Line)
+Line{Float64,Array{Float64,1}}([-0.2136845071974417, 0.5915837264964181], -1.3883907003470708)
+
+julia> Line{Float64,Array{Float64,1}}(L.a, L.b)  # not possible anymore
+
+julia> Line(L.a, L.b)  # omit the type parameters instead
+```
 
 #### Features
 
