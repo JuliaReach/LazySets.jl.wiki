@@ -24,6 +24,7 @@ julia> Line(L.a, L.b)  # omit the type parameters instead
 - New lazy `Projection` constructor ([#1967](https://github.com/JuliaReach/LazySets.jl/pull/1967))
 - New `VPolytope` constructor from the columns of a matrix ([#2005](https://github.com/JuliaReach/LazySets.jl/pull/2005))
 - Add `check_posdef` for checking positive definiteness an optional flag in the `Ellipsoid` constructor ([#2007](https://github.com/JuliaReach/LazySets.jl/pull/2007))
+- Add a new flag `check_bounds` to the `Hyperrectangle` constructor, to switch off/on the check that the radius is positive ([#2018](https://github.com/JuliaReach/LazySets.jl/pull/2018))
 
 #### Enhancements
 
