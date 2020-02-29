@@ -29,6 +29,7 @@ julia> Line(L.a, L.b)  # omit the type parameters instead
 #### Enhancements
 
 - More efficient `genmat_fallback` implementation ([#1981](https://github.com/JuliaReach/LazySets.jl/pull/1981))
+- More efficient symmetric interval hull for intervals ([#2021](https://github.com/JuliaReach/LazySets.jl/pull/2021))
 
 #### Bug-fixes
 
