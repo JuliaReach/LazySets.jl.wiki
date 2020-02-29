@@ -30,6 +30,7 @@ julia> Line(L.a, L.b)  # omit the type parameters instead
 
 - More efficient `genmat_fallback` implementation ([#1981](https://github.com/JuliaReach/LazySets.jl/pull/1981))
 - More efficient symmetric interval hull for intervals ([#2021](https://github.com/JuliaReach/LazySets.jl/pull/2021))
+- Add a vector parameter for the center of a ball in the 2-norm, `Ball2` ([#2024](https://github.com/JuliaReach/LazySets.jl/pull/2024))
 
 #### Bug-fixes
 
