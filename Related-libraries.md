@@ -9,4 +9,7 @@ If you would like to suggest a missing tool, do not hesitate to open an issue.
 |[pypoman](https://github.com/stephane-caron/pypoman)|Python||
 |[Stabilitypy](https://github.com/haudren/stabilipy)|Python||
 
+In Julia:
+
+- [GeometryBasics.jl](https://github.com/JuliaGeometry/GeometryBasics.jl)
 
