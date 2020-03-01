@@ -36,7 +36,8 @@ julia> Line(L.a, L.b)  # omit the type parameters instead
 - Faster concrete minkowski sum for intervals ([#2026](https://github.com/JuliaReach/LazySets.jl/pull/2026))
 - Add getter function for the shape matrix of an ellipsoid ([#2016](https://github.com/JuliaReach/LazySets.jl/pull/2016))
 - Add type parameter to `Ellipsoid` ([#2031](https://github.com/JuliaReach/LazySets.jl/pull/2031))
-* Add type parameter to `BallInf` ([#2034](https://github.com/JuliaReach/LazySets.jl/pull/2034))
+- Add type parameter to `BallInf` ([#2034](https://github.com/JuliaReach/LazySets.jl/pull/2034))
+- Faster concrete symmetric interval hull for hyperrectangles ([#2030](https://github.com/JuliaReach/LazySets.jl/pull/2030))
 
 #### Bug-fixes
 
