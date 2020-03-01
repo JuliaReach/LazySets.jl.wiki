@@ -3,3 +3,10 @@
 - https://hal.archives-ouvertes.fr/hal-01092060/document
 - https://pdfs.semanticscholar.org/7492/2769a31a4d6695f3ada51b05134f77b4fe5b.pdf
 - https://arxiv.org/pdf/1810.01587.pdf
+
+## Minkowski difference
+
+- https://en.wikipedia.org/wiki/Minkowski_addition
+- [On Computing the Minkowski Difference of Zonotopes](https://arxiv.org/pdf/1512.02794.pdf). Matthias Althoff.
+- [Theory and computation of disturbance invariant sets for discrete-time linear systems](https://www.hindawi.com/journals/mpe/1998/934097/abs/). Ilya Kolmanovsky and Elmer G. Gilbert.
+- [The Minkowski Difference for Convex Polyhedra and Some its Applications](https://arxiv.org/abs/1903.03590). Z. R. Gabidullina.
