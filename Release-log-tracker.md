@@ -35,6 +35,7 @@ julia> Line(L.a, L.b)  # omit the type parameters instead
 - Add a vector parameter for the center of a ball in the 2-norm, `Ball2` ([#2024](https://github.com/JuliaReach/LazySets.jl/pull/2024))
 - Faster concrete minkowski sum for intervals ([#2026](https://github.com/JuliaReach/LazySets.jl/pull/2026))
 - Add getter function for the shape matrix of an ellipsoid ([#2016](https://github.com/JuliaReach/LazySets.jl/pull/2016))
+- Add type parameter to ellipsoid ([#2031](https://github.com/JuliaReach/LazySets.jl/pull/2031))
 
 #### Bug-fixes
 
