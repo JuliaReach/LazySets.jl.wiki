@@ -21,6 +21,8 @@ julia> Line(L.a, L.b)  # omit the type parameters instead
 
 - The concrete Minkowski sum for intervals now returns an interval ([#2026](https://github.com/JuliaReach/LazySets.jl/pull/2026)).
 
+- Make `+` operator lazy for intervals ([#2038](https://github.com/JuliaReach/LazySets.jl/pull/2038))
+
 #### Features
 
 - New lazy `Projection` constructor ([#1967](https://github.com/JuliaReach/LazySets.jl/pull/1967))
