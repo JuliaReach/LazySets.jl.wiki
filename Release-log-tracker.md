@@ -27,3 +27,4 @@ Contributors for this release:
 #### Internal changes
 
 - Add corresponding matrix type and vector type functions ([#2039](https://github.com/JuliaReach/LazySets.jl/pull/2039))
+- Minor docstring fixes ([#2053](https://github.com/JuliaReach/LazySets.jl/pull/2053))
