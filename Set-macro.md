@@ -1,10 +1,17 @@
-Task: define convenience macros for modeling with sets.
+The task is to define two convenience macros for modeling with sets:
 
-Related libraries:
+- `@var` : to define the "working" variables.
+- `@set` : to describe and instantiate a set object.
 
-- https://github.com/JuliaDiffEq/ModelingToolkit.jl
-- https://github.com/JuliaHomotopyContinuation/HCModelKit.jl
-- JuMP
+## References
+
+Related libraries that have dealt with this problem.
+
+- JuMP: https://github.com/JuliaOpt/JuMP.jl/blob/master/src/macros.jl 
+- ModelingToolkit: https://github.com/JuliaDiffEq/ModelingToolkit.jl
+- HCModelKit: https://github.com/JuliaHomotopyContinuation/HCModelKit.jl
+
+## Examples
 
 For instance,
 
@@ -14,3 +21,7 @@ H = HalfSpace([1., 1.], 2.0) # x + y <= 2
 @variables x y
 H = @set x + y <= 2
 ```
+
+## Tests
+
+TODO
