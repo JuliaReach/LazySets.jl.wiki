@@ -11,6 +11,7 @@ Related issues:
 
 Related libraries that have dealt with this problem.
 
+- SetProg: https://github.com/blegat/SetProg.jl
 - JuMP: https://github.com/JuliaOpt/JuMP.jl/blob/master/src/macros.jl 
 - ModelingToolkit: https://github.com/JuliaDiffEq/ModelingToolkit.jl
 - HCModelKit: https://github.com/JuliaHomotopyContinuation/HCModelKit.jl
