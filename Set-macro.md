@@ -3,6 +3,10 @@ The task is to define two convenience macros for modeling with sets:
 - `@var` : to define the "working" variables.
 - `@set` : to describe and instantiate a set object.
 
+Related issues:
+
+- https://github.com/JuliaReach/LazySets.jl/issues/718 
+
 ## References
 
 Related libraries that have dealt with this problem.
@@ -21,6 +25,8 @@ H = HalfSpace([1., 1.], 2.0) # x + y <= 2
 @variables x y
 H = @set x + y <= 2
 ```
+
+TODO complete
 
 ## Tests
 
