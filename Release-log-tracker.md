@@ -11,7 +11,8 @@ Contributors for this release:
 #### Breaking changes
 
 - Add type parameters for the center and generator matrix of a zonotope ([#2029](https://github.com/JuliaReach/LazySets.jl/pull/2029))
- 
+- Add type parameter for linear constraints in sets represented by constraints ([#2044](https://github.com/JuliaReach/LazySets.jl/pull/2044))
+
 
 #### Features
 
