@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Added new functions `surface` and `area` ([#2062](https://github.com/JuliaReach/LazySets.jl/pull/2062))
 
 #### Enhancements
 
