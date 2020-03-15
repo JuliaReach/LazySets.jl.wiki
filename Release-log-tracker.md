@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Added a function to convert the normal vector of a half-space ([#2067](https://github.com/JuliaReach/LazySets.jl/pull/2067))
