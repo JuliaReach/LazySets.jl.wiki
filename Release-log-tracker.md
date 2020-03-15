@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- Added new functions `surface` and `area` ([#2062](https://github.com/JuliaReach/LazySets.jl/pull/2062))
+- 
 
 #### Enhancements
 
@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- Added a function to convert the normal vector of a half-space ([#2067](https://github.com/JuliaReach/LazySets.jl/pull/2067))
+- 
