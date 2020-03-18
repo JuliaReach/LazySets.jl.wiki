@@ -10,3 +10,9 @@
 - [On Computing the Minkowski Difference of Zonotopes](https://arxiv.org/pdf/1512.02794.pdf). Matthias Althoff.
 - [Theory and computation of disturbance invariant sets for discrete-time linear systems](https://www.hindawi.com/journals/mpe/1998/934097/abs/). Ilya Kolmanovsky and Elmer G. Gilbert.
 - [The Minkowski Difference for Convex Polyhedra and Some its Applications](https://arxiv.org/abs/1903.03590). Z. R. Gabidullina.
+
+## Triangulations
+
+- https://github.com/JuliaGeometry/TetGen.jl
+- https://github.com/gridap/MiniQhull.jl
+    - https://apps.fedoraproject.org/packages/s/libqhull
