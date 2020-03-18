@@ -24,4 +24,4 @@
 - http://algorist.com/problems/Triangulation.html
 - http://algorist.com/sections/Computational_Geometry.html
 - http://www.qhull.org/
-- 
+- http://www.cs.cmu.edu/~quake/triangle.research.html
