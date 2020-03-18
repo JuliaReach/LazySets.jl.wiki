@@ -16,3 +16,12 @@
 - https://github.com/JuliaGeometry/TetGen.jl
 - https://github.com/gridap/MiniQhull.jl
     - https://apps.fedoraproject.org/packages/s/libqhull
+- https://github.com/JuliaGeometry/VoronoiDelaunay.jl/issues/8
+- https://github.com/JuliaPDE/SurveyofPDEPackages
+- http://www.personal.psu.edu/cxc11/AERSP560/DELAUNEY/13_Two_algorithms_Delauney.pdf
+- https://www.codeproject.com/Articles/587629/A-Delaunay-triangulation-function-in-C
+- https://github.com/esimov/triangle
+- http://algorist.com/problems/Triangulation.html
+- http://algorist.com/sections/Computational_Geometry.html
+- http://www.qhull.org/
+- 
