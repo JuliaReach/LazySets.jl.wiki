@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
--
+- Add Delaunay triangulation through MiniQhull / Qhull as an optikonal dependency ([#2075](https://github.com/JuliaReach/LazySets.jl/pull/2075))
 
 #### Enhancements
 
