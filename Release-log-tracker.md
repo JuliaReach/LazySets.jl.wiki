@@ -9,11 +9,11 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Add type parameters for line segments ([#2073](https://github.com/JuliaReach/LazySets.jl/pull/2073))
 
 #### Features
 
-- 
+-
 
 #### Enhancements
 
