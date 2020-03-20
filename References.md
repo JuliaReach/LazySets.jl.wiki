@@ -25,3 +25,4 @@
 - http://algorist.com/sections/Computational_Geometry.html
 - http://www.qhull.org/
 - http://www.cs.cmu.edu/~quake/triangle.research.html
+- Walking through triangulation: https://hal.inria.fr/inria-00102194/document
