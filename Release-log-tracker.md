@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Allow linear maps with a scalar from the right ([#2099](https://github.com/JuliaReach/LazySets.jl/pull/2099))
 
 #### Bug-fixes
 
