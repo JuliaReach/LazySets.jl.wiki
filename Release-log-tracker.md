@@ -9,8 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
-
+- Remove zero generators in zonotope constructor ([#2072](https://github.com/JuliaReach/LazySets.jl/pull/2072))
 #### Features
 
 - 
