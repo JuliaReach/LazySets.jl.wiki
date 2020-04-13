@@ -17,7 +17,8 @@ Contributors for this release:
 
 #### Enhancements
 
-- Add robust intersction check for intervals ([#2119](https://github.com/JuliaReach/LazySets.jl/pull/2119))
+- Add robust intersection check for intervals ([#2119](https://github.com/JuliaReach/LazySets.jl/pull/2119))
+- Make `is_right_turn` robust ([#2120](https://github.com/JuliaReach/LazySets.jl/pull/2120))
 
 #### Bug-fixes
 
