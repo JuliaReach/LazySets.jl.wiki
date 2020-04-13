@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add robust intersction check for intervals ([#2119](https://github.com/JuliaReach/LazySets.jl/pull/2119))
 
 #### Bug-fixes
 
