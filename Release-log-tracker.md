@@ -23,6 +23,7 @@ Contributors for this release:
 #### Bug-fixes
 
 - Fix some linear map corner cases; those returning a universal set ([#2107](https://github.com/JuliaReach/LazySets.jl/pull/2107))
+- Fix `vertices_list` for empty `HPolygon` ([#2121](https://github.com/JuliaReach/LazySets.jl/pull/2121))
 
 #### Internal changes
 
