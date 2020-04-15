@@ -26,3 +26,19 @@
 - http://www.qhull.org/
 - http://www.cs.cmu.edu/~quake/triangle.research.html
 - Walking through triangulation: https://hal.inria.fr/inria-00102194/document
+
+## Polygon intersection
+
+- https://www.sciencedirect.com/science/article/abs/pii/0146664X82900235?via%3Dihub
+- https://www.geeksforgeeks.org/geometric-algorithms/
+- https://github.com/w8r/orourke-compc/blob/master/convconv/convconv.c
+- http://cs.smith.edu/~jorourke/books/compgeom.html
+- https://www.sciencedirect.com/science/article/abs/pii/0146664X82900235
+- https://stackoverflow.com/questions/13101288/intersection-of-two-convex-polygons
+- https://link.springer.com/article/10.1007/BF01898355
+- https://www.swtestacademy.com/intersection-convex-polygons-algorithm/
+- https://www.bowdoin.edu/~ltoma/teaching/cs3250-CompGeom/spring17/Lectures/cg-convexintersection.pdf
+
+## More on intersections
+
+- https://apps.dtic.mil/dtic/tr/fulltext/u2/a057560.pdf
