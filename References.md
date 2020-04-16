@@ -38,6 +38,8 @@
 - https://link.springer.com/article/10.1007/BF01898355
 - https://www.swtestacademy.com/intersection-convex-polygons-algorithm/
 - https://www.bowdoin.edu/~ltoma/teaching/cs3250-CompGeom/spring17/Lectures/cg-convexintersection.pdf
+- https://rosettacode.org/wiki/Sutherland-Hodgman_polygon_clipping#Julia
+- https://github.com/JuliaGeometry/PolygonClipping.jl/blob/master/src/PolygonClipping.jl
 
 ## More on intersections
 
