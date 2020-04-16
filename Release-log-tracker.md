@@ -19,6 +19,7 @@ Contributors for this release:
 
 - Add robust intersection check for intervals ([#2119](https://github.com/JuliaReach/LazySets.jl/pull/2119))
 - Make `is_right_turn` robust ([#2120](https://github.com/JuliaReach/LazySets.jl/pull/2120))
+- Concretely type `split` function for hyperrectangular sets ([#2129](https://github.com/JuliaReach/LazySets.jl/pull/2129))
 
 #### Bug-fixes
 
