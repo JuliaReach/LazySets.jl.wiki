@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
--
+- Hyperplanes have now two parameters, `N` for the numeric type and `VN` for the type of the normal vector `Hyperplane{N, VN}`.
 
 #### Features
 
@@ -20,6 +20,7 @@ Contributors for this release:
 - Add robust intersection check for intervals ([#2119](https://github.com/JuliaReach/LazySets.jl/pull/2119))
 - Make `is_right_turn` robust ([#2120](https://github.com/JuliaReach/LazySets.jl/pull/2120))
 - Concretely type `split` function for hyperrectangular sets ([#2129](https://github.com/JuliaReach/LazySets.jl/pull/2129))
+- Add a new type parameter for Hyperplane ([#2130](https://github.com/JuliaReach/LazySets.jl/pull/2130))
 
 #### Bug-fixes
 
