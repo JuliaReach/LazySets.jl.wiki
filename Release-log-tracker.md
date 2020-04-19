@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Ryan Birmingham ([@birm](https://github.com/birm))
 
 #### Breaking changes
 
@@ -21,6 +22,7 @@ Contributors for this release:
 - Make `is_right_turn` robust ([#2120](https://github.com/JuliaReach/LazySets.jl/pull/2120))
 - Concretely type `split` function for hyperrectangular sets ([#2129](https://github.com/JuliaReach/LazySets.jl/pull/2129))
 - Add a new type parameter for Hyperplane ([#2130](https://github.com/JuliaReach/LazySets.jl/pull/2130))
+- Improve intersection of 2D lines ([#2123](https://github.com/JuliaReach/LazySets.jl/pull/2123))
 
 #### Bug-fixes
 
