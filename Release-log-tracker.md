@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `center(X, i)` to the centrally symmetric polytopes interface ([#2100](https://github.com/JuliaReach/LazySets.jl/pull/2100))
 
 #### Enhancements
 
