@@ -15,6 +15,7 @@ Contributors for this release:
 #### Features
 
 - Add `center(X, i)` to the centrally symmetric polytopes interface ([#2100](https://github.com/JuliaReach/LazySets.jl/pull/2100))
+- Add `convert` of affine maps of zonotopes to a `Zonotope` ([#2136](https://github.com/JuliaReach/LazySets.jl/pull/2136))
 
 #### Enhancements
 
