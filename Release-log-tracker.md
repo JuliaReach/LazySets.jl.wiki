@@ -5,6 +5,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
+- Sebastian Guaralupe ([@sebastianguadalupe](http://github.com/sebastianguadalupe))
 - Christian Schilling ([@schillic](https://github.com/schillic))
 - Ryan Birmingham ([@birm](https://github.com/birm))
 
@@ -16,6 +17,7 @@ Contributors for this release:
 
 - Add `center(X, i)` to the centrally symmetric polytopes interface ([#2100](https://github.com/JuliaReach/LazySets.jl/pull/2100))
 - Add `convert` of affine maps of zonotopes to a `Zonotope` ([#2136](https://github.com/JuliaReach/LazySets.jl/pull/2136))
+- Add intersection between a line and a line segment ([#2137](https://github.com/JuliaReach/LazySets.jl/pull/2137))
 
 #### Enhancements
 
