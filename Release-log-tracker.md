@@ -26,6 +26,7 @@ Contributors for this release:
 - Concretely type `split` function for hyperrectangular sets ([#2129](https://github.com/JuliaReach/LazySets.jl/pull/2129))
 - Add a new type parameter for Hyperplane ([#2130](https://github.com/JuliaReach/LazySets.jl/pull/2130))
 - Improve intersection of 2D lines ([#2123](https://github.com/JuliaReach/LazySets.jl/pull/2123))
+- Bump `RecipesBase` to v1.0 ([#2140](https://github.com/JuliaReach/LazySets.jl/pull/2140))
 
 #### Bug-fixes
 
