@@ -5,7 +5,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
-- Sebastian Guaralupe ([@sebastianguadalupe](http://github.com/sebastianguadalupe))
+- Sebastian Guadalupe ([@sebastianguadalupe](http://github.com/sebastianguadalupe))
 - Christian Schilling ([@schillic](https://github.com/schillic))
 - Ryan Birmingham ([@birm](https://github.com/birm))
 
