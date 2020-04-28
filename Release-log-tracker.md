@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+Ryan Birmingham (@birm)
 
 #### Breaking changes
 
@@ -13,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Intersection between two line segments ([#2138](https://github.com/JuliaReach/LazySets.jl/pull/2138))
 
 #### Enhancements
 
