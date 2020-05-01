@@ -18,7 +18,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- generalized `constraints_list` of 1D zonotopes ([#2146](https://github.com/JuliaReach/LazySets.jl/pull/2146)) 
 
 #### Bug-fixes
 
