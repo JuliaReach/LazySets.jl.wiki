@@ -15,6 +15,7 @@ Contributors for this release:
 #### Features
 
 - Intersection between two line segments ([#2138](https://github.com/JuliaReach/LazySets.jl/pull/2138))
+- Zonotope overapproximation of polytope given generator directions ([#2081](https://github.com/JuliaReach/LazySets.jl/pull/2081))
 
 #### Enhancements
 
