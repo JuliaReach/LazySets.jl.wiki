@@ -22,6 +22,7 @@ Contributors for this release:
 - generalized `constraints_list` of 1D zonotopes ([#2146](https://github.com/JuliaReach/LazySets.jl/pull/2146))
 - bump `GLPK` ([#2149](https://github.com/JuliaReach/LazySets.jl/pull/2149))
 - bump `JuMP`, `Polyhedra`, `CDDLib` ([#2148](https://github.com/JuliaReach/LazySets.jl/pull/2148))
+- remove zero generators in `Zonotope` operations (`project` and `vertices_list`) ([#2150](https://github.com/JuliaReach/LazySets.jl/pull/2150))
 
 #### Bug-fixes
 
