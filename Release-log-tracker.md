@@ -14,13 +14,14 @@ Contributors for this release:
 
 #### Features
 
-- Intersection between two line segments ([#2138](https://github.com/JuliaReach/LazySets.jl/pull/2138))
-- Zonotope overapproximation of polytope given generator directions ([#2081](https://github.com/JuliaReach/LazySets.jl/pull/2081))
+- intersection between two line segments ([#2138](https://github.com/JuliaReach/LazySets.jl/pull/2138))
+- `Zonotope` overapproximation of polytope given generator directions ([#2081](https://github.com/JuliaReach/LazySets.jl/pull/2081))
 
 #### Enhancements
 
 - generalized `constraints_list` of 1D zonotopes ([#2146](https://github.com/JuliaReach/LazySets.jl/pull/2146))
 - bump `GLPK` ([#2149](https://github.com/JuliaReach/LazySets.jl/pull/2149))
+- bump `JuMP`, `Polyhedra`, `CDDLib` ([#2148](https://github.com/JuliaReach/LazySets.jl/pull/2148))
 
 #### Bug-fixes
 
