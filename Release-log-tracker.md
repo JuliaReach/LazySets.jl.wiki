@@ -30,4 +30,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Make doctests independent of Julia version (`project` and `vertices_list`) ([#2151](https://github.com/JuliaReach/LazySets.jl/pull/2151))
