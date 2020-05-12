@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Add type parameter for Ballp ([#2131](https://github.com/JuliaReach/LazySets.jl/pull/2131))
 
 #### Features
 
