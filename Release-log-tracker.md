@@ -31,3 +31,4 @@ Contributors for this release:
 #### Internal changes
 
 - Make doctests independent of Julia version ([#2151](https://github.com/JuliaReach/LazySets.jl/pull/2151))
+- Added Julia v1.4 to continuous integratin ([#2084](https://github.com/JuliaReach/LazySets.jl/pull/2084))
