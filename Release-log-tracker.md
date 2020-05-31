@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- `distance` between two boxes ([#2160](https://github.com/JuliaReach/LazySets.jl/pull/2160))
 
 #### Enhancements
 
