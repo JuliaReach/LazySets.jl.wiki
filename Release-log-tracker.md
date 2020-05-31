@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Restore `Polyhedra` compatibility for `chebyshev_center` ([#2161](https://github.com/JuliaReach/LazySets.jl/pull/2161))
+- Add missing `AbstractCentrallySymmetric` functions to `AbstractCentrallySymmetricPolytope` ([#2159](https://github.com/JuliaReach/LazySets.jl/pull/2159))
 
 #### Bug-fixes
 
