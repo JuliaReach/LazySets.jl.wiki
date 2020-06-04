@@ -25,7 +25,7 @@ Contributors for this release:
 
 #### Bug-fixes
 
-- 
+- Fix variable name in error message ([#2167](https://github.com/JuliaReach/LazySets.jl/pull/2167))
 
 #### Internal changes
 
