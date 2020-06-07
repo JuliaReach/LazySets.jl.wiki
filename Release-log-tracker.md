@@ -28,6 +28,7 @@ Contributors for this release:
 
 - Fix variable name in error message ([#2167](https://github.com/JuliaReach/LazySets.jl/pull/2167))
 - Use approximate zero test in `samedir` and fix `isredundant` ([#2172](https://github.com/JuliaReach/LazySets.jl/pull/2172))
+- Fix rectangular `linear_map` from `HPolygon` ([#2173](https://github.com/JuliaReach/LazySets.jl/pull/2173))
 
 #### Internal changes
 
