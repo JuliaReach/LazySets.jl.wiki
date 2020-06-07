@@ -27,6 +27,7 @@ Contributors for this release:
 #### Bug-fixes
 
 - Fix variable name in error message ([#2167](https://github.com/JuliaReach/LazySets.jl/pull/2167))
+- Use approximate zero test in `samedir` and fix `isredundant` ([#2172](https://github.com/JuliaReach/LazySets.jl/pull/2172))
 
 #### Internal changes
 
