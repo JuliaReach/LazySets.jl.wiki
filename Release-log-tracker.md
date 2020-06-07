@@ -15,6 +15,7 @@ Contributors for this release:
 
 - `distance` between two boxes ([#2160](https://github.com/JuliaReach/LazySets.jl/pull/2160))
 - `vertices_list` for `UnionSet`, `UnionSetArray`, `ConvexHull`, and `ConvexHullArray` ([#2163](https://github.com/JuliaReach/LazySets.jl/pull/2163))
+- (unexported) convenience function `linear_map_inverse` ([#2171](https://github.com/JuliaReach/LazySets.jl/pull/2171))
 
 #### Enhancements
 
