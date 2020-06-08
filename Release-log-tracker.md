@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug-fixes
 
--
+- Fix assertion in `linear_map_inverse` ([#2175](https://github.com/JuliaReach/LazySets.jl/pull/2175))
 
 #### Internal changes
 
