@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add getter function `set` for obtaining the original set in a lazy `Rectification` ([#2179](https://github.com/JuliaReach/LazySets.jl/pull/2179))
 
 #### Bug-fixes
 
