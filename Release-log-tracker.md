@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
--
+- Approximate rectification for zonotopes ([#2177](https://github.com/JuliaReach/LazySets.jl/pull/2177))
 
 #### Enhancements
 
