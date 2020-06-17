@@ -11,7 +11,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- https://github.com/JuliaReach/LazySets.jl/pull/2181
+-
 
 #### Features
 
