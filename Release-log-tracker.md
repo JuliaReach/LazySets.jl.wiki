@@ -5,7 +5,6 @@ Here we collect the new features, bug fixes, etc. for the next release.
 Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
-- Daniel Freire Caporale ([@dfcaporale](https://github.com/dfcaporale))
 - Sebastián Guadalupe ([@SebastianGuadalupe](https://github.com/SebastianGuadalupe))
 - Christian Schilling ([@schillic](https://github.com/schillic))
 
@@ -19,7 +18,8 @@ Contributors for this release:
 
 #### Enhancements
 
--
+- Bump `GLPKMathProgInterface` and `Optim` ([#2189](https://github.com/JuliaReach/LazySets.jl/pull/2189))
+- Recursive overapproximation of `ConvexHullArray` of zonotopes with a `Zonotope` ([#2185](https://github.com/JuliaReach/LazySets.jl/pull/2185))
 
 #### Bug-fixes
 
