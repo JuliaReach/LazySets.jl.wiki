@@ -25,7 +25,7 @@ Contributors for this release:
 
 #### Bug-fixes
 
--
+- Remove invalid assertion in conversion of `Polyhedra.polyhedron` to `HPolyhedron` ([#2200](https://github.com/JuliaReach/LazySets.jl/pull/2200))
 
 #### Internal changes
 
