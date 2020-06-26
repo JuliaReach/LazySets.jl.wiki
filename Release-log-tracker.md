@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Function to `normalize` `HalfSpace`s and polyhedra in constraint representation ([#2201](https://github.com/JuliaReach/LazySets.jl/pull/2201))
 
 #### Enhancements
 
