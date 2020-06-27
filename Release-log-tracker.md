@@ -23,9 +23,9 @@ Contributors for this release:
 - Add floating-point tolerance to `is_tighter_same_dir_2D` ([#2191](https://github.com/JuliaReach/LazySets.jl/pull/2191))
 - Always use constraint representation in `linear_map_cartesian_product` ([#2194](https://github.com/JuliaReach/LazySets.jl/pull/2194))
 - Robust test for point-in-polyhedron using support functions ([#2197](https://github.com/JuliaReach/LazySets.jl/pull/2197))
+- Return `HPolytope` in projection of polytope ([#2196](https://github.com/JuliaReach/LazySets.jl/pull/2196))
 
 #### Bug-fixes
-
 
 - Remove invalid assertion in conversion of `Polyhedra.polyhedron` to `HPolyhedron` ([#2200](https://github.com/JuliaReach/LazySets.jl/pull/2200))
 
