@@ -28,6 +28,7 @@ Contributors for this release:
 #### Bug-fixes
 
 - Remove invalid assertion in conversion of `Polyhedra.polyhedron` to `HPolyhedron` ([#2200](https://github.com/JuliaReach/LazySets.jl/pull/2200))
+- Fix disjointness check between a zonotope and a hyperplane if the zonotope has 0 generators ([#2204](https://github.com/JuliaReach/LazySets.jl/pull/2204))
 
 #### Internal changes
 
