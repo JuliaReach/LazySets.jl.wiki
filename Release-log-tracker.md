@@ -7,6 +7,7 @@ Contributors for this release:
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Sebastián Guadalupe ([@SebastianGuadalupe](https://github.com/SebastianGuadalupe))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- @yupbank
 
 #### Breaking changes
 
@@ -14,7 +15,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Faster 2D zonotope vertex enumeration for the case when the generators are all in the first quadrant (or all in the third quadrant) ([#2199](https://github.com/JuliaReach/LazySets.jl/pull/2199))
 
 #### Enhancements
 
