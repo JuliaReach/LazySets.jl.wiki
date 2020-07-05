@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
--
+- Rename `Line` to `Line2D` ([#2206](https://github.com/JuliaReach/LazySets.jl/pull/2206))
 
 #### Features
 
