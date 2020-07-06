@@ -7,7 +7,7 @@ Contributors for this release:
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Sebastián Guadalupe ([@SebastianGuadalupe](https://github.com/SebastianGuadalupe))
 - Christian Schilling ([@schillic](https://github.com/schillic))
-- @yupbank
+- Peng Yu ([@yupbank](https://github.com/yupbank))
 
 #### Breaking changes
 
