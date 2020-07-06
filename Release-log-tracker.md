@@ -19,7 +19,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Faster inclusion check between zonotopic set and hyperrectangular set ([#2205](https://github.com/JuliaReach/LazySets.jl/pull/2205))
 
 #### Bug-fixes
 
