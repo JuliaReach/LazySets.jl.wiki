@@ -16,6 +16,7 @@ Contributors for this release:
 #### Features
 
 - Add vertices list for (bounded) `HPolyhedron` ([#2128](https://github.com/JuliaReach/LazySets.jl/pull/2128))
+- Vertices lists of lazy minkowski sum of zonotopic sets ([#2212](https://github.com/JuliaReach/LazySets.jl/pull/2212))
 
 #### Enhancements
 
