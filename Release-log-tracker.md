@@ -15,7 +15,7 @@ Contributors for this release:
 
 #### Features
 
--
+- Add vertices list for (bounded) `HPolyhedron` ([#2128](https://github.com/JuliaReach/LazySets.jl/pull/2128))
 
 #### Enhancements
 
