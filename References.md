@@ -45,3 +45,7 @@
 
 - https://apps.dtic.mil/dtic/tr/fulltext/u2/a057560.pdf
 - http://www-ljk.imag.fr/membres/Antoine.Girard/Publications/hscc2008b.pdf << Zonotope - HalfSpace intersections
+
+## Zonotopes
+
+<< UPDATE
