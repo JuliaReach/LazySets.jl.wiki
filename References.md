@@ -48,6 +48,6 @@
 
 ## Zonotopes
 
-https://ths.rwth-aachen.de/wp-content/uploads/sites/4/teaching/theses/froitzheim_bachelor.pdf
-https://mediatum.ub.tum.de/doc/1285848/805972.pdf
-https://mediatum.ub.tum.de/doc/1287517/file.pdf
+- https://ths.rwth-aachen.de/wp-content/uploads/sites/4/teaching/theses/froitzheim_bachelor.pdf
+- https://mediatum.ub.tum.de/doc/1285848/805972.pdf
+- https://mediatum.ub.tum.de/doc/1287517/file.pdf
