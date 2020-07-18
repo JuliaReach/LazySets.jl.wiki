@@ -14,12 +14,12 @@ Contributors for this release:
 
 #### Features
 
-- Added `convex_hull` of an array of polytopes ([#2215](https://github.com/JuliaReach/LazySets.jl/pull/2215))
+- Add `convex_hull` of an array of polytopes ([#2215](https://github.com/JuliaReach/LazySets.jl/pull/2215))
 - Create half-spaces and hyperplanes symbolically using ModelingToolkit ([#2193](https://github.com/JuliaReach/LazySets.jl/pull/2193))
 
 #### Enhancements
 
-- 
+- Add `rectify` for `Interval`, `Singleton`, and `ZeroSet` ([#2225](https://github.com/JuliaReach/LazySets.jl/pull/2225), [#2229](https://github.com/JuliaReach/LazySets.jl/pull/2229), [#2232](https://github.com/JuliaReach/LazySets.jl/pull/2232))
 
 #### Bug-fixes
 
