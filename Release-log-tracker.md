@@ -21,6 +21,7 @@ Contributors for this release:
 #### Enhancements
 
 - Add `rectify` for `Interval`, `Singleton`, and `ZeroSet` ([#2225](https://github.com/JuliaReach/LazySets.jl/pull/2225), [#2229](https://github.com/JuliaReach/LazySets.jl/pull/2229), [#2232](https://github.com/JuliaReach/LazySets.jl/pull/2232))
+- Generalize `singleton_list` to arbitrary sets with `vertices_list` function ([#2242](https://github.com/JuliaReach/LazySets.jl/pull/2242))
 
 #### Bug-fixes
 
