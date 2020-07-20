@@ -18,6 +18,7 @@ Contributors for this release:
 - Create half-spaces and hyperplanes symbolically using ModelingToolkit ([#2193](https://github.com/JuliaReach/LazySets.jl/pull/2193))
 - Add `approximate` function for `Rectification` of a polytope ([#2233](https://github.com/JuliaReach/LazySets.jl/pull/2233))
 - Add `Line`, an n-dimensional line representation ([#2210](https://github.com/JuliaReach/LazySets.jl/pull/2210))
+- Improved zonotope splitting implementations ([#2214](https://github.com/JuliaReach/LazySets.jl/pull/2214))
 
 #### Enhancements
 
