@@ -26,4 +26,4 @@ Contributors for this release:
 
 #### Internal changes
 
--
+- Add distance function from line to singleton ([#2254](https://github.com/JuliaReach/LazySets.jl/pull/2254))
