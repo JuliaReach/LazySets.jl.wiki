@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Added type parameters for `PolynomialZonotope` ([#2237](https://github.com/JuliaReach/LazySets.jl/pull/2237))
 
 #### Features
 
