@@ -10,11 +10,11 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Added type parameters for `PolynomialZonotope` ([#2237](https://github.com/JuliaReach/LazySets.jl/pull/2237))
+- 
 
 #### Features
 
-- Add `concretize` function ([#2228](https://github.com/JuliaReach/LazySets.jl/pull/2228))
+-
 
 #### Enhancements
 
@@ -26,4 +26,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- Add distance function from line to singleton ([#2254](https://github.com/JuliaReach/LazySets.jl/pull/2254))
+- 
