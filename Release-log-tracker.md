@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `concretize` function ([#2228](https://github.com/JuliaReach/LazySets.jl/pull/2228))
 
 #### Enhancements
 
