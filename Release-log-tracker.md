@@ -19,6 +19,8 @@ Contributors for this release:
 #### Enhancements
 
 - Robust comparison for intersection of a lazy set with a half-space ([#2257](https://github.com/JuliaReach/LazySets.jl/pull/2257))
+- Efficient subset check between `CartesianProduct`s ([#2241](https://github.com/JuliaReach/LazySets.jl/pull/2241))
+- Subset check between `CartesianProductArray`s with different block structure ([#2241](https://github.com/JuliaReach/LazySets.jl/pull/2241))
 
 #### Bug-fixes
 
