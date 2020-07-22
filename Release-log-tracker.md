@@ -18,7 +18,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Robust comparison for intersection of a lazy set with a half-space ([#2257](https://github.com/JuliaReach/LazySets.jl/pull/2257))
 
 #### Bug-fixes
 
