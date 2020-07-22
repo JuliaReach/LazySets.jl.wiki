@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
--
+- Implement `HParallelotope` set representation, a parallelotope in constraint form ([#1632](https://github.com/JuliaReach/LazySets.jl/pull/1632))
 
 #### Enhancements
 
