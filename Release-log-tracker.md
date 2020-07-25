@@ -16,6 +16,7 @@ Contributors for this release:
 
 - Implement `HParallelotope` set representation, a parallelotope in constraint form ([#1632](https://github.com/JuliaReach/LazySets.jl/pull/1632))
 - Polyhedron boundedness method using Stiemke's theorem of alternatives ([#2110](https://github.com/JuliaReach/LazySets.jl/pull/2110))
+- Iterator versions `constraints` and `vertices` of `constraints_list` and `vertices_list` ([#2263](https://github.com/JuliaReach/LazySets.jl/pull/2263))
 
 #### Enhancements
 
