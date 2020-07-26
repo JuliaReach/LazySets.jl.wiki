@@ -45,7 +45,7 @@ about `Q` can be obtained without *actually* computing the linear map, minkowski
 in the above computation. For example, if the computation only involves querying information
 about `Q` in a small number of directions, the lazy approach can be done very efficiently.
 
-LazySets is a recent but actively developed academic library and it has been applied by its
+LazySets is a recent and actively developed academic library and it has been applied by its
 developers to the problem of the reachability analysis of ordinary differential
 equations with uncertain parameters and inputs. LazySets was the library used to
 successfully verify for the first time a 10,000-dimensional system, using lazy
