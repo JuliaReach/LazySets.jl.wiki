@@ -25,6 +25,7 @@ Contributors for this release:
 - Efficient subset check between `CartesianProduct`s ([#2241](https://github.com/JuliaReach/LazySets.jl/pull/2241))
 - Subset check between `CartesianProductArray`s with different block structure ([#2241](https://github.com/JuliaReach/LazySets.jl/pull/2241))
 - Concrete linear map of a line returns a line ([#2259](https://github.com/JuliaReach/LazySets.jl/pull/2259))
+- More efficient concrete projection of hyperrectangular sets, now returns a `Hyperrectangle` ([#2272](https://github.com/JuliaReach/LazySets.jl/pull/2272))
 
 #### Bug-fixes
 
