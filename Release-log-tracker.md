@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Overapproximation of a zonotope with a parallelotope ([#1628](https://github.com/JuliaReach/LazySets.jl/pull/1628))
 
 #### Enhancements
 
