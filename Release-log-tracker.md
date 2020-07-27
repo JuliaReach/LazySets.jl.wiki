@@ -18,7 +18,9 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Iteration protocol for OctDirections using a regular vector ([#2268](https://github.com/JuliaReach/LazySets.jl/pull/2268
+))
+
 
 #### Bug-fixes
 
