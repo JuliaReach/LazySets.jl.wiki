@@ -14,12 +14,11 @@ Contributors for this release:
 
 #### Features
 
-- Overapproximation of a zonotope with a parallelotope ([#1628](https://github.com/JuliaReach/LazySets.jl/pull/1628))
+- 
 
 #### Enhancements
 
-- Iteration protocol for OctDirections using a regular vector ([#2268](https://github.com/JuliaReach/LazySets.jl/pull/2268
-))
+- 
 
 
 #### Bug-fixes
