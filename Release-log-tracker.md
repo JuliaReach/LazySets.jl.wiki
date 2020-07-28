@@ -14,11 +14,11 @@ Contributors for this release:
 
 #### Features
 
-- 
+-
 
 #### Enhancements
 
-- 
+- Concrete projection of VPolytope returns a VPolytope ([#2284](https://github.com/JuliaReach/LazySets.jl/pull/2284))
 
 
 #### Bug-fixes
