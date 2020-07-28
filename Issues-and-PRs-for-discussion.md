@@ -1,6 +1,6 @@
 ## Status of PRs?
 
-- https://github.com/JuliaReach/LazySets.jl/pull/1876
+- 
 
 ## Close issues?
 
