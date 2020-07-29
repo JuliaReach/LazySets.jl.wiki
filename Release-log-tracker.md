@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
--
+- Overapproximation of the concrete quadratic map of a zonotope ([#2218](https://github.com/JuliaReach/LazySets.jl/pull/2218))
 
 #### Enhancements
 
