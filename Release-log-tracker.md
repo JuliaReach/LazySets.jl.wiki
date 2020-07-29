@@ -19,7 +19,7 @@ Contributors for this release:
 #### Enhancements
 
 - Concrete projection of VPolytope returns a VPolytope ([#2284](https://github.com/JuliaReach/LazySets.jl/pull/2284))
-
+- Better, consistent plotting of flat 2D sets ([#2236](https://github.com/JuliaReach/LazySets.jl/pull/2236))
 
 #### Bug-fixes
 
