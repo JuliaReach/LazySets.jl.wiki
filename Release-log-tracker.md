@@ -27,4 +27,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Extend `_isapprox` for matrices ([#2295](https://github.com/JuliaReach/LazySets.jl/pull/2295))
