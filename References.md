@@ -1,3 +1,17 @@
+## Zonotopes
+
+- [Computing Reachable Sets of Hybrid Systems
+Using a Combination of Zonotopes and
+Polytopes](https://mediatum.ub.tum.de/doc/1287515/893367.pdf), Matthias Althoff, Olaf Stursberg, and Martin Buss
+- [EFFICIENT CONVERSION OF GEOMETRIC STATE SET
+REPRESENTATIONS FOR HYBRID SYSTEMS](https://ths.rwth-aachen.de/wp-content/uploads/sites/4/teaching/theses/froitzheim_bachelor.pdf)
+- https://mediatum.ub.tum.de/doc/1285848/805972.pdf
+- [Reachability Analysis and its Application to the
+Safety Assessment of Autonomous Cars](https://mediatum.ub.tum.de/doc/1287517/file.pdf), M. Althoff's PhD thesis.
+- [Zonotopes as Bounding Volumes](https://graphics.stanford.edu/~anguyen/papers/zonotope.pdf)
+
+
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
@@ -46,14 +60,4 @@
 - https://apps.dtic.mil/dtic/tr/fulltext/u2/a057560.pdf
 - http://www-ljk.imag.fr/membres/Antoine.Girard/Publications/hscc2008b.pdf << Zonotope - HalfSpace intersections
 
-## Zonotopes
 
-- [Computing Reachable Sets of Hybrid Systems
-Using a Combination of Zonotopes and
-Polytopes](https://mediatum.ub.tum.de/doc/1287515/893367.pdf), Matthias Althoff, Olaf Stursberg, and Martin Buss
-- [EFFICIENT CONVERSION OF GEOMETRIC STATE SET
-REPRESENTATIONS FOR HYBRID SYSTEMS](https://ths.rwth-aachen.de/wp-content/uploads/sites/4/teaching/theses/froitzheim_bachelor.pdf)
-- https://mediatum.ub.tum.de/doc/1285848/805972.pdf
-- [Reachability Analysis and its Application to the
-Safety Assessment of Autonomous Cars](https://mediatum.ub.tum.de/doc/1287517/file.pdf), M. Althoff's PhD thesis.
-- [Zonotopes as Bounding Volumes](https://graphics.stanford.edu/~anguyen/papers/zonotope.pdf)
