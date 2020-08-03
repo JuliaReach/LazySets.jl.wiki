@@ -48,6 +48,9 @@
 
 ## Zonotopes
 
+- [Computing Reachable Sets of Hybrid Systems
+Using a Combination of Zonotopes and
+Polytopes](https://mediatum.ub.tum.de/doc/1287515/893367.pdf), Matthias Althoff, Olaf Stursberg, and Martin Buss
 - [EFFICIENT CONVERSION OF GEOMETRIC STATE SET
 REPRESENTATIONS FOR HYBRID SYSTEMS](https://ths.rwth-aachen.de/wp-content/uploads/sites/4/teaching/theses/froitzheim_bachelor.pdf)
 - https://mediatum.ub.tum.de/doc/1285848/805972.pdf
