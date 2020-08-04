@@ -11,7 +11,8 @@ REPRESENTATIONS FOR HYBRID SYSTEMS](https://ths.rwth-aachen.de/wp-content/upload
 Safety Assessment of Autonomous Cars](https://mediatum.ub.tum.de/doc/1287517/file.pdf), M. Althoff's PhD thesis.
 - [Zonotopes as Bounding Volumes](https://graphics.stanford.edu/~anguyen/papers/zonotope.pdf)
 
-
+- [An Efficient Algorithm for Vertex Enumeration of
+Two-Dimensional Projection of Polytopes](https://arxiv.org/pdf/1611.10059.pdf) Amit Gurung and Rajarshi Ray
 
 ## Minkowski sum
 
