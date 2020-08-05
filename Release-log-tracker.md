@@ -14,11 +14,11 @@ Contributors for this release:
 
 #### Features
 
--
+- 
 
 #### Enhancements
 
--
+- Add `HPolytope` constructor for use with ModelingToolkit, and improvement of the `vars` argument handling ([#2315](https://github.com/JuliaReach/LazySets.jl/pull/2315)) 
 
 #### Bug-fixes
 
