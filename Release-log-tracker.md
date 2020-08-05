@@ -24,7 +24,7 @@ Contributors for this release:
 
 #### Bug-fixes
 
-- 
+- Robust membership test for half-space ([@2313](https://github.com/JuliaReach/LazySets.jl/pull/2313))
 
 #### Internal changes
 
