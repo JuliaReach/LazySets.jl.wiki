@@ -14,6 +14,8 @@ Safety Assessment of Autonomous Cars](https://mediatum.ub.tum.de/doc/1287517/fil
 - [An Efficient Algorithm for Vertex Enumeration of
 Two-Dimensional Projection of Polytopes](https://arxiv.org/pdf/1611.10059.pdf) Amit Gurung and Rajarshi Ray
 
+- http://www.lsv.fr/~fribourg/MPRI_2019_Girard_Zonotopes.pdf
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
