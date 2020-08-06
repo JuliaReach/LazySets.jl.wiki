@@ -58,6 +58,7 @@ Two-Dimensional Projection of Polytopes](https://arxiv.org/pdf/1611.10059.pdf) A
 - https://rosettacode.org/wiki/Sutherland-Hodgman_polygon_clipping#Julia
 - https://github.com/JuliaGeometry/PolygonClipping.jl/blob/master/src/PolygonClipping.jl
 
+
 ## More on intersections
 
 - https://apps.dtic.mil/dtic/tr/fulltext/u2/a057560.pdf
