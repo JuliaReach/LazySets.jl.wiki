@@ -49,6 +49,7 @@ Two-Dimensional Projection of Polytopes](https://arxiv.org/pdf/1611.10059.pdf) A
 - https://www.geeksforgeeks.org/geometric-algorithms/
 - https://github.com/w8r/orourke-compc/blob/master/convconv/convconv.c
 - http://cs.smith.edu/~jorourke/books/compgeom.html
+- http://www.geom.uiuc.edu/software/qhull/html/qhalf.htm
 - https://www.sciencedirect.com/science/article/abs/pii/0146664X82900235
 - https://stackoverflow.com/questions/13101288/intersection-of-two-convex-polygons
 - https://link.springer.com/article/10.1007/BF01898355
@@ -62,4 +63,7 @@ Two-Dimensional Projection of Polytopes](https://arxiv.org/pdf/1611.10059.pdf) A
 - https://apps.dtic.mil/dtic/tr/fulltext/u2/a057560.pdf
 - http://www-ljk.imag.fr/membres/Antoine.Girard/Publications/hscc2008b.pdf << Zonotope - HalfSpace intersections
 
+## Disjointness check
+
+- Chazelle, B., & Dobkin, D. P. (1980, April). Detection is easier than computation. In Proceedings of the twelfth annual ACM symposium on Theory of computing (pp. 146-153).
 
