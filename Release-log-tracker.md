@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Overapproximate a polytope with a zonotope using Cartesian decomposition ([#2298](https://github.com/JuliaReach/LazySets.jl/pull/2298))
 
 #### Enhancements
 
