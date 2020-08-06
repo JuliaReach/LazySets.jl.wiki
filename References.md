@@ -70,3 +70,9 @@ Two-Dimensional Projection of Polytopes](https://arxiv.org/pdf/1611.10059.pdf) A
 
 - Chazelle, B., & Dobkin, D. P. (1980, April). Detection is easier than computation. In Proceedings of the twelfth annual ACM symposium on Theory of computing (pp. 146-153).
 
+## Enumerations
+
+- Löhne, A. (2020). Approximate Vertex Enumeration. arXiv preprint arXiv:2007.06325.
+
+- Awasthi, P., Kalantari, B., & Zhang, Y. (2018, March). Robust vertex enumeration for convex hulls in high dimensions. In International Conference on Artificial Intelligence and Statistics (pp. 1387-1396).
+
