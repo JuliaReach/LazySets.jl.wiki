@@ -19,6 +19,7 @@ Contributors for this release:
 #### Enhancements
 
 - Add `HPolytope` constructor for use with ModelingToolkit, and improvement of the `vars` argument handling ([#2315](https://github.com/JuliaReach/LazySets.jl/pull/2315)) 
+- Improved zonotope-hyperplane disjointness check ([#2317](https://github.com/JuliaReach/LazySets.jl/pull/2317))
 
 #### Bug-fixes
 
