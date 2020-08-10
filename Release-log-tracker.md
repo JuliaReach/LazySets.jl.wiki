@@ -27,4 +27,4 @@ Contributors for this release:
 
 #### Internal changes
 
--
+- Refactor zonotope vertex enumeration methods ([#2303](https://github.com/JuliaReach/LazySets.jl/pull/2303))
