@@ -22,7 +22,7 @@ Contributors for this release:
 
 #### Bug-fixes
 
--
+- Fix `Hyperplane`-`Hyperplane` disjointness check ([#2328](https://github.com/JuliaReach/LazySets.jl/pull/2328))
 
 #### Internal changes
 
