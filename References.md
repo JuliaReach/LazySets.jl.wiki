@@ -28,6 +28,8 @@
 
 - Yang, X., & Scott, J. K. (2018). A comparison of zonotope order reduction techniques. Automatica, 95, 378-384. [pdf](https://www.researchgate.net/profile/Xuejiao_Yang5/publication/327372765_A_comparison_of_zonotope_order_reduction_techniques/links/5c8943a292851c1df93fee6c/A-comparison-of-zonotope-order-reduction-techniques.pdf)
 
+- Althoff, M., Stursberg, O., & Buss, M. (2008). Verification of uncertain embedded systems by computing reachable sets based on zonotopes. IFAC Proceedings Volumes, 41(2), 5125-5130. [pdf](https://mediatum.ub.tum.de/doc/1289372/file.pdf)
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
