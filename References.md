@@ -10,6 +10,12 @@
 
 - Zonotopes Techniques for Reachability Analysis. A. Girard. [slides](http://www.lsv.fr/~fribourg/MPRI_2019_Girard_Zonotopes.pdf)
 
+- Ferrez, J. A., Fukuda, K., & Liebling, T. M. (2005). Solving the fixed rank convex quadratic maximization in binary variables by a parallel zonotope construction algorithm. European Journal of Operational Research, 166(1), 35-50. [pdf](https://core.ac.uk/download/pdf/23800375.pdf)
+
+- Fukuda, K. (2004). From the zonotope construction to the Minkowski addition of convex polytopes. Journal of Symbolic Computation, 38(4), 1261-1272. [pdf](https://www.sciencedirect.com/science/article/pii/S0747717104000409)
+
+- Deza, A., & Pournin, L. (2019). A linear optimization oracle for zonotope computation. arXiv preprint arXiv:1912.02439. [pdf](https://arxiv.org/pdf/1912.02439.pdf)
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
