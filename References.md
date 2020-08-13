@@ -4,8 +4,6 @@
 
 - Althoff, M., Stursberg, O., & Buss, M. (2010). Computing reachable sets of hybrid systems using a combination of zonotopes and polytopes. Nonlinear analysis: hybrid systems, 4(2), 233-249. [pdf](https://mediatum.ub.tum.de/doc/1287515/file.pdf)
  
-- Le Guernic, C. (2009). Reachability analysis of hybrid systems with linear continuous dynamics (Doctoral dissertation). [pdf](https://tel.archives-ouvertes.fr/tel-00422569v2/document).
-
 - Froitzheim, S. (2016). Efficient conversion of geometric state set representations for hybrid systems (Doctoral dissertation, Bachelor’s thesis, RWTH Aachen University). [pdf](https://ths.rwth-aachen.de/wp-content/uploads/sites/4/teaching/theses/froitzheim_bachelor.pdf)
 
 - Althoff, M., & Krogh, B. H. (2012, April). Avoiding geometric intersection operations in reachability analysis of hybrid systems. In Proceedings of the 15th ACM international conference on Hybrid Systems: Computation and Control (pp. 45-54). [pdf](https://mediatum.ub.tum.de/doc/1285848/805972.pdf)
@@ -82,4 +80,8 @@ Two-Dimensional Projection of Polytopes](https://arxiv.org/pdf/1611.10059.pdf) A
 ## Star sets
 
 - Tran, H. D., Lopez, D. M., Musau, P., Yang, X., Nguyen, L. V., Xiang, W., & Johnson, T. T. (2019, October). Star-based reachability analysis of deep neural networks. In International Symposium on Formal Methods (pp. 670-686). Springer, Cham. [pdf](https://www.researchgate.net/profile/Dung_Tran10/publication/333759458_Star-Based_Reachability_Analysis_of_Deep_Neural_Networks/links/5d04f416a6fdcc39f11ca50c/Star-Based-Reachability-Analysis-of-Deep-Neural-Networks.pdf)
+
+## Theses
+
+- Le Guernic, C. (2009). Reachability analysis of hybrid systems with linear continuous dynamics (Doctoral dissertation). [pdf](https://tel.archives-ouvertes.fr/tel-00422569v2/document). Tags: support functions, zonotopes, zonotope-hyperplane intersection.
 
