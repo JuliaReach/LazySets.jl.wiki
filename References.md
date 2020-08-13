@@ -30,6 +30,8 @@
 
 - Althoff, M., Stursberg, O., & Buss, M. (2008). Verification of uncertain embedded systems by computing reachable sets based on zonotopes. IFAC Proceedings Volumes, 41(2), 5125-5130. [pdf](https://mediatum.ub.tum.de/doc/1289372/file.pdf)
 
+- Rego, B. S., Raffo, G. V., Scott, J. K., & Raimondo, D. M. (2020). Guaranteed methods based on constrained zonotopes for set-valued state estimation of nonlinear discrete-time systems. Automatica, 111, 108614. [pdf](https://arxiv.org/pdf/1908.09950.pdf)
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
