@@ -39,11 +39,10 @@
 - Scott, J. K., Raimondo, D. M., Marseglia, G. R., & Braatz, R. D. (2016). Constrained zonotopes: A new tool for set-based estimation and fault detection. Automatica, 69, 126-136. [pdf](https://www.researchgate.net/profile/DM_Raimondo/publication/299127704_Constrained_zonotopes_A_new_tool_for_set-based_estimation_and_fault_detection/links/5c118c0192851c39ebe91261/Constrained-zonotopes-A-new-tool-for-set-based-estimation-and-fault-detection.pdf)
 
 - Althoff, M. (2015). On computing the minkowski difference of zonotopes. arXiv preprint arXiv:1512.02794. [pdf]()
+
 ## Polyhedra
 
 - Avis, D., & Fukuda, K. (1996). Reverse search for enumeration. Discrete applied mathematics, 65(1-3), 21-46. [pdf](https://arxiv.org/pdf/1512.02794.pdf)
-
-## Polyhedra
 
 - Preparata, F. P., & Muller, D. E. (1979). Finding the intersection of n half-spaces in time O (n log n). Theoretical Computer Science, 8(1), 45-55. [pdf](https://apps.dtic.mil/dtic/tr/fulltext/u2/a057560.pdf)
 
