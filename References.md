@@ -16,6 +16,8 @@
 
 - Deza, A., & Pournin, L. (2019). A linear optimization oracle for zonotope computation. arXiv preprint arXiv:1912.02439. [pdf](https://arxiv.org/pdf/1912.02439.pdf)
 
+- Stinson, K., Gleich, D. F., & Constantine, P. G. (2016). A randomized algorithm for enumerating zonotope vertices. arXiv preprint arXiv:1602.06620. [pdf](https://arxiv.org/pdf/1602.06620.pdf)
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
