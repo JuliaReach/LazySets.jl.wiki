@@ -20,6 +20,8 @@
 
 - Girard, A., & Le Guernic, C. (2008, April). Zonotope/hyperplane intersection for hybrid systems reachability analysis. In International Workshop on Hybrid Systems: Computation and Control (pp. 215-228). Springer, Berlin, Heidelberg. [pdf](http://www-ljk.imag.fr/membres/Antoine.Girard/Publications/hscc2008b.pdf)
 
+- Althoff, M., & Krogh, B. H. (2011, December). Zonotope bundles for the efficient computation of reachable sets. In 2011 50th IEEE conference on decision and control and European control conference (pp. 6814-6821). IEEE. [pdf](https://mediatum.ub.tum.de/doc/1287219/file.pdf)
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
