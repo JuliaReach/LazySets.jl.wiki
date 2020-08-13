@@ -36,6 +36,8 @@
 
 - Maiga, M., Ramdani, N., Travé-Massuyès, L., & Combastel, C. (2015). A comprehensive method for reachability analysis of uncertain nonlinear hybrid systems. IEEE Transactions on Automatic Control, 61(9), 2341-2356. [pdf](https://hal.archives-ouvertes.fr/hal-01650701/document)
 
+- Scott, J. K., Raimondo, D. M., Marseglia, G. R., & Braatz, R. D. (2016). Constrained zonotopes: A new tool for set-based estimation and fault detection. Automatica, 69, 126-136. [pdf](https://www.researchgate.net/profile/DM_Raimondo/publication/299127704_Constrained_zonotopes_A_new_tool_for_set-based_estimation_and_fault_detection/links/5c118c0192851c39ebe91261/Constrained-zonotopes-A-new-tool-for-set-based-estimation-and-fault-detection.pdf)
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
