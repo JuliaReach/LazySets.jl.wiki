@@ -18,6 +18,8 @@
 
 - Stinson, K., Gleich, D. F., & Constantine, P. G. (2016). A randomized algorithm for enumerating zonotope vertices. arXiv preprint arXiv:1602.06620. [pdf](https://arxiv.org/pdf/1602.06620.pdf)
 
+- Girard, A., & Le Guernic, C. (2008, April). Zonotope/hyperplane intersection for hybrid systems reachability analysis. In International Workshop on Hybrid Systems: Computation and Control (pp. 215-228). Springer, Berlin, Heidelberg. [pdf](http://www-ljk.imag.fr/membres/Antoine.Girard/Publications/hscc2008b.pdf)
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
