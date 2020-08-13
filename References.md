@@ -1,15 +1,18 @@
 ## Zonotopes
 
-- [Computing Reachable Sets of Hybrid Systems
-Using a Combination of Zonotopes and
-Polytopes](https://mediatum.ub.tum.de/doc/1287515/893367.pdf). Matthias Althoff, Olaf Stursberg, and Martin Buss
-- [Le Guernic Thesis](https://tel.archives-ouvertes.fr/tel-00422569v2/document).
-- [EFFICIENT CONVERSION OF GEOMETRIC STATE SET
-REPRESENTATIONS FOR HYBRID SYSTEMS](https://ths.rwth-aachen.de/wp-content/uploads/sites/4/teaching/theses/froitzheim_bachelor.pdf)
-- https://mediatum.ub.tum.de/doc/1285848/805972.pdf
+- Guibas, L. J., Nguyen, A. T., & Zhang, L. (2003, January). Zonotopes as bounding volumes. In SODA (Vol. 3, pp. 803-812). [pdf](https://graphics.stanford.edu/~anguyen/papers/zonotope.pdf)
+
+- Althoff, M., Stursberg, O., & Buss, M. (2010). Computing reachable sets of hybrid systems using a combination of zonotopes and polytopes. Nonlinear analysis: hybrid systems, 4(2), 233-249. [pdf](https://mediatum.ub.tum.de/doc/1287515/file.pdf)
+ 
+- Le Guernic, C. (2009). Reachability analysis of hybrid systems with linear continuous dynamics (Doctoral dissertation). [pdf](https://tel.archives-ouvertes.fr/tel-00422569v2/document).
+
+- Froitzheim, S. (2016). Efficient conversion of geometric state set representations for hybrid systems (Doctoral dissertation, Bachelor’s thesis, RWTH Aachen University). [pdf](https://ths.rwth-aachen.de/wp-content/uploads/sites/4/teaching/theses/froitzheim_bachelor.pdf)
+
+- Althoff, M., & Krogh, B. H. (2012, April). Avoiding geometric intersection operations in reachability analysis of hybrid systems. In Proceedings of the 15th ACM international conference on Hybrid Systems: Computation and Control (pp. 45-54). [pdf](https://mediatum.ub.tum.de/doc/1285848/805972.pdf)
+
 - [Reachability Analysis and its Application to the
 Safety Assessment of Autonomous Cars](https://mediatum.ub.tum.de/doc/1287517/file.pdf), M. Althoff's PhD thesis.
-- [Zonotopes as Bounding Volumes](https://graphics.stanford.edu/~anguyen/papers/zonotope.pdf)
+
 
 - [An Efficient Algorithm for Vertex Enumeration of
 Two-Dimensional Projection of Polytopes](https://arxiv.org/pdf/1611.10059.pdf) Amit Gurung and Rajarshi Ray
