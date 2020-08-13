@@ -38,6 +38,12 @@
 
 - Scott, J. K., Raimondo, D. M., Marseglia, G. R., & Braatz, R. D. (2016). Constrained zonotopes: A new tool for set-based estimation and fault detection. Automatica, 69, 126-136. [pdf](https://www.researchgate.net/profile/DM_Raimondo/publication/299127704_Constrained_zonotopes_A_new_tool_for_set-based_estimation_and_fault_detection/links/5c118c0192851c39ebe91261/Constrained-zonotopes-A-new-tool-for-set-based-estimation-and-fault-detection.pdf)
 
+
+## Polyhedra
+
+- Avis, D., & Fukuda, K. (1996). Reverse search for enumeration. Discrete applied mathematics, 65(1-3), 21-46. [pdf](https://pdf.sciencedirectassets.com/271602/1-s2.0-S0166218X00X00078/1-s2.0-0166218X9500026N/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjELj%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJIMEYCIQDu6FDqYV7qJ6dOK2Tzxt2cjXyeYZL1AL5gMjvPIoELLAIhAPpRDJF8VYa1DbhjM2pPkQ0VVGWBinb4QL7M82hmgsOoKr0DCJH%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQAxoMMDU5MDAzNTQ2ODY1IgxYP4zH4bp4JxYK%2BPMqkQObYxeHo4%2BtggQsfrAeIJFpGwoBc5WrBzjUE1ejno1CISdOMH2yUB%2FgwLggPr%2B21%2B%2BIS%2Ft93DF8H008KqroihaXhB0zUdCv6PHOYR8QDKmgWl0BzWtjrM24YUm5KKXJI2LCo6FYCWvrxWXq01sWT8qeCJfs3If3%2Fl8FWms%2FpsWS4dCKk3K%2Bw%2Bj60V%2BKxATOv561%2BGA4IZDOcGFAYE0Y1tdTxnsd%2Fv4CFanTX6ESew0Yr7L%2BAbqww3YhFOXEiQIowH0AFLt6gHhg%2F9MOFQqa%2B4XIEvQmEdFK1o6xRM4I6lwPehj%2F8p%2BYVzpY25k%2FpncxetPe9%2FAK6cJKdza4PcVV%2FElLb%2BHWbZ5LAafd3Wa1z1KCHOE6ABqcvRenn6GCa%2F7BQNU%2FJ3Ojlbhrt2fRVo7EPxce46h8mBwFQgFl0vUo4qQv%2Bb0GBm0zQGo9kZxDh4kgyPbPcIEY5SJzeexwkCw6Go0B%2FguD9GPWm8gLi4UuiEMkn6TYoO1PdTiUEUNr8g2wUOg57sBm63faXIZqugSrhxc2ZDCzudX5BTrqAbx5%2FcE8aep6yrYaaX6uUDl5orkDibjCCbfpMcr28RSKlmzgrVASWYOejDOt3sdVi5AveXiy1GfTUtrroaVcgQ3GfKkgwYurKGBGp333%2FxXst70CQs8%2FJl4gaypwiR6NYMbZYXre5HxL7IKyTDBpdwrenFPPlSb6uqucVNVqD9bUYcWI%2BirgAFknFU6IoHXc8ZtObBFaAO15clWKW99wtWsLQKx1AB%2B%2B2H7I8KvKwMeuKr0QDCzt9Asf44meSnT95hsQNClQp82X05pLnog7NBUXaRfTHUmKxxqljAqb7JdAXflIPltACf5HAw%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20200813T165031Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYS5MOPRDO%2F20200813%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=66f2e47e0c5c4a94da84395cb087baa28efab49fd4d64f01d1ba783942a4d5ce&hash=644f23ff4790b7b274959e45a101f8c91f5e3fc7a70d551fc9b2cd7db5de838f&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=0166218X9500026N&tid=spdf-4d3d686e-3815-4bf1-a470-f4f0f1390647&sid=f2d786a17fa1d448050952479fdbb22b49b2gxrqa&type=client)
+
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
