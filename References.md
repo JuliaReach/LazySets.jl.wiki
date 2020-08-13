@@ -32,6 +32,8 @@
 
 - Rego, B. S., Raffo, G. V., Scott, J. K., & Raimondo, D. M. (2020). Guaranteed methods based on constrained zonotopes for set-valued state estimation of nonlinear discrete-time systems. Automatica, 111, 108614. [pdf](https://arxiv.org/pdf/1908.09950.pdf)
 
+- Kopetzki, A. K., Schürmann, B., & Althoff, M. (2017, December). Methods for order reduction of zonotopes. In 2017 IEEE 56th Annual Conference on Decision and Control (CDC) (pp. 5626-5633). IEEE. [pdf](https://www.researchgate.net/profile/Matthias_Althoff/publication/322671928_Methods_for_order_reduction_of_zonotopes/links/5a75612445851541ce5670b7/Methods-for-order-reduction-of-zonotopes.pdf)
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
