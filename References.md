@@ -24,6 +24,10 @@
 
 - Kochdumper, N., & Althoff, M. (2019). Sparse polynomial zonotopes: A novel set representation for reachability analysis. arXiv preprint arXiv:1901.01780. [pdf](https://arxiv.org/pdf/1901.01780.pdf)
 
+- Althoff, M., & Frehse, G. (2016, December). Combining zonotopes and support functions for efficient reachability analysis of linear systems. In 2016 IEEE 55th Conference on Decision and Control (CDC) (pp. 7439-7446). IEEE. [pdf](https://mediatum.ub.tum.de/doc/1379695/file.pdf)
+
+- Yang, X., & Scott, J. K. (2018). A comparison of zonotope order reduction techniques. Automatica, 95, 378-384. [pdf](https://www.researchgate.net/profile/Xuejiao_Yang5/publication/327372765_A_comparison_of_zonotope_order_reduction_techniques/links/5c8943a292851c1df93fee6c/A-comparison-of-zonotope-order-reduction-techniques.pdf)
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
