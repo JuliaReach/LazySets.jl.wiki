@@ -34,6 +34,8 @@
 
 - Kopetzki, A. K., Schürmann, B., & Althoff, M. (2017, December). Methods for order reduction of zonotopes. In 2017 IEEE 56th Annual Conference on Decision and Control (CDC) (pp. 5626-5633). IEEE. [pdf](https://www.researchgate.net/profile/Matthias_Althoff/publication/322671928_Methods_for_order_reduction_of_zonotopes/links/5a75612445851541ce5670b7/Methods-for-order-reduction-of-zonotopes.pdf)
 
+- Maiga, M., Ramdani, N., Travé-Massuyès, L., & Combastel, C. (2015). A comprehensive method for reachability analysis of uncertain nonlinear hybrid systems. IEEE Transactions on Automatic Control, 61(9), 2341-2356. [pdf](https://hal.archives-ouvertes.fr/hal-01650701/document)
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
