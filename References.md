@@ -43,7 +43,13 @@
 
 - Avis, D., & Fukuda, K. (1996). Reverse search for enumeration. Discrete applied mathematics, 65(1-3), 21-46. [pdf](https://arxiv.org/pdf/1512.02794.pdf)
 
+## Polyhedra
 
+- Preparata, F. P., & Muller, D. E. (1979). Finding the intersection of n half-spaces in time O (n log n). Theoretical Computer Science, 8(1), 45-55. [pdf](https://apps.dtic.mil/dtic/tr/fulltext/u2/a057560.pdf)
+
+- Muller, D. E., & Preparata, F. P. (1978). Finding the intersection of two convex polyhedra. Theoretical Computer Science, 7(2), 217-236. pdf
+
+- 
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
