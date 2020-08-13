@@ -4,14 +4,11 @@
 
 - Althoff, M., Stursberg, O., & Buss, M. (2010). Computing reachable sets of hybrid systems using a combination of zonotopes and polytopes. Nonlinear analysis: hybrid systems, 4(2), 233-249. [pdf](https://mediatum.ub.tum.de/doc/1287515/file.pdf)
  
-- Froitzheim, S. (2016). Efficient conversion of geometric state set representations for hybrid systems (Doctoral dissertation, Bachelor’s thesis, RWTH Aachen University). [pdf](https://ths.rwth-aachen.de/wp-content/uploads/sites/4/teaching/theses/froitzheim_bachelor.pdf)
-
 - Althoff, M., & Krogh, B. H. (2012, April). Avoiding geometric intersection operations in reachability analysis of hybrid systems. In Proceedings of the 15th ACM international conference on Hybrid Systems: Computation and Control (pp. 45-54). [pdf](https://mediatum.ub.tum.de/doc/1285848/805972.pdf)
 
-- [An Efficient Algorithm for Vertex Enumeration of
-Two-Dimensional Projection of Polytopes](https://arxiv.org/pdf/1611.10059.pdf) Amit Gurung and Rajarshi Ray
+- Gurung, A., & Ray, R. (2016). An Efficient Algorithm for Vertex Enumeration of Two-Dimensional Projection of Polytopes. arXiv preprint arXiv:1611.10059. [pdf](https://arxiv.org/pdf/1611.10059.pdf) Amit Gurung and Rajarshi Ray.
 
-- http://www.lsv.fr/~fribourg/MPRI_2019_Girard_Zonotopes.pdf
+- Zonotopes Techniques for Reachability Analysis. A. Girard. [slides](http://www.lsv.fr/~fribourg/MPRI_2019_Girard_Zonotopes.pdf)
 
 ## Minkowski sum
 
@@ -82,3 +79,6 @@ Two-Dimensional Projection of Polytopes](https://arxiv.org/pdf/1611.10059.pdf) A
 - Le Guernic, C. (2009). Reachability analysis of hybrid systems with linear continuous dynamics (Doctoral dissertation). [pdf](https://tel.archives-ouvertes.fr/tel-00422569v2/document). Tags: support function, zonotope, zonotope-hyperplane intersection.
 
 - Althoff, M. (2010). Reachability analysis and its application to the safety assessment of autonomous cars (Doctoral dissertation, Technische Universität München). [pdf](https://mediatum.ub.tum.de/doc/1287517/file.pdf), M. Althoff's PhD thesis. Tags: zonotope, zonotope order reduction, interval matrix, matrix zonotope.
+
+- Froitzheim, S. (2016). Efficient conversion of geometric state set representations for hybrid systems (Doctoral dissertation, Bachelor’s thesis, RWTH Aachen University). [pdf](https://ths.rwth-aachen.de/wp-content/uploads/sites/4/teaching/theses/froitzheim_bachelor.pdf)
+
