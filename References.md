@@ -48,7 +48,8 @@
 
 - Muller, D. E., & Preparata, F. P. (1978). Finding the intersection of two convex polyhedra. Theoretical Computer Science, 7(2), 217-236. pdf
 
-- 
+- Stinson, K., Gleich, D. F., & Constantine, P. G. (2016). A randomized algorithm for enumerating zonotope vertices. arXiv preprint arXiv:1602.06620. [pdf](https://arxiv.org/pdf/1602.06620.pdf), [groundai](https://www.groundai.com/project/a-randomized-algorithm-for-enumerating-zonotope-vertices/1)
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
