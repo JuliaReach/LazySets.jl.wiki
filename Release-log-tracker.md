@@ -18,7 +18,8 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Better `diameter` method for `Interval` ([#2335](https://github.com/JuliaReach/LazySets.jl/pull/2335))
+- Better `split` method for `Interval` ([#2335](https://github.com/JuliaReach/LazySets.jl/pull/2335))
 
 #### Bug-fixes
 
