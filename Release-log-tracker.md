@@ -24,6 +24,7 @@ Contributors for this release:
 #### Bug-fixes
 
 - Fix `Hyperplane`-`Hyperplane` disjointness check ([#2328](https://github.com/JuliaReach/LazySets.jl/pull/2328))
+- Fix area for non-polygons ([#2336](https://github.com/JuliaReach/LazySets.jl/pull/2336))
 
 #### Internal changes
 
