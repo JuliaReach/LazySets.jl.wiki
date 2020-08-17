@@ -28,4 +28,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Fix problems with Cartesian Product Array algorithm for overapproximating with Zonotope ([#2333](https://github.com/JuliaReach/LazySets.jl/pull/2333))
