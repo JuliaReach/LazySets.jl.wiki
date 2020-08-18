@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Overapproximate the intersection of a zontope and a hyperplane using the projection method ([#2338](https://github.com/JuliaReach/LazySets.jl/issues/2338))
 
 #### Enhancements
 
