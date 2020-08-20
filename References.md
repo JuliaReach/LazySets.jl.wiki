@@ -50,6 +50,8 @@
 
 - Stinson, K., Gleich, D. F., & Constantine, P. G. (2016). A randomized algorithm for enumerating zonotope vertices. arXiv preprint arXiv:1602.06620. [pdf](https://arxiv.org/pdf/1602.06620.pdf), [groundai](https://www.groundai.com/project/a-randomized-algorithm-for-enumerating-zonotope-vertices/1)
 
+- Walkup, David, and Roger Wets. "Lifting projections of convex polyhedra." Pacific Journal of Mathematics 28.2 (1969): 465-475. [pdf](https://msp.org/pjm/1969/28-2/pjm-v28-n2-p23-s.pdf)
+
 ## Minkowski sum
 
 - https://hal.archives-ouvertes.fr/hal-01092060/document
