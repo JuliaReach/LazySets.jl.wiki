@@ -18,7 +18,7 @@ Contributors for this release:
 
 #### Enhancements
 
--
+- Faster support function for zonotopic sets ([#2343](https://github.com/JuliaReach/LazySets.jl/pull/2343))
 
 #### Bug-fixes
 
