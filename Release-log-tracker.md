@@ -5,7 +5,6 @@ Here we collect the new features, bug fixes, etc. for the next release.
 Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
-- Sebastián Guadalupe ([@SebastianGuadalupe](https://github.com/SebastianGuadalupe))
 - Christian Schilling ([@schillic](https://github.com/schillic))
 
 #### Breaking changes
@@ -27,4 +26,4 @@ Contributors for this release:
 
 #### Internal changes
 
--
+- Robust membership test for line segment intersection ([#2344](https://github.com/JuliaReach/LazySets.jl/pull/2344))
