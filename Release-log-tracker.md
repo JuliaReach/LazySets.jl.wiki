@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
--
+- Add Sutherland–Hodgman VPolygon intersection algorithm ([#2345](https://github.com/JuliaReach/LazySets.jl/pull/2345))
 
 #### Enhancements
 
