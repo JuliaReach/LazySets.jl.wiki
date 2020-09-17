@@ -1,6 +1,10 @@
 The following table collects software libraries / tools that are related to the topics covered by LazySets.
 If you would like to suggest a missing tool, do not hesitate to open an issue.
 
+---
+
+### Set-based reachability analysis
+
 |Tool name|Language|Documentation|
 |---------|--------|----|
 |[HyPro](https://github.com/hypro/hypro)|C++||
@@ -9,7 +13,9 @@ If you would like to suggest a missing tool, do not hesitate to open an issue.
 |[pypoman](https://github.com/stephane-caron/pypoman)|Python||
 |[Stabilitypy](https://github.com/haudren/stabilipy)|Python||
 
-In Julia:
+### Computational geometry
 
-- [GeometryBasics.jl](https://github.com/JuliaGeometry/GeometryBasics.jl)
-
+|Tool name|Language|Documentation|
+|---------|--------|----|
+|[GeometryBasics.jl](https://github.com/JuliaGeometry/GeometryBasics.jl)|Julia||
+|[Geometric Tools](https://www.geometrictools.com/index.html)|C++||
