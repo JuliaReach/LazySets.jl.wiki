@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add new `Line` constructor in 2D ([#2361](https://github.com/JuliaReach/LazySets.jl/pull/2361))
 
 #### Bug-fixes
 
