@@ -26,4 +26,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Refactoring work ([#2372](https://github.com/JuliaReach/LazySets.jl/pull/2372))
