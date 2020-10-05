@@ -14,6 +14,7 @@ Contributors for this release:
 #### Features
 
 - Extend `HPolyhedron` constructor for symbolic variables, which now accepts equality constraints, e.g. `HPolyhedron([x == 0, v <= 1], vars)` ([#2371](https://github.com/JuliaReach/LazySets.jl/pull/2371))
+- In-place scale for zonotopes ([#2275](https://github.com/JuliaReach/LazySets.jl/pull/2275))
 
 #### Enhancements
 
