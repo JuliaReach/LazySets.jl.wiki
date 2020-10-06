@@ -18,7 +18,7 @@ Contributors for this release:
 
 #### Enhancements
 
--
+- Fix type of hyperrectangle vertices ([#2376](https://github.com/JuliaReach/LazySets.jl/pull/2376))
 
 #### Bug-fixes
 
