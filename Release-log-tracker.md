@@ -20,6 +20,7 @@ Contributors for this release:
 #### Enhancements
 
 - Fix type of hyperrectangle vertices ([#2376](https://github.com/JuliaReach/LazySets.jl/pull/2376))
+- Faster vertices list of low order zonotopes ([#2375](https://github.com/JuliaReach/LazySets.jl/pull/2375))
 
 #### Bug-fixes
 
