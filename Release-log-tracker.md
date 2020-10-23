@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug-fixes
 
-- Use approximate equality check in `samedir` ([#2387](https://github.com/JuliaReach/LazySets.jl/pull/2387))
+- 
 
 #### Internal changes
 
