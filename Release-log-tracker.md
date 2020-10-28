@@ -14,6 +14,7 @@ Contributors for this release:
 #### Features
 
 - Define `intersection` with `EmptySet` ([#2362](https://github.com/JuliaReach/LazySets.jl/pull/2362))
+- Overapproximation of sets defined by nonlinear inequalities through inteval constraint programming ([#2379](https://github.com/JuliaReach/LazySets.jl/pull/2379))
 
 #### Enhancements
 
