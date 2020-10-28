@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Define `intersection` with `EmptySet` ([#2362](https://github.com/JuliaReach/LazySets.jl/pull/2362))
 
 #### Enhancements
 
