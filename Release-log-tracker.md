@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Faster box approximation of `VPolytope`/`VPolygon` ([#2252](https://github.com/JuliaReach/LazySets.jl/pull/2252))
+- Generalize hyperrectangle to zontope convesion, improve efficinecy for static arrays ([#2383](https://github.com/JuliaReach/LazySets.jl/pull/2383))
 
 #### Bug-fixes
 
