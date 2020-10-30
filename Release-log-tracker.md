@@ -17,7 +17,8 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Review vertices list of a lazy linear map for the static arrays case ([#2400](https://github.com/JuliaReach/LazySets.jl/pull/2400))
+
 
 #### Bug-fixes
 
