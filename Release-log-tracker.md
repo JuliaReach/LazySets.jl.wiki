@@ -17,6 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
+- An element for unbounded polyhedra doesn't return infinities ([#2408](https://github.com/JuliaReach/LazySets.jl/pull/2408))
 - Interval constructor with type promotion ([#2410](https://github.com/JuliaReach/LazySets.jl/pull/2410))
 
 #### Bug-fixes
