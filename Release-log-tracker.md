@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug-fixes
 
-- 
+- Fix `HalfSpace` constructor with ModelingToolkit in 1 variable ([#2412](https://github.com/JuliaReach/LazySets.jl/pull/2412))
 
 #### Internal changes
 
