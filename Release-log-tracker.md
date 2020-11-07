@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Interval constructor with type promotion ((https://github.com/JuliaReach/LazySets.jl/pull/2410)[#2410])
 
 #### Bug-fixes
 
