@@ -17,10 +17,10 @@ Contributors for this release:
 
 #### Enhancements
 
-- An element for unbounded polyhedra doesn't return infinities ([#2408](https://github.com/JuliaReach/LazySets.jl/pull/2408))
+- `an_element` for unbounded polyhedra returns only vectors with finite entries now ([#2408](https://github.com/JuliaReach/LazySets.jl/pull/2408))
 - Interval constructor with type promotion ([#2410](https://github.com/JuliaReach/LazySets.jl/pull/2410))
 - `linear_map_inverse` for `Universe` ([#2413](https://github.com/JuliaReach/LazySets.jl/pull/2413))
-- Use tuple instead of vector ([#2416](https://github.com/JuliaReach/LazySets.jl/pull/2416))
+- Use tuple instead of vector in `vertices_list` for general `Zonotope`s ([#2416](https://github.com/JuliaReach/LazySets.jl/pull/2416))
 
 #### Bug-fixes
 
