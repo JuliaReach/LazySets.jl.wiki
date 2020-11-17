@@ -21,7 +21,8 @@ Contributors for this release:
 - Interval constructor with type promotion ([#2410](https://github.com/JuliaReach/LazySets.jl/pull/2410))
 - `linear_map_inverse` for `Universe` ([#2413](https://github.com/JuliaReach/LazySets.jl/pull/2413))
 - Use tuple instead of vector in `vertices_list` for general `Zonotope`s ([#2416](https://github.com/JuliaReach/LazySets.jl/pull/2416))
-
+- Specialize concrete minkowski sum for singleton sets ([#2418](https://github.com/JuliaReach/LazySets.jl/pull/2418))
+ 
 #### Bug-fixes
 
 - Fix `HalfSpace` constructor with ModelingToolkit in 1 variable ([#2412](https://github.com/JuliaReach/LazySets.jl/pull/2412))
