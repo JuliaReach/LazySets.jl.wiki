@@ -29,4 +29,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Remove `N<:Real` in zonotopic sets ([#2276](https://github.com/JuliaReach/LazySets.jl/pull/2276))
