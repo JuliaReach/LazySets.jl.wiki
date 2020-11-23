@@ -22,6 +22,8 @@ Contributors for this release:
 - `linear_map_inverse` for `Universe` ([#2413](https://github.com/JuliaReach/LazySets.jl/pull/2413))
 - Use tuple instead of vector in `vertices_list` for general `Zonotope`s ([#2416](https://github.com/JuliaReach/LazySets.jl/pull/2416))
 - Specialize concrete minkowski sum for singleton sets ([#2418](https://github.com/JuliaReach/LazySets.jl/pull/2418))
+- Add `isoperationtype` for `HParallelotope` ([#2424](https://github.com/JuliaReach/LazySets.jl/pull/2424))
+- Fix `MethodError` for `overapproximate(::EmptySet, ::Real)` ([#2423](https://github.com/JuliaReach/LazySets.jl/pull/2423))
  
 #### Bug-fixes
 
