@@ -1,5 +1,7 @@
 ## Zonotopes
 
+- Raghuraman, Vignesh, and Justin P. Koeln. "Set operations and order reductions for constrained zonotopes." arXiv preprint arXiv:2009.06039 (2020). [pdf](https://arxiv.org/pdf/2009.06039.pdf)
+
 - Guibas, L. J., Nguyen, A. T., & Zhang, L. (2003, January). Zonotopes as bounding volumes. In SODA (Vol. 3, pp. 803-812). [pdf](https://graphics.stanford.edu/~anguyen/papers/zonotope.pdf)
 
 - Althoff, M., Stursberg, O., & Buss, M. (2010). Computing reachable sets of hybrid systems using a combination of zonotopes and polytopes. Nonlinear analysis: hybrid systems, 4(2), 233-249. [pdf](https://mediatum.ub.tum.de/doc/1287515/file.pdf)
