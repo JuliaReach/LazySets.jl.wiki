@@ -25,6 +25,7 @@ Contributors for this release:
 - Add `isoperationtype` for `HParallelotope` ([#2424](https://github.com/JuliaReach/LazySets.jl/pull/2424))
 - Fix `MethodError` for `overapproximate(::EmptySet, ::Real)` ([#2423](https://github.com/JuliaReach/LazySets.jl/pull/2423))
 - Fix `MethodError` for `overapproximate(::EmptySet, ::L)` where `L` is a `LazySet` ([#2422](https://github.com/JuliaReach/LazySets.jl/pull/2422))
+- Efficient p-norm for `SingleEntryVector` ([#2433](https://github.com/JuliaReach/LazySets.jl/pull/2433))
  
 #### Bug-fixes
 
