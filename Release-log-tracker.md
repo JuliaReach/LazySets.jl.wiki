@@ -35,3 +35,4 @@ Contributors for this release:
 
 - Remove `N<:Real` restrictions ([#2276](https://github.com/JuliaReach/LazySets.jl/pull/2276), [#2420](https://github.com/JuliaReach/LazySets.jl/pull/2420), [#2421](https://github.com/JuliaReach/LazySets.jl/pull/2421), [#2425](https://github.com/JuliaReach/LazySets.jl/pull/2425), [#2428](https://github.com/JuliaReach/LazySets.jl/pull/2428), [#2430](https://github.com/JuliaReach/LazySets.jl/pull/2430), [#2435](https://github.com/JuliaReach/LazySets.jl/pull/2435))
 - Swap aliases: `box_approximation` instead of `overapproximate(X, Hyperrectangle)` and `ballinf_approximation` instead of `overapproximate(X, BallInf)` ([#2422](https://github.com/JuliaReach/LazySets.jl/pull/2422))
+- Outsource method to other file ([#2437](https://github.com/JuliaReach/LazySets.jl/pull/2437))
