@@ -28,6 +28,7 @@ Contributors for this release:
 - Efficient p-norm for `SingleEntryVector` ([#2433](https://github.com/JuliaReach/LazySets.jl/pull/2433))
 - Remove `N<:Real` restrictions ([#2276](https://github.com/JuliaReach/LazySets.jl/pull/2276), [#2420](https://github.com/JuliaReach/LazySets.jl/pull/2420), [#2421](https://github.com/JuliaReach/LazySets.jl/pull/2421), [#2425](https://github.com/JuliaReach/LazySets.jl/pull/2425), [#2428](https://github.com/JuliaReach/LazySets.jl/pull/2428), [#2430](https://github.com/JuliaReach/LazySets.jl/pull/2430), [#2435](https://github.com/JuliaReach/LazySets.jl/pull/2435), [#2438](https://github.com/JuliaReach/LazySets.jl/pull/2438))
 - Generalize `_isapprox` to arrays ([#2439](https://github.com/JuliaReach/LazySets.jl/pull/2439))
+- More efficient `box_approximation` for centrally symmetric set types ([#2443](https://github.com/JuliaReach/LazySets.jl/pull/2443))
  
 #### Bug-fixes
 
