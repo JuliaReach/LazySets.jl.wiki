@@ -19,3 +19,7 @@ If you would like to suggest a missing tool, do not hesitate to open an issue.
 |---------|--------|----|
 |[GeometryBasics.jl](https://github.com/JuliaGeometry/GeometryBasics.jl)|Julia||
 |[Geometric Tools](https://www.geometrictools.com/index.html)|C++||
+
+### Geometry / Julia packages
+
+- https://github.com/matbesancon/MathOptSetDistances.jl
