@@ -1,5 +1,5 @@
 The following table collects software libraries / tools that are related to the topics covered by LazySets.
-If you would like to suggest a missing tool, do not hesitate to open an issue.
+If you would like to suggest a missing tool and don't have write access to this wiki, do not hesitate to open an issue.
 
 ---
 
