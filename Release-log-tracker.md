@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `constraints_list` for `Bloating` ([#2446](https://github.com/JuliaReach/LazySets.jl/pull/2446))
 
 #### Enhancements
 
@@ -26,7 +26,7 @@ Contributors for this release:
 - Fix `MethodError` for `overapproximate(::EmptySet, ::Real)` ([#2423](https://github.com/JuliaReach/LazySets.jl/pull/2423))
 - Fix `MethodError` for `overapproximate(::EmptySet, ::L)` where `L` is a `LazySet` ([#2422](https://github.com/JuliaReach/LazySets.jl/pull/2422))
 - Efficient p-norm for `SingleEntryVector` ([#2433](https://github.com/JuliaReach/LazySets.jl/pull/2433))
-- Remove `N<:Real` restrictions ([#2276](https://github.com/JuliaReach/LazySets.jl/pull/2276), [#2420](https://github.com/JuliaReach/LazySets.jl/pull/2420), [#2421](https://github.com/JuliaReach/LazySets.jl/pull/2421), [#2425](https://github.com/JuliaReach/LazySets.jl/pull/2425), [#2428](https://github.com/JuliaReach/LazySets.jl/pull/2428), [#2430](https://github.com/JuliaReach/LazySets.jl/pull/2430), [#2435](https://github.com/JuliaReach/LazySets.jl/pull/2435), [#2438](https://github.com/JuliaReach/LazySets.jl/pull/2438))
+- Remove `N<:Real` restrictions ([#2276](https://github.com/JuliaReach/LazySets.jl/pull/2276), [#2420](https://github.com/JuliaReach/LazySets.jl/pull/2420), [#2421](https://github.com/JuliaReach/LazySets.jl/pull/2421), [#2425](https://github.com/JuliaReach/LazySets.jl/pull/2425), [#2428](https://github.com/JuliaReach/LazySets.jl/pull/2428), [#2430](https://github.com/JuliaReach/LazySets.jl/pull/2430), [#2435](https://github.com/JuliaReach/LazySets.jl/pull/2435), [#2438](https://github.com/JuliaReach/LazySets.jl/pull/2438), [#2446](https://github.com/JuliaReach/LazySets.jl/pull/2446))
 - Generalize `_isapprox` to arrays ([#2439](https://github.com/JuliaReach/LazySets.jl/pull/2439))
 - More efficient `box_approximation` for centrally symmetric set types ([#2443](https://github.com/JuliaReach/LazySets.jl/pull/2443))
 - Generalize `Zonotope` to `AbstractZonotope` in `isdisjoint` ([#2442](https://github.com/JuliaReach/LazySets.jl/pull/2442))
