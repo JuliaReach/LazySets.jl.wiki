@@ -13,7 +13,6 @@ Contributors for this release:
 
 #### Features
 
-- Add `constraints_list` for `Bloating` ([#2446](https://github.com/JuliaReach/LazySets.jl/pull/2446))
 
 #### Enhancements
 
@@ -30,6 +29,7 @@ Contributors for this release:
 - Generalize `_isapprox` to arrays ([#2439](https://github.com/JuliaReach/LazySets.jl/pull/2439))
 - More efficient `box_approximation` for centrally symmetric set types ([#2443](https://github.com/JuliaReach/LazySets.jl/pull/2443))
 - Generalize `Zonotope` to `AbstractZonotope` in `isdisjoint` ([#2442](https://github.com/JuliaReach/LazySets.jl/pull/2442))
+- Add `constraints_list` for `Bloating` ([#2446](https://github.com/JuliaReach/LazySets.jl/pull/2446))
  
 #### Bug-fixes
 
