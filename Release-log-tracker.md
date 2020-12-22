@@ -13,13 +13,14 @@ Contributors for this release:
 
 #### Features
 
--
+- Vertices list of IntervalArithmetic types ([#2457](https://github.com/JuliaReach/LazySets.jl/pull/2457))
 
 #### Enhancements
 
 - Updated packages ([#2452](https://github.com/JuliaReach/LazySets.jl/pull/2452))
 - Faster support function for Ball2 ([#2455](https://github.com/JuliaReach/LazySets.jl/pull/2455))
 - Faster conversion from 1D hyperrectangle to Interval ([#2456](https://github.com/JuliaReach/LazySets.jl/pull/2456))
+- Vertices list of degenerate interval ([#2459](https://github.com/JuliaReach/LazySets.jl/pull/2459))
 
 #### Bug fixes
 
