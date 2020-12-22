@@ -18,7 +18,9 @@ Contributors for this release:
 #### Enhancements
 
 - Updated packages ([#2452](https://github.com/JuliaReach/LazySets.jl/pull/2452))
- 
+- Faster support function for Ball2 ([#2455](https://github.com/JuliaReach/LazySets.jl/pull/2455))
+- Faster conversion from 1D hyperrectangle to Interval ([#2456](https://github.com/JuliaReach/LazySets.jl/pull/2456))
+
 #### Bug fixes
 
 - 
