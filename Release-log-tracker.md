@@ -21,6 +21,7 @@ Contributors for this release:
 - Faster support function for `Ball2` ([#2455](https://github.com/JuliaReach/LazySets.jl/pull/2455))
 - Faster conversion from 1D hyperrectangle to `Interval` ([#2456](https://github.com/JuliaReach/LazySets.jl/pull/2456))
 - Vertices list of degenerate `Interval` ([#2459](https://github.com/JuliaReach/LazySets.jl/pull/2459))
+- Faster plot recipe for list of singletons ([#2465](https://github.com/JuliaReach/LazySets.jl/pull/2465))
 
 #### Bug fixes
 
