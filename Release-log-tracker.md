@@ -13,7 +13,8 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Fallback conversion to `VPolytope` ([#2467](https://github.com/JuliaReach/LazySets.jl/pull/2467))
+
 
 #### Enhancements
 
