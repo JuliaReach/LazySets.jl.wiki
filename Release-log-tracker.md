@@ -19,6 +19,7 @@ Contributors for this release:
 #### Enhancements
 
 - Faster plot recipe for list of singletons ([#2465](https://github.com/JuliaReach/LazySets.jl/pull/2465))
+- Documentation for `issubset` ([#2238](https://github.com/JuliaReach/LazySets.jl/pull/2238))
 
 #### Bug fixes
 
