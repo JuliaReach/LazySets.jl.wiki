@@ -14,7 +14,7 @@ Contributors for this release:
 #### Features
 
 - Fallback conversion to `VPolytope` ([#2467](https://github.com/JuliaReach/LazySets.jl/pull/2467))
-
+- Concrete complement and constraints list of lazy complement ([https://github.com/JuliaReach/LazySets.jl/pull/2469](#2381))
 
 #### Enhancements
 
