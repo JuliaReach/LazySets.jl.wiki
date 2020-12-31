@@ -15,6 +15,7 @@ Contributors for this release:
 
 - Fallback conversion to `VPolytope` ([#2467](https://github.com/JuliaReach/LazySets.jl/pull/2467))
 - Concrete complement and constraints list of lazy complement ([#2381](https://github.com/JuliaReach/LazySets.jl/pull/2469))
+- In-place concrete translation of `AbstractZonoope` ([#2470](https://github.com/JuliaReach/LazySets.jl/pull/2470))
 
 #### Enhancements
 
