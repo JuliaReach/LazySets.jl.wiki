@@ -27,4 +27,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Add more tests for `ResetMap` ([#2471](https://github.com/JuliaReach/LazySets.jl/pull/2471))
