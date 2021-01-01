@@ -29,3 +29,4 @@ Contributors for this release:
 #### Internal changes
 
 - Add more tests for `ResetMap` ([#2471](https://github.com/JuliaReach/LazySets.jl/pull/2471))
+- Test that concrete projection of a zonotope is a zonotope ([#2473](https://github.com/JuliaReach/LazySets.jl/pull/2473))
