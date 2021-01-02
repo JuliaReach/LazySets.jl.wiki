@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Concrete projection of `BallX`, `EmptySet`, and `Universe` ([#2476](https://github.com/JuliaReach/LazySets.jl/pull/2476))
 
 #### Bug fixes
 
@@ -27,3 +27,4 @@ Contributors for this release:
 
 - Test that concrete projection of a zonotope is a zonotope ([#2473](https://github.com/JuliaReach/LazySets.jl/pull/2473))
 - Outsource `project` from `Approximations` ([#2475](https://github.com/JuliaReach/LazySets.jl/pull/2475))
+- Add keyword argument to `range` ([#2477](https://github.com/JuliaReach/LazySets.jl/pull/2477))
