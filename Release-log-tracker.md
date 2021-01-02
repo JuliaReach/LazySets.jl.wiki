@@ -26,3 +26,4 @@ Contributors for this release:
 #### Internal changes
 
 - Test that concrete projection of a zonotope is a zonotope ([#2473](https://github.com/JuliaReach/LazySets.jl/pull/2473))
+- Outsource `project` from `Approximations` ([#2475](https://github.com/JuliaReach/LazySets.jl/pull/2475))
