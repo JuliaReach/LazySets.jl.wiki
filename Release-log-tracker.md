@@ -22,7 +22,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+-  Fix bug in `isdisjoint` of two zonotopic sets ([#2479](https://github.com/JuliaReach/LazySets.jl/pull/2479))
 
 #### Internal changes
 
