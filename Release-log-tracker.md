@@ -17,6 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
+- Default random sampling (`sample`) uses `Random` from Julia Base instead of `Distributions.jl` (which can still be used, but it is optional) ([#2480](https://github.com/JuliaReach/LazySets.jl/pull/2480))
 - Concrete projection of `BallX`, `EmptySet`, and `Universe` ([#2476](https://github.com/JuliaReach/LazySets.jl/pull/2476))
 - Generalize special case for concrete projection of polyhedra ([#2478](https://github.com/JuliaReach/LazySets.jl/pull/2478))
 
