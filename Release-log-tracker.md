@@ -9,11 +9,11 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Simplification of lazy intersection of halfspaces to polyhedron ([#2482](https://github.com/JuliaReach/LazySets.jl/pull/2482)) 
 
 #### Features
 
-- 
+-
 
 #### Enhancements
 
