@@ -85,6 +85,7 @@
 
 ## Polygon intersection
 
+- https://www.swtestacademy.com/intersection-convex-polygons-algorithm/
 - https://www.sciencedirect.com/science/article/abs/pii/0146664X82900235?via%3Dihub
 - https://www.geeksforgeeks.org/geometric-algorithms/
 - https://github.com/w8r/orourke-compc/blob/master/convconv/convconv.c
@@ -93,7 +94,6 @@
 - https://www.sciencedirect.com/science/article/abs/pii/0146664X82900235
 - https://stackoverflow.com/questions/13101288/intersection-of-two-convex-polygons
 - https://link.springer.com/article/10.1007/BF01898355
-- https://www.swtestacademy.com/intersection-convex-polygons-algorithm/
 - https://www.bowdoin.edu/~ltoma/teaching/cs3250-CompGeom/spring17/Lectures/cg-convexintersection.pdf
 - https://rosettacode.org/wiki/Sutherland-Hodgman_polygon_clipping#Julia
 - https://github.com/JuliaGeometry/PolygonClipping.jl/blob/master/src/PolygonClipping.jl
