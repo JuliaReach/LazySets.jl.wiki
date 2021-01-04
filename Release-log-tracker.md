@@ -18,7 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Default random sampling (`sample`) uses `Random` from Julia Base instead of `Distributions.jl` (which can still be used, but it is optional) ([#2480](https://github.com/JuliaReach/LazySets.jl/pull/2480))
-- Concrete projection of `BallX`, `EmptySet`, and `Universe` ([#2476](https://github.com/JuliaReach/LazySets.jl/pull/2476)2485))
+- Concrete projection of `BallX`, `EmptySet`, and `Universe` ([#2476](https://github.com/JuliaReach/LazySets.jl/pull/2476))
 - Generalize special case for concrete projection of polyhedra ([#2478](https://github.com/JuliaReach/LazySets.jl/pull/2478))
 - Use promotion in HPolyhedron's support function and support vector ([#2484](https://github.com/JuliaReach/LazySets.jl/pull/2484))
 
@@ -29,5 +29,5 @@ Contributors for this release:
 #### Internal changes
 
 - Test that concrete projection of a zonotope is a zonotope ([#2473](https://github.com/JuliaReach/LazySets.jl/pull/2473))
-- Outsource `project` from `Approximations` ([#2475](https://github.com/JuliaReach/LazySets.jl/pull/2475), [#2485](https://github.com/JuliaReach/LazySets.jl/pull/)
+- Outsource `project` from `Approximations` ([#2475](https://github.com/JuliaReach/LazySets.jl/pull/2475), [#2485](https://github.com/JuliaReach/LazySets.jl/pull/2485))
 - Add keyword argument to `range` ([#2477](https://github.com/JuliaReach/LazySets.jl/pull/2477))
