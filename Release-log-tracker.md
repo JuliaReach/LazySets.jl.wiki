@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- Conversion of lazy intersection to polyhedral types ([#2481](https://github.com/JuliaReach/LazySets.jl/pull/2481/))]
+- Conversion of lazy intersection to polyhedral types ([#2481](https://github.com/JuliaReach/LazySets.jl/pull/2481/))
 
 #### Enhancements
 
