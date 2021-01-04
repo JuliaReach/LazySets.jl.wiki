@@ -22,6 +22,7 @@ Contributors for this release:
 - Generalize special case for concrete projection of polyhedra ([#2478](https://github.com/JuliaReach/LazySets.jl/pull/2478))
 - Use promotion in HPolyhedron's support function and support vector ([#2484](https://github.com/JuliaReach/LazySets.jl/pull/2484))
 - Generalize `overapproximate` to unbounded sets ([#2405](https://github.com/JuliaReach/LazySets.jl/pull/2405))
+- Rename helper method and reduce allocations in `intersection` of 2D `VPolytope`s ([#2486](https://github.com/JuliaReach/LazySets.jl/pull/2486))
 
 #### Bug fixes
 
