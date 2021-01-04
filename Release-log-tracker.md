@@ -21,6 +21,7 @@ Contributors for this release:
 - Concrete projection of `BallX`, `EmptySet`, and `Universe` ([#2476](https://github.com/JuliaReach/LazySets.jl/pull/2476))
 - Generalize special case for concrete projection of polyhedra ([#2478](https://github.com/JuliaReach/LazySets.jl/pull/2478))
 - Use promotion in HPolyhedron's support function and support vector ([#2484](https://github.com/JuliaReach/LazySets.jl/pull/2484))
+- Generalize `overapproximate` to unbounded sets ([#2405](https://github.com/JuliaReach/LazySets.jl/pull/2405))
 
 #### Bug fixes
 
