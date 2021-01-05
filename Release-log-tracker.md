@@ -33,3 +33,4 @@ Contributors for this release:
 - Test that concrete projection of a zonotope is a zonotope ([#2473](https://github.com/JuliaReach/LazySets.jl/pull/2473))
 - Outsource `project` from `Approximations` ([#2475](https://github.com/JuliaReach/LazySets.jl/pull/2475), [#2485](https://github.com/JuliaReach/LazySets.jl/pull/2485))
 - Add keyword argument to `range` ([#2477](https://github.com/JuliaReach/LazySets.jl/pull/2477))
+- Faster building of docs ([#2489](https://github.com/JuliaReach/LazySets.jl/pull/2489))
