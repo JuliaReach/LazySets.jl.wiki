@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- `vertices_list` for `Intersection` ([#2493](https://github.com/JuliaReach/LazySets.jl/pull/2493))
 
 #### Enhancements
 
@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Apply convex hull in `vertices_list(::AbstractZonotope)` ([#2494](https://github.com/JuliaReach/LazySets.jl/pull/2494))
 
 #### Internal changes
 
