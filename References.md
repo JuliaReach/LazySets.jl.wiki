@@ -1,5 +1,7 @@
 ## Zonotopes
 
+- Kochdumper, Niklas, and Matthias Althoff. "Representation of Polytopes as Polynomial Zonotopes." arXiv preprint arXiv:1910.07271 (2019). https://arxiv.org/pdf/1910.07271.pdf
+
 - Kochdumper N, Althoff M. Constrained Polynomial Zonotopes. arXiv preprint arXiv:2005.08849. 2020 May 18. https://arxiv.org/pdf/2005.08849.pdf
 
 - Raghuraman, Vignesh, and Justin P. Koeln. "Set operations and order reductions for constrained zonotopes." arXiv preprint arXiv:2009.06039 (2020). [pdf](https://arxiv.org/pdf/2009.06039.pdf)
