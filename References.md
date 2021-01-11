@@ -1,5 +1,7 @@
 ## Zonotopes
 
+- Kochdumper N, Althoff M. Constrained Polynomial Zonotopes. arXiv preprint arXiv:2005.08849. 2020 May 18. https://arxiv.org/pdf/2005.08849.pdf
+
 - Raghuraman, Vignesh, and Justin P. Koeln. "Set operations and order reductions for constrained zonotopes." arXiv preprint arXiv:2009.06039 (2020). [pdf](https://arxiv.org/pdf/2009.06039.pdf)
 
 - Guibas, L. J., Nguyen, A. T., & Zhang, L. (2003, January). Zonotopes as bounding volumes. In SODA (Vol. 3, pp. 803-812). [pdf](https://graphics.stanford.edu/~anguyen/papers/zonotope.pdf)
