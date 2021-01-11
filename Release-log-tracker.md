@@ -26,3 +26,4 @@ Contributors for this release:
 #### Internal changes
 
 - Remove redundant argument `N` from `default_polyhedra_backend` ([#2495](https://github.com/JuliaReach/LazySets.jl/pull/2495))
+- Refactoring of concrete minkowski sum ([#2488](https://github.com/JuliaReach/LazySets.jl/pull/2488))
