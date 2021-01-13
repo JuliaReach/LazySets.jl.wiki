@@ -23,3 +23,9 @@ If you would like to suggest a missing tool and don't have write access to this 
 ### Geometry / Julia packages
 
 - https://github.com/matbesancon/MathOptSetDistances.jl
+
+
+## Interval Arithmetic
+
+- Moore (https://arxiv.org/abs/1611.09567)
+- . . .
