@@ -3,7 +3,7 @@ If you would like to suggest a missing tool and don't have write access to this 
 
 ---
 
-### Set-based reachability analysis
+## Set-based reachability analysis
 
 |Tool name|Language|Documentation|
 |---------|--------|----|
@@ -13,7 +13,7 @@ If you would like to suggest a missing tool and don't have write access to this 
 |[pypoman](https://github.com/stephane-caron/pypoman)|Python||
 |[Stabilitypy](https://github.com/haudren/stabilipy)|Python||
 
-### Computational geometry
+## Computational geometry
 
 |Tool name|Language|Documentation|
 |---------|--------|----|
