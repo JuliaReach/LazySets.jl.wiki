@@ -26,3 +26,4 @@ Contributors for this release:
 #### Internal changes
 
 - Fix the random seed in the unit tests ([#2508](https://github.com/JuliaReach/LazySets.jl/pull/2508))
+- Improve docs for "Getting started" section, by giving some details on the optional dependencies ([#2511](https://github.com/JuliaReach/LazySets.jl/pull/2511))
