@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
--
+- Projection of a `VPolytope` whose vertices are static arrays returns a set with static arrays ([#2510](https://github.com/JuliaReach/LazySets.jl/pull/2510))
 
 #### Bug fixes
 
