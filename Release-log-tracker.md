@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Generic conversion of a 2D lazyset to a `HPolygon` ([#2509](https://github.com/JuliaReach/LazySets.jl/pull/2509))
 
 #### Bug fixes
 
