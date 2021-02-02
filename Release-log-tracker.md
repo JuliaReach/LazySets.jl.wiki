@@ -22,7 +22,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix concrete projection of `HPolytope` ([#2540](https://github.com/JuliaReach/LazySets.jl/pull/2540))
 
 #### Internal changes
 
