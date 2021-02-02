@@ -15,6 +15,7 @@ Contributors for this release:
 #### Features
 
 - Generalize the concrete Cartesian product ([#2530](https://github.com/JuliaReach/LazySets.jl/pull/2530))
+- Uniform sampling method for line segments ([#2538](https://github.com/JuliaReach/LazySets.jl/pull/2538))
 
 #### Enhancements
 
