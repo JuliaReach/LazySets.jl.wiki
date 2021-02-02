@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Sebastian Guadalupe
 
 #### Breaking changes
 
@@ -13,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Generalize the concrete Cartesian product ([#2530](https://github.com/JuliaReach/LazySets.jl/pull/2530))
 
 #### Enhancements
 
