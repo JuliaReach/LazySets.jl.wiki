@@ -19,7 +19,8 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Robust comparison in overapproximation with a ball in the infinity norm ([#2534](https://github.com/JuliaReach/LazySets.jl/pull/2534))
+
 
 #### Bug fixes
 
