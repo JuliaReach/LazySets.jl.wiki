@@ -25,6 +25,7 @@ Contributors for this release:
 #### Bug fixes
 
 - Fix concrete projection of `HPolytope` ([#2540](https://github.com/JuliaReach/LazySets.jl/pull/2540))
+- Fix `isempty` with Polyhedra backend ([#2535](https://github.com/JuliaReach/LazySets.jl/pull/2535))
 
 #### Internal changes
 
