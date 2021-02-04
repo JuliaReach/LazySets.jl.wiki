@@ -20,7 +20,7 @@ Contributors for this release:
 #### Enhancements
 
 - Robust comparison in overapproximation with a ball in the infinity norm ([#2534](https://github.com/JuliaReach/LazySets.jl/pull/2534))
-
+- More efficient concrete projection of the cartesian product of an interval and a set in vrep ([#2531](https://github.com/JuliaReach/LazySets.jl/pull/2531))
 
 #### Bug fixes
 
