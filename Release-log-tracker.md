@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Sampling from a convex polytope (`PolytopeSampler`) ([#2547](https://github.com/JuliaReach/LazySets.jl/pull/2547))
 
 #### Enhancements
 
