@@ -29,3 +29,9 @@ If you would like to suggest a missing tool and don't have write access to this 
 
 - Moore (https://arxiv.org/abs/1611.09567)
 - . . .
+
+
+## Sampling
+
+- https://github.com/kciomek/polyrun (Java)
+- https://github.com/fontclos/hitandrun (Python)
