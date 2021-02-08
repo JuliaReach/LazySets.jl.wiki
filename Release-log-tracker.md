@@ -22,7 +22,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix special case of minkowski sum of `VPolygon` ([#2551](https://github.com/JuliaReach/LazySets.jl/pull/2551))
 
 #### Internal changes
 
