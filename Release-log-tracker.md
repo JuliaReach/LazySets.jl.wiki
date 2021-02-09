@@ -15,6 +15,7 @@ Contributors for this release:
 #### Features
 
 - Sampling from a convex polytope (`PolytopeSampler`) ([#2547](https://github.com/JuliaReach/LazySets.jl/pull/2547))
+- Add new star set representation ([#2554](https://github.com/JuliaReach/LazySets.jl/pull/2554))
 
 #### Enhancements
 
