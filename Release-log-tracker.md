@@ -6,7 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
-- Sebastian Guadalupe
+- Sebastian Guadalupe ([@SebastianGuadalupe](https://github.com/SebastianGuadalupe))
 
 #### Breaking changes
 
@@ -14,8 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- Sampling from a convex polytope (`PolytopeSampler`) ([#2547](https://github.com/JuliaReach/LazySets.jl/pull/2547))
-- Add new star set representation ([#2554](https://github.com/JuliaReach/LazySets.jl/pull/2554))
+- 
 
 #### Enhancements
 
@@ -23,7 +22,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- Fix special case of minkowski sum of `VPolygon` ([#2551](https://github.com/JuliaReach/LazySets.jl/pull/2551))
+- 
 
 #### Internal changes
 
