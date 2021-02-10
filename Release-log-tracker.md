@@ -18,7 +18,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Singleton inclusion now correctly falls back to a membership check ([#2565](https://github.com/JuliaReach/LazySets.jl/pull/2565))
 
 #### Bug fixes
 
