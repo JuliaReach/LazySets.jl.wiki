@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Downgrade `ModelingToolkit` for compatibility ([#2572](https://github.com/JuliaReach/LazySets.jl/pull/2572))
 
 #### Features
 
