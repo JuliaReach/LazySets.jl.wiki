@@ -32,4 +32,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Generalize numeric type in concrete intersection ([#2574](https://github.com/JuliaReach/LazySets.jl/pull/2574))
