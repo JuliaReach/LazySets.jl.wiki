@@ -19,6 +19,7 @@ Contributors for this release:
 
 #### Enhancements
 
+- Faster intersection of an axis-aligned halfspace and a hyperrectangular set ([#2580](https://github.com/JuliaReach/LazySets.jl/pull/2580))
 - Singleton inclusion now correctly falls back to a membership check ([#2565](https://github.com/JuliaReach/LazySets.jl/pull/2565))
 - Option to remove redundant vertices in `linear_map` via the new `vrep_chull` algorithm ([#2564](https://github.com/JuliaReach/LazySets.jl/pull/2564))
 
