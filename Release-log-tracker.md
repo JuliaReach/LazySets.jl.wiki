@@ -11,6 +11,7 @@ Contributors for this release:
 #### Breaking changes
 
 - Downgrade `ModelingToolkit` for compatibility ([#2572](https://github.com/JuliaReach/LazySets.jl/pull/2572))
+- Unbounded `Interval`s can no longer be created ([#2576](https://github.com/JuliaReach/LazySets.jl/pull/2576))
 
 #### Features
 
@@ -26,6 +27,8 @@ Contributors for this release:
 - Fix ispermutation for approximate duplicates ([#2570](https://github.com/JuliaReach/LazySets.jl/pull/2570))
 - Fix crash in `isequivalent` for same set types ([#2569](https://github.com/JuliaReach/LazySets.jl/pull/2569))
 - Fix `linear_map` applied to `VPolygon` with non-non-square matrix ([#2573](https://github.com/JuliaReach/LazySets.jl/pull/2573))
+- Fix iterative refinement (`overapproximate`) for static vectors ([#2575](https://github.com/JuliaReach/LazySets.jl/pull/2575))
+- Check boundedness in `Interval` constructor ([#2576](https://github.com/JuliaReach/LazySets.jl/pull/2576))
 
 #### Internal changes
 
