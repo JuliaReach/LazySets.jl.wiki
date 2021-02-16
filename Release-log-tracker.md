@@ -13,7 +13,7 @@ Contributors for this release:
 - 
 #### Features
 
-- Make Star set with polyhedral predicate be an alias for a specific `AffineMap` ([#2578](https://github.com/JuliaReach/LazySets.jl/pull/2578))
+- Make `Star` set with polyhedral predicate be an alias for a specific `AffineMap` ([#2578](https://github.com/JuliaReach/LazySets.jl/pull/2578))
 
 #### Enhancements
 
