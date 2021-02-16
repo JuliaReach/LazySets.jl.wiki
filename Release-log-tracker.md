@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Sort constraints in concrete `intersection` of `HPolygon`s ([#2577](https://github.com/JuliaReach/LazySets.jl/pull/2577))
 
 #### Internal changes
 
