@@ -18,7 +18,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add `include_vertices` option to `sample` ([#2593](https://github.com/JuliaReach/LazySets.jl/pull/2593))
 
 #### Bug fixes
 
