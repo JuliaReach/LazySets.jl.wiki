@@ -26,4 +26,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Replace test dependency `Plots.jl` by light-weight `RecipesBase.jl` ([#2595](https://github.com/JuliaReach/LazySets.jl/pull/2595))
