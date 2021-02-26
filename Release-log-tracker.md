@@ -18,7 +18,8 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Better `project` for `Hyperplane` & `Line2D` ([#2596](https://github.com/JuliaReach/LazySets.jl/pull/2596)) and `CartesianProduct ([#2597](https://github.com/JuliaReach/LazySets.jl/pull/2597))
+
 
 #### Bug fixes
 
