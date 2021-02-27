@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Concrete projection of Line & CartesianProductArray (and modification of CartesianProduct) ([2598](https://github.com/JuliaReach/LazySets.jl/pull/2598))
 
 #### Bug fixes
 
@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Add helper function `allequal` ([2599](https://github.com/JuliaReach/LazySets.jl/pull/2599))
