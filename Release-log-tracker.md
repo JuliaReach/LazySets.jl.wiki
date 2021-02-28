@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Generation of random `HParallelotope`s ([#2603](https://github.com/JuliaReach/LazySets.jl/pull/2603))
 
 #### Enhancements
 
@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Add `to_matrix` helper function ([#2602](https://github.com/JuliaReach/LazySets.jl/pull/2602))
