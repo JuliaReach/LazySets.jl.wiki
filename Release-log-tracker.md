@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- ([](https://github.com/JuliaReach/LazySets.jl/pull/))
+- Faster membership test in `ZeroSet` and normalization check in `decompose` ([#2601](https://github.com/JuliaReach/LazySets.jl/pull/2601))
 
 #### Bug fixes
 
