@@ -26,3 +26,4 @@ Contributors for this release:
 #### Internal changes
 
 - Add `to_matrix` helper function ([#2602](https://github.com/JuliaReach/LazySets.jl/pull/2602))
+- Generalize `same_sign` helper function ([#2604](https://github.com/JuliaReach/LazySets.jl/pull/2604))
