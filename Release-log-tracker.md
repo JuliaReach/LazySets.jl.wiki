@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Faster membership test in `ZeroSet` and normalization check in `decompose` ([#2601](https://github.com/JuliaReach/LazySets.jl/pull/2601))
+- Add `backend` argument to `LinearMapVRep` solver ([#2606](https://github.com/JuliaReach/LazySets.jl/pull/2606))
 
 #### Bug fixes
 
