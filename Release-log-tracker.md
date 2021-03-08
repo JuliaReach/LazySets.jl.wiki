@@ -23,6 +23,7 @@ Contributors for this release:
 - Faster membership test in `ZeroSet` and normalization check in `decompose` ([#2601](https://github.com/JuliaReach/LazySets.jl/pull/2601))
 - Add `backend` argument to `LinearMapVRep` solver ([#2606](https://github.com/JuliaReach/LazySets.jl/pull/2606))
 - Accept `kwargs` in `project` and pass them to `linear_map` ([#2607](https://github.com/JuliaReach/LazySets.jl/pull/2607))
+- Improve coverage for operations with different numeric types ([#2616](https://github.com/JuliaReach/LazySets.jl/pull/2616))
 
 #### Bug fixes
 
