@@ -15,6 +15,7 @@ Contributors for this release:
 
 - Generation of random `HParallelotope`s ([#2603](https://github.com/JuliaReach/LazySets.jl/pull/2603))
 - Added `isboundedtype` function that determines boundedness from type information only ([#2608](https://github.com/JuliaReach/LazySets.jl/pull/2608))
+- New `InverseLinearMap` type to represent `M^{-1}X` without actually computing the inverse of `M` ([#2357](https://github.com/JuliaReach/LazySets.jl/pull/2357))
 
 #### Enhancements
 
