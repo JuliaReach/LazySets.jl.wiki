@@ -35,3 +35,8 @@ If you would like to suggest a missing tool and don't have write access to this 
 
 - https://github.com/kciomek/polyrun (Java)
 - https://github.com/fontclos/hitandrun (Python)
+
+## Triangulations
+
+- https://discourse.julialang.org/t/is-there-a-tool-for-3d-delaunay-and-voronoi-tessellations/19503/12
+- https://github.com/evetion/StarTIN.jl
