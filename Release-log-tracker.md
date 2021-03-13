@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Conversion and concretization of cartesian product of singleton ([#2622](https://github.com/JuliaReach/LazySets.jl/pull/2622))
 
 #### Bug fixes
 
