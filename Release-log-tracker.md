@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Fix `ArgumentError` message ([#2624](https://github.com/JuliaReach/LazySets.jl/pull/2624))
