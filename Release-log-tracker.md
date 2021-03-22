@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- Fix columns generation in TM -> Zonotope conversion ([#2627](https://github.com/JuliaReach/LazySets.jl/pull/2627))
+- Fix column generation in TM -> Zonotope conversion ([#2627](https://github.com/JuliaReach/LazySets.jl/pull/2627))
 
 #### Internal changes
 
