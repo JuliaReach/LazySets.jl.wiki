@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Added `RotatedHyperrectangle` set type ([#2605](https://github.com/JuliaReach/LazySets.jl/pull/2605))
 
 #### Enhancements
 
