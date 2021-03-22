@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- Added `RotatedHyperrectangle` set type ([#2605](https://github.com/JuliaReach/LazySets.jl/pull/2605))
+- 
 
 #### Enhancements
 
@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- Fix column generation in TM -> Zonotope conversion ([#2627](https://github.com/JuliaReach/LazySets.jl/pull/2627))
+- 
 
 #### Internal changes
 
