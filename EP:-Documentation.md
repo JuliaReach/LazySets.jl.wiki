@@ -65,7 +65,8 @@ and for experimental evaluations.
 - Closure properties << operations that preserve the set type
 - Lazy Intersections
 - Projections
-- Plotting 
+- Distance computations
+- Plotting
 
 ## <<new section>> Projections
 
