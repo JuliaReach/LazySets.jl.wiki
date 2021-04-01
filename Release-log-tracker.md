@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Generalize convexity assumption in docstrings of lazy operations ([#1837](https://github.com/JuliaReach/LazySets.jl/issues/1837))
 
 #### Enhancements
 
