@@ -14,6 +14,7 @@ Contributors for this release:
 #### Features
 
 - Add `remove_redundant_generators` function ([#2637](https://github.com/JuliaReach/LazySets.jl/issues/2637))
+- Add `rectify` method for general `LazySet`s ([#2649](https://github.com/JuliaReach/LazySets.jl/issues/2649))
 
 #### Enhancements
 
@@ -21,7 +22,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix `_update_plot_limits!` for empty or flat sets ([#2650](https://github.com/JuliaReach/LazySets.jl/issues/2650))
 
 #### Internal changes
 
