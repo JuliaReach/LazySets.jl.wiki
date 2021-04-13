@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Changed argument when plotting a list of sets: the positional argument `fast` became the keyword argument `same_recipe` ([#2653](https://github.com/JuliaReach/LazySets.jl/issues/2653))
 
 #### Features
 
@@ -18,7 +18,8 @@ Contributors for this release:
 
 #### Enhancements
 
-- Generalize convexity assumption in docstrings of lazy operations ([#1837](https://github.com/JuliaReach/LazySets.jl/issues/1837)) 
+- Generalize convexity assumption in docstrings of lazy operations ([#1837](https://github.com/JuliaReach/LazySets.jl/issues/1837))
+- Better plot recipe for `UnionSet`/`UnionSetArray` ([#2653](https://github.com/JuliaReach/LazySets.jl/issues/2653))
 
 #### Bug fixes
 
