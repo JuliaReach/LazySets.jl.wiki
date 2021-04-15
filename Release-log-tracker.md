@@ -27,4 +27,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Minor enhancement by using faster `sum(abs, ...)` in some places ([#2658](https://github.com/JuliaReach/LazySets.jl/issues/2658))
