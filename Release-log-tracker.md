@@ -15,6 +15,7 @@ Contributors for this release:
 
 - Add `remove_redundant_generators` function ([#2637](https://github.com/JuliaReach/LazySets.jl/issues/2637))
 - Add `rectify` method for general `LazySet`s ([#2649](https://github.com/JuliaReach/LazySets.jl/issues/2649))
+- Add `low` and `high` with dimension argument for arbitrary sets ([#2663](https://github.com/JuliaReach/LazySets.jl/issues/2663))
 
 #### Enhancements
 
