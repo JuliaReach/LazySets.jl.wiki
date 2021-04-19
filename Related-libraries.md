@@ -35,6 +35,7 @@ If you would like to suggest a missing tool and don't have write access to this 
 
 - https://github.com/kciomek/polyrun (Java)
 - https://github.com/fontclos/hitandrun (Python)
+- https://github.com/GeomScale
 
 ## Triangulations
 
