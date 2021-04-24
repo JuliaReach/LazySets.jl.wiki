@@ -14,6 +14,7 @@ Contributors for this release:
 #### Features
 
 - Add `low/high` for a general LazySet ([#2670](https://github.com/JuliaReach/LazySets.jl/pull/2670)).
+- Add `rationalize` function ([#2672](https://github.com/JuliaReach/LazySets.jl/pull/2672))
 
 #### Enhancements
 
