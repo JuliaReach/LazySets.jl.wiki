@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Update symbolic constructors signatures ([#2673](https://github.com/JuliaReach/LazySets.jl/pull/2673))
