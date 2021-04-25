@@ -13,11 +13,11 @@ Contributors for this release:
 
 #### Features
 
-- Add `rationalize` function ([#2672](https://github.com/JuliaReach/LazySets.jl/pull/2672))
+- 
 
 #### Enhancements
 
-- Add empty constructor for `UnionSetArray` ([#2674](https://github.com/JuliaReach/LazySets.jl/pull/2674))
+- 
 
 #### Bug fixes
 
@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- Update symbolic constructors signatures ([#2673](https://github.com/JuliaReach/LazySets.jl/pull/2673))
+- 
