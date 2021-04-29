@@ -19,6 +19,7 @@ Contributors for this release:
 
 - Generalize symbolic constructors to `AbstractVector` ([#2676](https://github.com/JuliaReach/LazySets.jl/pull/2676))
 - Updates for `ConvexHullArray` (generalize docstrings, generalize membership check, faster support function/vector) ([#2677](https://github.com/JuliaReach/LazySets.jl/pull/2677))
+- More specific `cartesian_product` for zonotopes and hyperrectangles ([#2680](https://github.com/JuliaReach/LazySets.jl/pull/2680))
 
 #### Bug fixes
 
