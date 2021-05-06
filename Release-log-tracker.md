@@ -21,6 +21,7 @@ Contributors for this release:
 - Updates for `ConvexHullArray` (generalize docstrings, generalize membership check, faster support function/vector) ([#2677](https://github.com/JuliaReach/LazySets.jl/pull/2677))
 - More specific `cartesian_product` for zonotopes and hyperrectangles ([#2680](https://github.com/JuliaReach/LazySets.jl/pull/2680))
 - Generalize convexity assumption in docstrings of `ExponentialMap` ([#2681](https://github.com/JuliaReach/LazySets.jl/pull/2681))
+- Generalize convexity assumption in docstrings of `Intersection` and add checks in places where convexity is required ([#2683](https://github.com/JuliaReach/LazySets.jl/pull/2683))
 
 #### Bug fixes
 
