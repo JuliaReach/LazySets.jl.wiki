@@ -25,7 +25,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix new ambiguities in v1.6 ([#2684](https://github.com/JuliaReach/LazySets.jl/pull/2684))
 
 #### Internal changes
 
