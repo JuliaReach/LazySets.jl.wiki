@@ -22,6 +22,7 @@ Contributors for this release:
 - More specific `cartesian_product` for zonotopes and hyperrectangles ([#2680](https://github.com/JuliaReach/LazySets.jl/pull/2680))
 - Generalize convexity assumption in docstrings of `ExponentialMap` ([#2681](https://github.com/JuliaReach/LazySets.jl/pull/2681))
 - Generalize convexity assumption in docstrings of `Intersection` and add checks in places where convexity is required ([#2683](https://github.com/JuliaReach/LazySets.jl/pull/2683))
+- Generalize convexity assumption in docstrings of `IntersectionArray` ([#2685](https://github.com/JuliaReach/LazySets.jl/pull/2685))
 
 #### Bug fixes
 
