@@ -27,6 +27,7 @@ Contributors for this release:
 #### Bug fixes
 
 - Fix new ambiguities in v1.6 ([#2684](https://github.com/JuliaReach/LazySets.jl/pull/2684))
+- Fix `_nonlinear_polynomial` for order `<= 1` ([#2687](https://github.com/JuliaReach/LazySets.jl/pull/2687))
 
 #### Internal changes
 
