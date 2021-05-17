@@ -22,13 +22,12 @@ Contributors for this release:
 - Remove convexity requirement in the docstrings of:
   - `LinearMap` ([#2690](https://github.com/JuliaReach/LazySets.jl/pull/2690))
   - `UnionSetArray` ([#2691](https://github.com/JuliaReach/LazySets.jl/pull/2691))
+  - `UnionSet` ([#2692](https://github.com/JuliaReach/LazySets.jl/pull/2692))
   - `Translation` ([#2693](https://github.com/JuliaReach/LazySets.jl/pull/2693))
   - `SymmetricIntervalHull` ([#2694](https://github.com/JuliaReach/LazySets.jl/pull/2694))
   - `ResetMap` ([#2695](https://github.com/JuliaReach/LazySets.jl/pull/2695))
   - `Rectification` ([#2696](https://github.com/JuliaReach/LazySets.jl/pull/2696))
   - `MinkowskiSum` & `MinkowskiSumArray` ([#2697](https://github.com/JuliaReach/LazySets.jl/pull/2697))
-- TODO
-  - `UnionSet` ([#2692](https://github.com/JuliaReach/LazySets.jl/pull/2692))
   - add information about preserving convexity ([#2698](https://github.com/JuliaReach/LazySets.jl/pull/2698))
 - Improvements for `UnionSetArray` (fix case in `an_element` and faster `ρ`) ([#2691](https://github.com/JuliaReach/LazySets.jl/pull/2691))
 
