@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Allow for new versions of optional dependency packages ([#2699](https://github.com/JuliaReach/LazySets.jl/pull/2699))
+- Improve `InverseLinearMap`'s `vertices_list` ([#2689](https://github.com/JuliaReach/LazySets.jl/pull/2689))
 
 #### Bug fixes
 
