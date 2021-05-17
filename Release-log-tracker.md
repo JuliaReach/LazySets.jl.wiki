@@ -17,7 +17,8 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Allow for new versions of optional dependency packages ([#2699](https://github.com/JuliaReach/LazySets.jl/pull/2699))
+
 #### Bug fixes
 
 - 
