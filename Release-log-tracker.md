@@ -33,7 +33,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Respect `xlims`/`ylims` when plotting unbounded sets ([#2701](https://github.com/JuliaReach/LazySets.jl/pull/2701))
 
 #### Internal changes
 
