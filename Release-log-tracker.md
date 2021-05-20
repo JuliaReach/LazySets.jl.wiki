@@ -13,11 +13,11 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `permute` for `Singleton` and `Hyperrectangle` ([#2706](https://github.com/JuliaReach/LazySets.jl/pull/2706))
 
 #### Enhancements
 
-- Fix hyperrectangle `split` with `SVector` ([#2703](https://github.com/JuliaReach/LazySets.jl/pull/2703))
+- Allow `split` for hyperrectangles with `SVector` ([#2703](https://github.com/JuliaReach/LazySets.jl/pull/2703))
 
 #### Bug fixes
 
