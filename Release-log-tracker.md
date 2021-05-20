@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Fix hyperrectangle `split` with `SVector` ([#2703](https://github.com/JuliaReach/LazySets.jl/pull/2703))
 
 #### Bug fixes
 
