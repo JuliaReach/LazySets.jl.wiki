@@ -14,7 +14,6 @@ Contributors for this release:
 #### Features
 
 - Add `permute` for `Singleton` and `Hyperrectangle` ([#2706](https://github.com/JuliaReach/LazySets.jl/pull/2706))
-- Add `rectify` for `VPolytope` ([#2709](https://github.com/JuliaReach/LazySets.jl/pull/2709))
 
 #### Enhancements
 
