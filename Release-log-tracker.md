@@ -13,12 +13,11 @@ Contributors for this release:
 
 #### Features
 
-- Add `permute` for `Singleton` and `Hyperrectangle` ([#2706](https://github.com/JuliaReach/LazySets.jl/pull/2706)) and `Universe` ([#2711](https://github.com/JuliaReach/LazySets.jl/pull/2711))
-- Add `volume` for `CartesianProduct` and `CartesianProductArray` ([#2710](https://github.com/JuliaReach/LazySets.jl/pull/2710))
+- 
 
 #### Enhancements
 
-- Allow `split` for hyperrectangles with `SVector` ([#2703](https://github.com/JuliaReach/LazySets.jl/pull/2703))
+- 
 
 #### Bug fixes
 
