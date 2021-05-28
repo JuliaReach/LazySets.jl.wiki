@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `minkowski_sum` with `ZeroSet` ([#2712](https://github.com/JuliaReach/LazySets.jl/pull/2712))
 
 #### Enhancements
 
