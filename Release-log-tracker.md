@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix `vertices`/`vertices_list` for `EmptySet` ([#2714](https://github.com/JuliaReach/LazySets.jl/pull/2714))
 
 #### Internal changes
 
