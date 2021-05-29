@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Remove the `check_full_rank` option from `constraints_list` for `AbstractZonotope`s ([#2642](https://github.com/JuliaReach/LazySets.jl/pull/2642))
 
 #### Features
 
@@ -17,12 +17,15 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add `remove_redundant_generators` for `AbstractZonotope` (as a no-op) ([#2642](https://github.com/JuliaReach/LazySets.jl/pull/2642))
+- Use more efficient implementation of `constraints_list` for 1D `AbstractZonotope`s in all cases ([#2642](https://github.com/JuliaReach/LazySets.jl/pull/2642))
+remove_redundant_generators
 
 #### Bug fixes
 
 - Fix `vertices`/`vertices_list` for `EmptySet` ([#2714](https://github.com/JuliaReach/LazySets.jl/pull/2714))
+- Fix `remove_redundant_generators` for `Zonotope`s (did not remove zero columns if this was the only change) ([#2642](https://github.com/JuliaReach/LazySets.jl/pull/2642))
 
 #### Internal changes
 
-- 
+- Rename `_constraints_list_fallback` (for `AbstractZonotope`) to `_constraints_list_vrep` ([#2642](https://github.com/JuliaReach/LazySets.jl/pull/2642))
