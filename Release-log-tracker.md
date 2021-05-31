@@ -29,3 +29,4 @@ Contributors for this release:
 #### Internal changes
 
 - Rename `_constraints_list_fallback` (for `AbstractZonotope`) to `_constraints_list_vrep` ([#2642](https://github.com/JuliaReach/LazySets.jl/pull/2642))
+- Update `Documenter` and `BenchmarkTools` versions (for building the docs) ([#2722](https://github.com/JuliaReach/LazySets.jl/pull/2722))
