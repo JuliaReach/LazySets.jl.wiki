@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add option to not remove zero generators in `overapproximate` of a Taylor model ([#2727](https://github.com/JuliaReach/LazySets.jl/pull/2727))
 
 #### Bug fixes
 
