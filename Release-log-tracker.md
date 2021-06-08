@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add fast checks in concrete intersection between zonotope and halfspace ([#2733](https://github.com/JuliaReach/LazySets.jl/pull/2733))
 
 #### Bug fixes
 
