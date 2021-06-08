@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Add fast checks in concrete intersection between zonotope and halfspace ([#2733](https://github.com/JuliaReach/LazySets.jl/pull/2733))
+- Fix `cartesian_product` with `Universe` ([#2736](https://github.com/JuliaReach/LazySets.jl/pull/2736))
 
 #### Bug fixes
 
