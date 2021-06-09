@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Rework sampling (modify how `RejectionSampler` works, which allows to pass a custom distribution and sample from unbounded sets; rename other samplers: `Sampler` → `AbstractSampler`, `PolytopeSampler` → `RandomWalkSampler`) ([#2731](https://github.com/JuliaReach/LazySets.jl/pull/2731))
 
 #### Features
 
