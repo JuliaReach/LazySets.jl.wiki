@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `permute` for `VPolytope` ([#2738](https://github.com/JuliaReach/LazySets.jl/pull/2738))
 
 #### Enhancements
 
