@@ -13,7 +13,9 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `iscomplement` function to compare two `HalfSpace`s ([#2747](https://github.com/JuliaReach/LazySets.jl/pull/2747))
+- Add `is_hyperplanar` function to check whether an `HPolyhedron` is hyperplanar ([#2747](https://github.com/JuliaReach/LazySets.jl/pull/2747))
+- Add conversion from `HPolyhedron` to `Hyperplane` ([#2747](https://github.com/JuliaReach/LazySets.jl/pull/2747))
 
 #### Enhancements
 
