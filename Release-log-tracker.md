@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Compatibility with `Makie` v0.13 (this change breaks compatibility with older `Makie` versions) ([#2749](https://github.com/JuliaReach/LazySets.jl/pull/2749))
 
 #### Features
 
