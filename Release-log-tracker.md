@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Only check boundedness with type information (constant time) in `project` for polyhedra ([#2760](https://github.com/JuliaReach/LazySets.jl/pull/2760))
 
 #### Bug fixes
 
