@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Fix `radius` conflicting name with IntervalArithmetic.jl ([#2762](https://github.com/JuliaReach/LazySets.jl/pull/2762))
