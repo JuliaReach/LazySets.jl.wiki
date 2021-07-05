@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix plotting of flat 1D sets ([#2764](https://github.com/JuliaReach/LazySets.jl/pull/2764))
 
 #### Internal changes
 
