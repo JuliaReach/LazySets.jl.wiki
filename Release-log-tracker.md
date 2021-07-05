@@ -26,3 +26,4 @@ Contributors for this release:
 #### Internal changes
 
 - Fix `radius` conflicting name with IntervalArithmetic.jl ([#2762](https://github.com/JuliaReach/LazySets.jl/pull/2762))
+- Add `check_boundedness` constructor flag in `SymmetricIntervalHull` to elide boundedness check ([#2758](https://github.com/JuliaReach/LazySets.jl/pull/2758))
