@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- Add `DiagDirections` template ([#2767](https://github.com/JuliaReach/LazySets.jl/pull/2767))
+- 
 
 #### Enhancements
 
@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- Update continous integration and documentation to build on Julia v1.6 ([#2544](https://github.com/JuliaReach/LazySets.jl/pull/2544))
+- 
