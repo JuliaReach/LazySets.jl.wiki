@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix projection in unbounded dimensions ([#2771](https://github.com/JuliaReach/LazySets.jl/pull/2771))
 
 #### Internal changes
 
