@@ -9,11 +9,13 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+-
 
 #### Features
 
 - Add `chebyshev_center` for singletons ([#2777](https://github.com/JuliaReach/LazySets.jl/pull/2777)) and `Interval` ([#2779](https://github.com/JuliaReach/LazySets.jl/pull/2779))
+
+- Add fallback for support function of lazy intersections ([#2780](https://github.com/JuliaReach/LazySets.jl/pull/2780))
 
 #### Enhancements
 
