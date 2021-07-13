@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- Add `chebyshev_center` for singletons ([#2777](https://github.com/JuliaReach/LazySets.jl/pull/2777))
+- Add `chebyshev_center` for singletons ([#2777](https://github.com/JuliaReach/LazySets.jl/pull/2777)) and `Interval` ([#2779](https://github.com/JuliaReach/LazySets.jl/pull/2779))
 
 #### Enhancements
 
