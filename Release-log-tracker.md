@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Better concrete Minkowski sum of 2D polytopes ([#2753](https://github.com/JuliaReach/LazySets.jl/pull/2753))
 
 #### Bug fixes
 
