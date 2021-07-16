@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- Faster concrete symmetric interval hull for singletons ([#2784](https://github.com/JuliaReach/LazySets.jl/pull/2784))
+- Faster concrete symmetric interval hull for singletons ([#2784](https://github.com/JuliaReach/LazySets.jl/pull/2784)) and linear maps of hyperrectangles ([#2788](https://github.com/JuliaReach/LazySets.jl/pull/2788))
 
 #### Bug fixes
 
