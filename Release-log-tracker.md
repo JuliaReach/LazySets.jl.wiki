@@ -13,11 +13,11 @@ Contributors for this release:
 
 #### Features
 
-- Add interval constructor from single number ([#2787](https://github.com/JuliaReach/LazySets.jl/pull/2787))
+- 
 
 #### Enhancements
 
-- Faster concrete symmetric interval hull for singletons ([#2784](https://github.com/JuliaReach/LazySets.jl/pull/2784)) and linear maps of hyperrectangles ([#2788](https://github.com/JuliaReach/LazySets.jl/pull/2788))
+- 
 
 #### Bug fixes
 
