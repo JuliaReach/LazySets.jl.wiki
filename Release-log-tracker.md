@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- Change numeric tolerance consistently and add (unexported) `set_tolerance` function to set all tolerances at once (defaulting to the default tolerance) ([#2791](https://github.com/JuliaReach/LazySets.jl/pull/2791))
+- 
 
 #### Bug fixes
 
@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- Update `Documenter` version ([#2792](https://github.com/JuliaReach/LazySets.jl/pull/2792))
+- 
