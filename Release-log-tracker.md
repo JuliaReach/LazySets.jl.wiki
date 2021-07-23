@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Document additional `LineSegment` plotting options ([#2702](https://github.com/JuliaReach/LazySets.jl/issues/2702)).
