@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
--
+- `sample(::Ball2)` now returns just a single vector, which is consistent with `sample(::LazySet)` ([#2795](https://github.com/JuliaReach/LazySets.jl/pull/2795))
 
 #### Features
 
