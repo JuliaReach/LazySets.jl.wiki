@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Allow for nonpositive lazy `Bloating` ([#2800](https://github.com/JuliaReach/LazySets.jl/pull/2800))
 
 #### Enhancements
 
@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Change implementation of `σ` for `BallInf` (may yield another result which is still correct; the support vector for `BallInf`s is generally not unique) ([#2800](https://github.com/JuliaReach/LazySets.jl/pull/2800))
