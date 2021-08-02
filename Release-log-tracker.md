@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add VTK optional dependency for visualization with Paraview ([#2801](https://github.com/JuliaReach/LazySets.jl/pull/2801))
 
 #### Enhancements
 
