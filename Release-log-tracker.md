@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- make `p` in `distance` a keyword argument ([#2802](https://github.com/JuliaReach/LazySets.jl/pull/2802))
 
 #### Features
 
@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- move `distance` to a separate file in `LazySets` module ([#2802](https://github.com/JuliaReach/LazySets.jl/pull/2802))
