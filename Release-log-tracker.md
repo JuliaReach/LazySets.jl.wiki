@@ -14,6 +14,9 @@ Contributors for this release:
 #### Features
 
 - Add VTK optional dependency for visualization with Paraview ([#2801](https://github.com/JuliaReach/LazySets.jl/pull/2801))
+- Add `normalize` for `Hyperplane` ([#2803](https://github.com/JuliaReach/LazySets.jl/pull/2803))
+- Add more point-set `distance` methods for `HalfSpace`, `Hyperplane`, and `AbstractHyperrectangle` ([#2803](https://github.com/JuliaReach/LazySets.jl/pull/2803))
+- Add set-set `distance` method where one set is an `AbstractHyperrectangle` ([#2803](https://github.com/JuliaReach/LazySets.jl/pull/2803))
 
 #### Enhancements
 
