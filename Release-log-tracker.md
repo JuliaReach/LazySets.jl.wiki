@@ -29,3 +29,4 @@ Contributors for this release:
 #### Internal changes
 
 - move `distance` to a separate file in `LazySets` module ([#2802](https://github.com/JuliaReach/LazySets.jl/pull/2802))
+- Add `@commutative` macro to simplify the code (avoids symmetric definitions) ([#2807](https://github.com/JuliaReach/LazySets.jl/pull/2807))
