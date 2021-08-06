@@ -20,7 +20,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- `cartesian_product` of a polyhedron `P` and a `Universe` now preserves the type of the constraints of `P`, which is more efficient if they are sparse ([#2809](https://github.com/JuliaReach/LazySets.jl/pull/2809))
 
 #### Bug fixes
 
