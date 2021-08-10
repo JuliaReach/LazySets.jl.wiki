@@ -22,6 +22,7 @@ Contributors for this release:
 
 - `cartesian_product` of a polyhedron `P` and a `Universe` now preserves the type of the constraints of `P`, which is more efficient if they are sparse ([#2809](https://github.com/JuliaReach/LazySets.jl/pull/2809))
 - bump `IntervalArithmetic` to v0.19 ([#2810](https://github.com/JuliaReach/LazySets.jl/pull/2810))
+- generators matrix (genmat) of hyperrectngle with sparse center and radius returns a sparse array ([#2812](https://github.com/JuliaReach/LazySets.jl/pull/2812))
 
 #### Bug fixes
 
