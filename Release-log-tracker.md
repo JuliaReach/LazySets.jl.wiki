@@ -18,7 +18,8 @@ Contributors for this release:
 #### Enhancements
 
 - Add constructors for H-rep sets (`HPolyhedron`/`HPolytope`/`HPolygon`/`HPolygonOpt`) from mixed `HalfSpace` types ([#2815](https://github.com/JuliaReach/LazySets.jl/pull/2815))
-- `cartesian_product` does not require `Polyhedra` anymore ([#2814](https://github.com/JuliaReach/LazySets.jl/pull/2814)) 
+- `cartesian_product` does not require `Polyhedra` anymore ([#2814](https://github.com/JuliaReach/LazySets.jl/pull/2814))
+- Faster `symmetric_interval_hull` for `ExponentialMap` of singletons and hyperrectangles ([#2813](https://github.com/JuliaReach/LazySets.jl/pull/2813))
 
 #### Bug fixes
 
