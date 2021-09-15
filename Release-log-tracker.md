@@ -15,6 +15,7 @@ Contributors for this release:
 
 - Add a variant of the `RandomWalkSampler` ([#2563](https://github.com/JuliaReach/LazySets.jl/pull/2563))
 - Add new sampler that combines `RejectionSampler` and `RandomWalkSampler` (and make it the new default) ([#2826](https://github.com/JuliaReach/LazySets.jl/pull/2826))
+- Add `⊡` (`\boxdot`) as alias for `SymmetricIntervalHull` ([#2836](https://github.com/JuliaReach/LazySets.jl/pull/2836))
 
 #### Enhancements
 
