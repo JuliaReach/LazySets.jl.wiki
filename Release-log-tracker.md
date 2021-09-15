@@ -13,11 +13,13 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add a variant of the `RandomWalkSampler` ([#2563](https://github.com/JuliaReach/LazySets.jl/pull/2563))
+- Add new sampler that combines `RejectionSampler` and `RandomWalkSampler` (and make it the new default) ([#2826](https://github.com/JuliaReach/LazySets.jl/pull/2826))
 
 #### Enhancements
 
-- Generalize `rectify` from vectors to arrays ([#2843](https://github.com/JuliaReach/LazySets.jl/pull/2843)) 
+- Generalize `rectify` from vectors to arrays ([#2843](https://github.com/JuliaReach/LazySets.jl/pull/2843))
+- Add `normalize` parameter to `overapproximate(::TM, Zonotope)` ([#2820](https://github.com/JuliaReach/LazySets.jl/pull/2820))
 
 #### Bug fixes
 
