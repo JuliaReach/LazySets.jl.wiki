@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `convex_hull` of a `Union` ([#2848](https://github.com/JuliaReach/LazySets.jl/pull/2848))
 
 #### Enhancements
 
