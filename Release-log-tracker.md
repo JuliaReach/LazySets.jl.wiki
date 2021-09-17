@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Show error message when sampling fails ([#2846](https://github.com/JuliaReach/LazySets.jl/pull/2846))
+- Add more interfaces to `underapproximate` ([#2306](https://github.com/JuliaReach/LazySets.jl/pull/2306))
 
 #### Bug fixes
 
