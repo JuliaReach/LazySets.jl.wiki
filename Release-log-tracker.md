@@ -14,11 +14,13 @@ Contributors for this release:
 #### Features
 
 - Add `convex_hull` of a `Union` ([#2848](https://github.com/JuliaReach/LazySets.jl/pull/2848))
+- Add strict inclusion check `⊂` ([#2853](https://github.com/JuliaReach/LazySets.jl/pull/2853))
 
 #### Enhancements
 
 - Show error message when sampling fails ([#2846](https://github.com/JuliaReach/LazySets.jl/pull/2846))
 - Add more interfaces to `underapproximate` ([#2306](https://github.com/JuliaReach/LazySets.jl/pull/2306))
+- More efficient `box_approximation` of `ConvexHull` and `MinkowskiSum` ([#2847](https://github.com/JuliaReach/LazySets.jl/pull/2847))
 
 #### Bug fixes
 
