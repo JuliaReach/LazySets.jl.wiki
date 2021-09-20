@@ -23,6 +23,7 @@ Contributors for this release:
 - Add more interfaces to `underapproximate` ([#2306](https://github.com/JuliaReach/LazySets.jl/pull/2306))
 - More efficient `box_approximation` of `ConvexHull` and `MinkowskiSum` ([#2847](https://github.com/JuliaReach/LazySets.jl/pull/2847))
 - Bump compat for `GLPK` to v0.15 ([#2856](https://github.com/JuliaReach/LazySets.jl/pull/2856))
+- Add `isboundedtype` for lazy operations ([#2842](https://github.com/JuliaReach/LazySets.jl/pull/2842))
 
 #### Bug fixes
 
