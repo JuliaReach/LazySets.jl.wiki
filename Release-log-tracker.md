@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Change order of type parameters for `Translation` ([#2854](https://github.com/JuliaReach/LazySets.jl/pull/2854))
 
 #### Features
 
