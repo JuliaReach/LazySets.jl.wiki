@@ -14,7 +14,7 @@ Contributors for this release:
 #### Features
 
 - Add `convex_hull` of a `Union` ([#2848](https://github.com/JuliaReach/LazySets.jl/pull/2848))
-- Add strict inclusion check `⊂` ([#2853](https://github.com/JuliaReach/LazySets.jl/pull/2853))
+- Add strict inclusion check `⊂` ([#2853](https://github.com/JuliaReach/LazySets.jl/pull/2853), [#2857](https://github.com/JuliaReach/LazySets.jl/pull/2857))
 - Inclusion check of `Interval` in union of one-dimensional convex sets ([#2849](https://github.com/JuliaReach/LazySets.jl/pull/2849))
 
 #### Enhancements
@@ -23,7 +23,7 @@ Contributors for this release:
 - Add more interfaces to `underapproximate` ([#2306](https://github.com/JuliaReach/LazySets.jl/pull/2306))
 - More efficient `box_approximation` of `ConvexHull` and `MinkowskiSum` ([#2847](https://github.com/JuliaReach/LazySets.jl/pull/2847))
 - Bump compat for `GLPK` to v0.15 ([#2856](https://github.com/JuliaReach/LazySets.jl/pull/2856))
-- Add `isboundedtype` for lazy operations ([#2842](https://github.com/JuliaReach/LazySets.jl/pull/2842))
+- Add `isboundedtype` for lazy operations ([#2842](https://github.com/JuliaReach/LazySets.jl/pull/2842), [#2859](https://github.com/JuliaReach/LazySets.jl/pull/2859))
 
 #### Bug fixes
 
