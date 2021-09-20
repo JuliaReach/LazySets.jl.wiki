@@ -21,6 +21,7 @@ Contributors for this release:
 - Show error message when sampling fails ([#2846](https://github.com/JuliaReach/LazySets.jl/pull/2846))
 - Add more interfaces to `underapproximate` ([#2306](https://github.com/JuliaReach/LazySets.jl/pull/2306))
 - More efficient `box_approximation` of `ConvexHull` and `MinkowskiSum` ([#2847](https://github.com/JuliaReach/LazySets.jl/pull/2847))
+- Bump compat for `GLPK` to v0.15 ([#2856](https://github.com/JuliaReach/LazySets.jl/pull/2856))
 
 #### Bug fixes
 
