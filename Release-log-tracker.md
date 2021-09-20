@@ -29,4 +29,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Remove identical specializations ([#2855](https://github.com/JuliaReach/LazySets.jl/pull/2855)) 
