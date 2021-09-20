@@ -15,6 +15,7 @@ Contributors for this release:
 
 - Add `convex_hull` of a `Union` ([#2848](https://github.com/JuliaReach/LazySets.jl/pull/2848))
 - Add strict inclusion check `⊂` ([#2853](https://github.com/JuliaReach/LazySets.jl/pull/2853))
+- Inclusion check of `Interval` in union of one-dimensional convex sets ([#2849](https://github.com/JuliaReach/LazySets.jl/pull/2849))
 
 #### Enhancements
 
