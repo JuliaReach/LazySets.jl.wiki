@@ -29,7 +29,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix `_nonlinear_polynomial` for constant polynomials ([#2817](https://github.com/JuliaReach/LazySets.jl/pull/2817)) 
 
 #### Internal changes
 
