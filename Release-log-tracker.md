@@ -18,6 +18,7 @@ Contributors for this release:
 - Add strict inclusion check `⊂` ([#2853](https://github.com/JuliaReach/LazySets.jl/pull/2853), [#2857](https://github.com/JuliaReach/LazySets.jl/pull/2857), [#2860](https://github.com/JuliaReach/LazySets.jl/pull/2860))
 - Inclusion check of `Interval` in union of one-dimensional convex sets ([#2849](https://github.com/JuliaReach/LazySets.jl/pull/2849))
 - Add `getindex` for array-based sets ([#2858](https://github.com/JuliaReach/LazySets.jl/pull/2858))
+- Add `FaceSampler` to sample from the faces of a hyperrectangle ([#2821](https://github.com/JuliaReach/LazySets.jl/pull/2821))
 
 #### Enhancements
 
