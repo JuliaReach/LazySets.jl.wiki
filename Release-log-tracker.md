@@ -33,4 +33,5 @@ Contributors for this release:
 
 #### Internal changes
 
-- Remove identical specializations ([#2855](https://github.com/JuliaReach/LazySets.jl/pull/2855)) 
+- Remove identical specializations ([#2855](https://github.com/JuliaReach/LazySets.jl/pull/2855))
+- Refactor `overapproximate(::TM, ::Zonotope)` ([#2816](https://github.com/JuliaReach/LazySets.jl/pull/2816))
