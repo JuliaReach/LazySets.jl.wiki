@@ -10,6 +10,7 @@ Contributors for this release:
 #### Breaking changes
 
 - Change order of type parameters for `Translation` ([#2854](https://github.com/JuliaReach/LazySets.jl/pull/2854))
+- Redefine `copy(::LazySet)` to return a shallow copy as in Julia `Base` ([#2322](https://github.com/JuliaReach/LazySets.jl/pull/2322)) 
 
 #### Features
 
