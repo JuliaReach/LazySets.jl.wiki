@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `translate!` for balls ([#2866](https://github.com/JuliaReach/LazySets.jl/pull/2866)) 
 
 #### Enhancements
 
