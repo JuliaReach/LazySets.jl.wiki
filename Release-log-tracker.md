@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add option to not remove redundant constraints in some `intersection` methods ([#2863](https://github.com/JuliaReach/LazySets.jl/pull/2863))
 
 #### Bug fixes
 
