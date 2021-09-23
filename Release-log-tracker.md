@@ -13,9 +13,11 @@ Contributors for this release:
 
 #### Features
 
-- Add `translate!` for balls ([#2866](https://github.com/JuliaReach/LazySets.jl/pull/2866)) 
-- Add `translate!` for Ellipsoid ([#2868](https://github.com/JuliaReach/LazySets.jl/pull/2868))
-- Add `translate!` for VPolygon and VPolytope ([#2871](https://github.com/JuliaReach/LazySets.jl/pull/2871))
+- Add `translate!` for different set types
+    - Balls ([#2866](https://github.com/JuliaReach/LazySets.jl/pull/2866)) 
+    - Ellipsoid ([#2868](https://github.com/JuliaReach/LazySets.jl/pull/2868))
+    - VPolygon and VPolytope ([#2871](https://github.com/JuliaReach/LazySets.jl/pull/2871))
+    - Singleton, EmptySet, Universe ([#2869](https://github.com/JuliaReach/LazySets.jl/pull/2869/))
 
 #### Enhancements
 
