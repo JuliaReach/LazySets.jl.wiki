@@ -14,6 +14,8 @@ Contributors for this release:
 #### Features
 
 - Add `translate!` for balls ([#2866](https://github.com/JuliaReach/LazySets.jl/pull/2866)) 
+- In-place concrete translation for Ellipsoid ([#2868](https://github.com/JuliaReach/LazySets.jl/pull/2868))
+
 
 #### Enhancements
 
