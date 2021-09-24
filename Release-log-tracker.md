@@ -18,6 +18,7 @@ Contributors for this release:
     - Ellipsoid ([#2868](https://github.com/JuliaReach/LazySets.jl/pull/2868))
     - VPolygon and VPolytope ([#2871](https://github.com/JuliaReach/LazySets.jl/pull/2871))
     - Singleton, EmptySet, Universe ([#2869](https://github.com/JuliaReach/LazySets.jl/pull/2869/))
+- Add `is_polyhedral` ([#2872](https://github.com/JuliaReach/LazySets.jl/pull/2872)) 
 
 #### Enhancements
 
