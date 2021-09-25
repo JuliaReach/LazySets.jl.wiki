@@ -9,7 +9,8 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Remove `VPolytope` constructor from `VPolygon` ([#2873](https://github.com/JuliaReach/LazySets.jl/pull/2873))
+- Change return value of `remove_redundant_vertices!` ([#2873](https://github.com/JuliaReach/LazySets.jl/pull/2873))
 
 #### Features
 
@@ -23,10 +24,13 @@ Contributors for this release:
 #### Enhancements
 
 - Add option to not remove redundant constraints in some `intersection` methods ([#2863](https://github.com/JuliaReach/LazySets.jl/pull/2863))
+- Remove some redundant usages of `copy` ([#2873](https://github.com/JuliaReach/LazySets.jl/pull/2873))
 
 #### Bug fixes
 
 - 
+
+Review usage of copy in library code #2873
 
 #### Internal changes
 
