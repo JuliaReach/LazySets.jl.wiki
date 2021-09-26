@@ -25,6 +25,7 @@ Contributors for this release:
 
 - Add option to not remove redundant constraints in some `intersection` methods ([#2863](https://github.com/JuliaReach/LazySets.jl/pull/2863))
 - Remove some redundant usages of `copy` ([#2873](https://github.com/JuliaReach/LazySets.jl/pull/2873))
+- `rationalize` for vectors of numeric vectors ([#2874](https://github.com/JuliaReach/LazySets.jl/pull/2874))
 
 #### Bug fixes
 
