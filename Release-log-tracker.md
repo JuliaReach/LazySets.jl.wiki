@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- Add concrete exponential map ([#2879](https://github.com/JuliaReach/LazySets.jl/pull/2879))
+- 
 
 #### Enhancements
 
