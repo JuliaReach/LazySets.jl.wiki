@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Swap `isdisjoint` and `is_intersection_empty` ([#2887](https://github.com/JuliaReach/LazySets.jl/pull/2887))
