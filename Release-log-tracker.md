@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- Allow mixing IntervalArithmetic types with LazySets in disjointness and inclusion checks ([#2884](https://github.com/JuliaReach/LazySets.jl/pull/2884))
+- 
 
 #### Bug fixes
 
@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- Swap `isdisjoint` and `is_intersection_empty` ([#2887](https://github.com/JuliaReach/LazySets.jl/pull/2887))
+- 
