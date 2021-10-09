@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Support newest version v0.8 of `IntervalMatrices` and drop support for old versions ([#2888](https://github.com/JuliaReach/LazySets.jl/pull/2888))
+- 
 
 #### Features
 
