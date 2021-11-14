@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- Generalize `norm` to arbitrary p-norms for polytopic sets ([#2891](https://github.com/JuliaReach/LazySets.jl/pull/2891))
+- 
 
 #### Enhancements
 
@@ -21,8 +21,8 @@ Contributors for this release:
 
 #### Bug fixes
 
-- Fix infinity norm (`norm`) of a set (the result was sometimes too big) ([#2891](https://github.com/JuliaReach/LazySets.jl/pull/2891))
+- 
 
 #### Internal changes
 
-- 
+- use Github actions instead of Appveyor ([#2899](https://github.com/JuliaReach/LazySets.jl/pull/2899))
