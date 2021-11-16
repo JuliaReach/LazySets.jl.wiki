@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix `isempty(::HParallelotope)` ([#2875](https://github.com/JuliaReach/LazySets.jl/pull/2875))
 
 #### Internal changes
 
