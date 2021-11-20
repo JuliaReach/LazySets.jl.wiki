@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `linear_map` for `UnionSet` and `UnionSetArray` ([#2902](https://github.com/JuliaReach/LazySets.jl/pull/2902)) 
 
 #### Enhancements
 
