@@ -13,7 +13,10 @@ Contributors for this release:
 
 #### Features
 
-- Add `linear_map` for `UnionSet` and `UnionSetArray` ([#2902](https://github.com/JuliaReach/LazySets.jl/pull/2902)) 
+- Add `linear_map` for `UnionSet` and `UnionSetArray` ([#2902](https://github.com/JuliaReach/LazySets.jl/pull/2902))
+- Add `volume` for `UnionSet`, `Intersection`, and `EmptySet` ([#2910](https://github.com/JuliaReach/LazySets.jl/pull/2910))
+- Add `reflect` of a point in a `Hyperplane` ([#2912](https://github.com/JuliaReach/LazySets.jl/pull/2912))
+- Add `sample` from a `HalfSpace` ([#2912](https://github.com/JuliaReach/LazySets.jl/pull/2912))
 
 #### Enhancements
 
