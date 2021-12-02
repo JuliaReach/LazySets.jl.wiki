@@ -25,4 +25,5 @@ Contributors for this release:
 
 #### Internal changes
 
-- use Github Actions instead of Appveyor ([#2899](https://github.com/JuliaReach/LazySets.jl/pull/2899))
+- Use Github Actions instead of Appveyor ([#2899](https://github.com/JuliaReach/LazySets.jl/pull/2899))
+- Change documentation layout ([#2914](https://github.com/JuliaReach/LazySets.jl/pull/2914))
