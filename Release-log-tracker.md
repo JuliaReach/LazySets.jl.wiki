@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Drop support for Julia v1.5 ([#2920](https://github.com/JuliaReach/LazySets.jl/pull/2920))
+- Require Julia v1.5 or higher ([#2920](https://github.com/JuliaReach/LazySets.jl/pull/2920))
 
 #### Features
 
