@@ -9,11 +9,11 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Drop support for Julia v1.5 ([#2920](https://github.com/JuliaReach/LazySets.jl/pull/2920))
 
 #### Features
 
--  Sampling from `Hyperplane`/`Line2D` ([#2918](https://github.com/JuliaReach/LazySets.jl/pull/2918))
+- Sampling from `Hyperplane`/`Line2D` ([#2918](https://github.com/JuliaReach/LazySets.jl/pull/2918))
 
 #### Enhancements
 
