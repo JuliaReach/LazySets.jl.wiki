@@ -13,11 +13,11 @@ Contributors for this release:
 
 #### Features
 
-- 
+-  Sampling from `Hyperplane`/`Line2D` ([#2918](https://github.com/JuliaReach/LazySets.jl/pull/2918))
 
 #### Enhancements
 
-- 
+- Update to new version of `Symbolics` ([#2920](https://github.com/JuliaReach/LazySets.jl/pull/2920))
 
 #### Bug fixes
 
