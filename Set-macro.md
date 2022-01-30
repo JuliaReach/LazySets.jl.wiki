@@ -6,6 +6,7 @@ The task is to define two convenience macros for modeling with sets:
 Related issues:
 
 - https://github.com/JuliaReach/LazySets.jl/issues/718 
+- https://github.com/JuliaReach/LazySets.jl/pull/2314
 
 ## References
 
