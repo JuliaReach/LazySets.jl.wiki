@@ -18,7 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Update to new version of `Symbolics` ([#2920](https://github.com/JuliaReach/LazySets.jl/pull/2920))
-- Update optional dependencies ([#2927](https://github.com/JuliaReach/LazySets.jl/pull/2927))
+- Update optional dependencies ([#2927](https://github.com/JuliaReach/LazySets.jl/pull/2927), [#2928](https://github.com/JuliaReach/LazySets.jl/pull/2928))
 
 #### Bug fixes
 
