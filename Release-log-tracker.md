@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- In the `intersection` method for `AbstractHPolygon`s, the positional argument `prune` was changed to a keyword argument for consistency ([#2935](https://github.com/JuliaReach/LazySets.jl/pull/2935))
 
 #### Features
 
@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Faster concrete `intersection` of mixed polygons ([#2935](https://github.com/JuliaReach/LazySets.jl/pull/2935))
 
 #### Bug fixes
 
