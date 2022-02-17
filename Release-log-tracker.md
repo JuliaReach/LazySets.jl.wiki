@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- A test that was commented out in [#2923](https://github.com/JuliaReach/LazySets.jl/pull/2923) for compatibility reasons was brought back ([#2931](https://github.com/JuliaReach/LazySets.jl/pull/2931))
