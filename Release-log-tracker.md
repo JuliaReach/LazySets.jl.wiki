@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Faster concrete `intersection` of mixed polygons ([#2935](https://github.com/JuliaReach/LazySets.jl/pull/2935))
+- New version of `GLPK` ([#2939](https://github.com/JuliaReach/LazySets.jl/pull/2939))
 
 #### Bug fixes
 
