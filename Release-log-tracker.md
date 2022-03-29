@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- New version of `JuMP` ([#2953](https://github.com/JuliaReach/LazySets.jl/pull/2953))
+- 
 
 #### Bug fixes
 
