@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- `volume` for polytopes ([#2957](https://github.com/JuliaReach/LazySets.jl/pull/2957))
 
 #### Enhancements
 
