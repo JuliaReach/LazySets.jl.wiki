@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Drop support for Julia v1.5 ([#2955](https://github.com/JuliaReach/LazySets.jl/pull/2955))
 
 #### Features
 
@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Pass `ztol` to `removevredundancy!` ([#2955](https://github.com/JuliaReach/LazySets.jl/pull/2955))
 
 #### Bug fixes
 
