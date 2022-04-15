@@ -13,11 +13,12 @@ Contributors for this release:
 
 #### Features
 
-- 
+- `center` for lazy operations ([#2963](https://github.com/JuliaReach/LazySets.jl/pull/2963))
 
 #### Enhancements
 
 - Pass `ztol` to `removevredundancy!` ([#2955](https://github.com/JuliaReach/LazySets.jl/pull/2955))
+- vararg constructor for `Singleton` ([#2962](https://github.com/JuliaReach/LazySets.jl/pull/2962))
 
 #### Bug fixes
 
