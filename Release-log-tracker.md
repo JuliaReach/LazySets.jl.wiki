@@ -14,6 +14,7 @@ Contributors for this release:
 #### Features
 
 - `center` for lazy operations ([#2963](https://github.com/JuliaReach/LazySets.jl/pull/2963))
+- Add special cases for `isdisjoint` and `issubset` involving `Universe` ([#2964](https://github.com/JuliaReach/LazySets.jl/pull/2964))
 
 #### Enhancements
 
