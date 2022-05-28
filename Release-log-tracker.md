@@ -9,17 +9,15 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Drop support for Julia v1.5 ([#2955](https://github.com/JuliaReach/LazySets.jl/pull/2955))
+-
 
 #### Features
 
-- `center` for lazy operations ([#2963](https://github.com/JuliaReach/LazySets.jl/pull/2963))
-- Add special cases for `isdisjoint` and `issubset` involving `Universe` ([#2964](https://github.com/JuliaReach/LazySets.jl/pull/2964))
+-
 
 #### Enhancements
 
-- Pass `ztol` to `removevredundancy!` ([#2955](https://github.com/JuliaReach/LazySets.jl/pull/2955))
-- vararg constructor for `Singleton` ([#2962](https://github.com/JuliaReach/LazySets.jl/pull/2962))
+-
 
 #### Bug fixes
 
