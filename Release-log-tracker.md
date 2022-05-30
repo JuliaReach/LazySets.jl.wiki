@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
--
+- Better assertion message ([#2971](https://github.com/JuliaReach/LazySets.jl/pull/2971))
 
 #### Bug fixes
 
