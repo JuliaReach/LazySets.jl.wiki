@@ -13,11 +13,12 @@ Contributors for this release:
 
 #### Features
 
--
+- Rename `PolynomialZonotope` to `DensePolynomialZonotope`, add `AbstractPolynomialZonotope` interface ([#2967](https://github.com/JuliaReach/LazySets.jl/pull/2967)) 
 
 #### Enhancements
 
 - Better assertion message ([#2971](https://github.com/JuliaReach/LazySets.jl/pull/2971))
+- Special sampler for singletons ([#2970](https://github.com/JuliaReach/LazySets.jl/pull/2970))
 
 #### Bug fixes
 
