@@ -22,7 +22,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+-  Fix `constraints_list` of `CartesianProduct` and `CartesianProductArray` ([#2969](https://github.com/JuliaReach/LazySets.jl/pull/2969)) 
 
 #### Internal changes
 
