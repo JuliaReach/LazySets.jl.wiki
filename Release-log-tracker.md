@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Luca Ferranti ([@lucaferranti](https://github.com/lucaferranti))
 
 #### Breaking changes
 
@@ -13,7 +14,8 @@ Contributors for this release:
 
 #### Features
 
-- Rename `PolynomialZonotope` to `DensePolynomialZonotope`, add `AbstractPolynomialZonotope` interface ([#2967](https://github.com/JuliaReach/LazySets.jl/pull/2967)) 
+- Rename `PolynomialZonotope` to `DensePolynomialZonotope`, add `AbstractPolynomialZonotope` interface ([#2967](https://github.com/JuliaReach/LazySets.jl/pull/2967))
+- Ad `SimpleSparsePolynomialZonotope` ([#2972](https://github.com/JuliaReach/LazySets.jl/pull/2972), [#2976](https://github.com/JuliaReach/LazySets.jl/pull/2976))
 
 #### Enhancements
 
