@@ -28,4 +28,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Fix doctest (`StaticArrays` output changed) ([#2986](https://github.com/JuliaReach/LazySets.jl/pull/2986))
