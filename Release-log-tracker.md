@@ -20,6 +20,7 @@ Contributors for this release:
 
 - Better assertion message ([#2971](https://github.com/JuliaReach/LazySets.jl/pull/2971))
 - Special sampler for singletons ([#2970](https://github.com/JuliaReach/LazySets.jl/pull/2970))
+- Improved order reduction methods, [#2220](https://github.com/JuliaReach/LazySets.jl/pull/2220)
 
 #### Bug fixes
 
