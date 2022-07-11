@@ -6,7 +6,6 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
-- Luca Ferranti ([@lucaferranti](https://github.com/lucaferranti))
 
 #### Breaking changes
 
@@ -23,7 +22,7 @@ Contributors for this release:
 
 #### Bug fixes
 
--
+- fix `overapproximate` of a `ConvexHull` of zonotopes including a 0-generator zonotope ([#2995](https://github.com/JuliaReach/LazySets.jl/pull/2995))
 
 #### Internal changes
 
