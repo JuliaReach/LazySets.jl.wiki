@@ -22,7 +22,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- fix `overapproximate` of a `ConvexHull` of zonotopes including a 0-generator zonotope ([#2995](https://github.com/JuliaReach/LazySets.jl/pull/2995))
+- Fix `overapproximate` of a `ConvexHull` of zonotopes including a 0-generator zonotope ([#2995](https://github.com/JuliaReach/LazySets.jl/pull/2995))
 
 #### Internal changes
 
