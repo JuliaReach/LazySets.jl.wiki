@@ -13,12 +13,11 @@ Contributors for this release:
 
 #### Features
 
-- 
-
+- Add `convert` from `AbstractZonotope` to `SimpleSparsePolynomialZonotope` ([#2991](https://github.com/JuliaReach/LazySets.jl/pull/2991))
 
 #### Enhancements
 
-- 
+- Improved documentation of `SimpleSparsePolynomialZonotope` ([#2996](https://github.com/JuliaReach/LazySets.jl/pull/2996))
 
 #### Bug fixes
 
@@ -26,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
--
+- Activate docs preview ([#2998](https://github.com/JuliaReach/LazySets.jl/pull/2998))
