@@ -14,16 +14,16 @@ Contributors for this release:
 
 #### Features
 
-- Add `convert` from `AbstractZonotope` to `SimpleSparsePolynomialZonotope` ([#2991](https://github.com/JuliaReach/LazySets.jl/pull/2991))
+-  Inclusion check for box in union of boxes ([#2989](https://github.com/JuliaReach/LazySets.jl/pull/2989))
 
 #### Enhancements
 
-- Improved documentation of `SimpleSparsePolynomialZonotope` ([#2996](https://github.com/JuliaReach/LazySets.jl/pull/2996))
+- 
 
 #### Bug fixes
 
-- Fix `overapproximate` of a `ConvexHull` of zonotopes including a 0-generator zonotope ([#2995](https://github.com/JuliaReach/LazySets.jl/pull/2995))
+- 
 
 #### Internal changes
 
-- Activate docs preview ([#2998](https://github.com/JuliaReach/LazySets.jl/pull/2998))
+- 
