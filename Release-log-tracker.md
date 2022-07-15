@@ -19,7 +19,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Fast `symmetric_interval_hull` for V-rep and `LineSegment` ([#3001](https://github.com/JuliaReach/LazySets.jl/pull/3001))
 
 #### Bug fixes
 
