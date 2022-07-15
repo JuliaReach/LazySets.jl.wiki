@@ -20,6 +20,7 @@ Contributors for this release:
 #### Enhancements
 
 - Fast `symmetric_interval_hull` for V-rep and `LineSegment` ([#3001](https://github.com/JuliaReach/LazySets.jl/pull/3001))
+- Numerically robust membership check for `Hyperplane` and `Line2D` ([#3003](https://github.com/JuliaReach/LazySets.jl/pull/3003))
 
 #### Bug fixes
 
