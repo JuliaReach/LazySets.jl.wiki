@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
--
+- Make `quadratic_map` of a `Zonotope` an `overapproximate` method ([#3002](https://github.com/JuliaReach/LazySets.jl/pull/3002))
 
 #### Features
 
