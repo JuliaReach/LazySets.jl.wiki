@@ -29,4 +29,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Update documentation with `Makie`/`GLMakie` in `plot3d` ([#2852](https://github.com/JuliaReach/LazySets.jl/pull/2852))
