@@ -14,7 +14,8 @@ Contributors for this release:
 
 #### Features
 
--  Inclusion check for box in union of boxes ([#2989](https://github.com/JuliaReach/LazySets.jl/pull/2989))
+- Add inclusion check for box in union of boxes ([#2989](https://github.com/JuliaReach/LazySets.jl/pull/2989))
+- Add `quadratic_map` for `SimpleSparsePolynomialZonotope` ([#2990](https://github.com/JuliaReach/LazySets.jl/pull/2990))
 
 #### Enhancements
 
