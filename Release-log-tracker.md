@@ -16,6 +16,7 @@ Contributors for this release:
 
 - Add inclusion check for box in union of boxes ([#2989](https://github.com/JuliaReach/LazySets.jl/pull/2989))
 - Add `quadratic_map` for `SimpleSparsePolynomialZonotope` ([#2990](https://github.com/JuliaReach/LazySets.jl/pull/2990))
+- Add simplification function (`reduce_redundant_generators`) for simple SPZ ([#3009](https://github.com/JuliaReach/LazySets.jl/pull/3009))
 
 #### Enhancements
 
