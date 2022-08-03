@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Outsource auxiliary code to `ReachabilityBase` ([#3021](https://github.com/JuliaReach/LazySets.jl/pull/3021))
 
 #### Features
 
