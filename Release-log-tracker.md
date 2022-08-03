@@ -14,11 +14,11 @@ Contributors for this release:
 
 #### Features
 
-- `SparsePolynomialZonotope` ([#3015](https://github.com/JuliaReach/LazySets.jl/pull/3015))
+- `SparsePolynomialZonotope` ([#3015](https://github.com/JuliaReach/LazySets.jl/pull/3015), [#3016](https://github.com/JuliaReach/LazySets.jl/pull/3016))
 
 #### Enhancements
 
-- 
+- `rand` for `SimpleSparsePolynomialZonotope` ([#3017](https://github.com/JuliaReach/LazySets.jl/pull/3017))
 
 #### Bug fixes
 
