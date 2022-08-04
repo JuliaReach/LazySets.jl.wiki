@@ -15,7 +15,8 @@ Contributors for this release:
 
 #### Features
 
-- add `ConvexSet` interface ([#2992](https://github.com/JuliaReach/LazySets.jl/pull/2992))
+- Add `ConvexSet` interface ([#2992](https://github.com/JuliaReach/LazySets.jl/pull/2992))
+- Add `rand` for `SparsePolynomialZonotope` ([#3020](https://github.com/JuliaReach/LazySets.jl/pull/3020))
 
 #### Enhancements
 
