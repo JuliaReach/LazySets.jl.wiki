@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- `underapproximate` of a polygon with a box of maximum area ([#3011](https://github.com/JuliaReach/LazySets.jl/pull/3011)) 
 
 #### Enhancements
 
