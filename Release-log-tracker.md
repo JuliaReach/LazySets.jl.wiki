@@ -18,7 +18,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- Add missing `convert` to/from `IntervalArithmetic.Interval` ([#3024](https://github.com/JuliaReach/LazySets.jl/pull/3024))
+- Add missing `convert` to `Interval` and to/from `IntervalArithmetic.Interval` ([#3024](https://github.com/JuliaReach/LazySets.jl/pull/3024))
 
 #### Bug fixes
 
