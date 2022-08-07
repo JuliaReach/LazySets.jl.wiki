@@ -16,6 +16,7 @@ Contributors for this release:
 
 - Add `underapproximate` of a polygon with a box of maximum area ([#3011](https://github.com/JuliaReach/LazySets.jl/pull/3011))
 - Add `project` for `UnionSetArray` ([#3026](https://github.com/JuliaReach/LazySets.jl/pull/3026))
+- Add `exact_sum` for `SparsePolynomialZonotope`s ([#3025](https://github.com/JuliaReach/LazySets.jl/pull/3025)) 
 
 #### Enhancements
 
