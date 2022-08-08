@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Rename `genmat` and `ngens` methods for sparse polynomial zonotopes ([#3035](https://github.com/JuliaReach/LazySets.jl/pull/3035))
 
 #### Features
 
