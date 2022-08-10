@@ -21,6 +21,7 @@ Contributors for this release:
 #### Enhancements
 
 - Add missing `convert` to `Interval` and to/from `IntervalArithmetic.Interval` ([#3024](https://github.com/JuliaReach/LazySets.jl/pull/3024))
+- Extend `linear_map` for polynomial zonotopes ([#3036](https://github.com/JuliaReach/LazySets.jl/pull/3036))
 
 #### Bug fixes
 
