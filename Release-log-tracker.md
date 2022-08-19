@@ -23,7 +23,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix bug that prevented from using `Revise` and `Ipopt` together ([#3042](https://github.com/JuliaReach/LazySets.jl/pull/3042))
 
 #### Internal changes
 
