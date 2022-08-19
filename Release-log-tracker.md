@@ -15,10 +15,11 @@ Contributors for this release:
 #### Features
 
 - Add `Zonotope` enclosure of `SparsePolynomialZonotope` ([#3028](https://github.com/JuliaReach/LazySets.jl/pull/3028))
+- Add generalized `quadratic_map` for `SimpleSparsePolynomialZonotope`s ([#3037](https://github.com/JuliaReach/LazySets.jl/pull/3037))
 
 #### Enhancements
 
-- 
+- Generalize code for inclusion checking in a `UnionSetArray` ([#3041](https://github.com/JuliaReach/LazySets.jl/pull/3041))
 
 #### Bug fixes
 
