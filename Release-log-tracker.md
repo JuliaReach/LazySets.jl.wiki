@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `Zonotope` enclosure of `SparsePolynomialZonotope` ([#3028](https://github.com/JuliaReach/LazySets.jl/pull/3028))
 
 #### Enhancements
 
