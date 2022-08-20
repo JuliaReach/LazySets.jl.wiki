@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `remove_redundant_generators` for `SparsePolynomialZonotope`s ([#3043](https://github.com/JuliaReach/LazySets.jl/pull/3043))
 
 #### Enhancements
 
