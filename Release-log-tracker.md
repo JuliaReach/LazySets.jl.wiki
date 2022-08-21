@@ -19,6 +19,7 @@ Contributors for this release:
 #### Enhancements
 
 - Replace optional dependency `StaticArrays` by hard dependency `StaticArraysCore`. The switch is because `StaticArraysCore` is more lightweight. We made it a hard dependency because it prevented `Revise` from working. ([#3045](https://github.com/JuliaReach/LazySets.jl/pull/3045))
+- Remove `Pkg` dependency ([#3046](https://github.com/JuliaReach/LazySets.jl/pull/3046))
 
 #### Bug fixes
 
