@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Redefine the semantics of `AbstractCentrallySymmetric` to be convex. (This is not breaking inside this library because there were no non-convex subtypes defined, but if an external package defined another subtype, this may be breaking.) ([#3054](https://github.com/JuliaReach/LazySets.jl/pull/3054))
 
 #### Features
 
@@ -20,10 +20,12 @@ Contributors for this release:
 
 - Replace optional dependency `StaticArrays` by hard dependency `StaticArraysCore`. The switch is because `StaticArraysCore` is more lightweight. We made it a hard dependency because it prevented `Revise` from working. ([#3045](https://github.com/JuliaReach/LazySets.jl/pull/3045))
 - Remove `Pkg` dependency ([#3046](https://github.com/JuliaReach/LazySets.jl/pull/3046))
+- Use updated `require` function from `ReachabilityBase` and do not modify it (avoids conflicts with other packages) ([#3049](https://github.com/JuliaReach/LazySets.jl/pull/3049))
+- Add more efficient `extrema` methods for `AbstractCentrallySymmetric` and `AbstractCentrallySymmetricPolytope`([#3048](https://github.com/JuliaReach/LazySets.jl/pull/3048))
 
 #### Bug fixes
 
-- 
+- Fix `isconvextype` to return `true` for `ConvexSet` and `AbstractCentrallySymmetric`; define a fallback implementation for `LazySet` as `false`; move some method documentations of `ConvexSet` to the right place ([#3054](https://github.com/JuliaReach/LazySets.jl/pull/3054))
 
 #### Internal changes
 
