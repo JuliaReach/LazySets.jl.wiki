@@ -10,15 +10,17 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Redefine the semantics of `AbstractCentrallySymmetric` to be convex. (This is not breaking inside this library because there were no non-convex subtypes defined, but if an external package defined another subtype, this may be breaking.) ([#3054](https://github.com/JuliaReach/LazySets.jl/pull/3054))
+- We redefined the semantics of `AbstractCentrallySymmetric` to be convex. (This is not breaking inside this library because there were no non-convex subtypes defined, but if an external package defined another subtype, this may be breaking.) ([#3054](https://github.com/JuliaReach/LazySets.jl/pull/3054))
+- We renamed `chebyshev_center` to `chebyshev_center_radius`, which now always returns both the center and the radius. It is now also available for lazy polytopic sets. Furthermore, the radius for `Interval`s was fixed. ([#3055](https://github.com/JuliaReach/LazySets.jl/pull/3055)) 
 
 #### Features
 
 - Add `remove_redundant_generators` for `SparsePolynomialZonotope`s ([#3043](https://github.com/JuliaReach/LazySets.jl/pull/3043))
+- Add `underapproximate` with a `Ball2` ([#3055](https://github.com/JuliaReach/LazySets.jl/pull/3055)) 
 
 #### Enhancements
 
-- Replace optional dependency `StaticArrays` by hard dependency `StaticArraysCore`. The switch is because `StaticArraysCore` is more lightweight. We made it a hard dependency because it prevented `Revise` from working. ([#3045](https://github.com/JuliaReach/LazySets.jl/pull/3045))
+- We replaced the optional dependency `StaticArrays` by the hard dependency `StaticArraysCore`. The switch is because `StaticArraysCore` is more lightweight. We made it a hard dependency because it prevented `Revise` from working. ([#3045](https://github.com/JuliaReach/LazySets.jl/pull/3045))
 - Remove `Pkg` dependency ([#3046](https://github.com/JuliaReach/LazySets.jl/pull/3046))
 - Use updated `require` function from `ReachabilityBase` and do not modify it (avoids conflicts with other packages) ([#3049](https://github.com/JuliaReach/LazySets.jl/pull/3049))
 - Add more efficient `extrema` methods for `AbstractCentrallySymmetric` and `AbstractCentrallySymmetricPolytope`([#3048](https://github.com/JuliaReach/LazySets.jl/pull/3048))
