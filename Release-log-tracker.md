@@ -22,6 +22,9 @@ Contributors for this release:
 - Remove `Pkg` dependency ([#3046](https://github.com/JuliaReach/LazySets.jl/pull/3046))
 - Use updated `require` function from `ReachabilityBase` and do not modify it (avoids conflicts with other packages) ([#3049](https://github.com/JuliaReach/LazySets.jl/pull/3049))
 - Add more efficient `extrema` methods for `AbstractCentrallySymmetric` and `AbstractCentrallySymmetricPolytope`([#3048](https://github.com/JuliaReach/LazySets.jl/pull/3048))
+- Revise `Ball1` code ([#3050](https://github.com/JuliaReach/LazySets.jl/pull/3050))
+- Revise `Ball2` code ([#3051](https://github.com/JuliaReach/LazySets.jl/pull/3051))
+- Revise `Ballp` code ([#3052](https://github.com/JuliaReach/LazySets.jl/pull/3052))
 
 #### Bug fixes
 
