@@ -19,13 +19,12 @@ Contributors for this release:
 
 #### Enhancements
 
--  Pass `@__MODULE__` to `require` function explicitly (this avoids problems when used from within other modules) ([#3064](https://github.com/JuliaReach/LazySets.jl/pull/3064))
 - Revise `BallInf` code ([#3063](https://github.com/JuliaReach/LazySets.jl/pull/3063))
 - Revise `Ellipsoid` code ([#3065](https://github.com/JuliaReach/LazySets.jl/pull/3065))
 
 #### Bug fixes
 
-- 
+-  Pass `@__MODULE__` to `require` function explicitly (this avoids problems when used from within other modules) ([#3064](https://github.com/JuliaReach/LazySets.jl/pull/3064))
 
 #### Internal changes
 
