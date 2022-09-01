@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `reduce_order` for `SparsePolynomialZonotope` ([#3069](https://github.com/JuliaReach/LazySets.jl/pull/3069))
 
 #### Enhancements
 
