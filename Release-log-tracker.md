@@ -16,10 +16,13 @@ Contributors for this release:
 
 - Add `reduce_order` for `SparsePolynomialZonotope` ([#3069](https://github.com/JuliaReach/LazySets.jl/pull/3069))
 - Add `overapproximate` of a `QuadraticMap` of a `SparsePolynomialZonotope` with a `SparsePolynomialZonotope` ([#3056](https://github.com/JuliaReach/LazySets.jl/pull/3056))
+- Add `translate` for `UnionSetArray` ([#3070](https://github.com/JuliaReach/LazySets.jl/pull/3070))
 
 #### Enhancements
 
-- 
+- Generalize `reduce_order` to `AbstractZonotope` ([#3071](https://github.com/JuliaReach/LazySets.jl/pull/3071))
+- Generalize `box_approximation` to `LazySet` ([#3072](https://github.com/JuliaReach/LazySets.jl/pull/3072))
+- Generalize `low`, `high`, `extrema` to `LazySet` ([#3074](https://github.com/JuliaReach/LazySets.jl/pull/3074))
 
 #### Bug fixes
 
@@ -28,3 +31,4 @@ Contributors for this release:
 #### Internal changes
 
 - Move docstrings for sparse polynomial zonotopes and code of `exact_sum` to files for binary operations ([#3067](https://github.com/JuliaReach/LazySets.jl/pull/3067))
+- Update packages using `LazySets` ([#3066](https://github.com/JuliaReach/LazySets.jl/pull/3066))
