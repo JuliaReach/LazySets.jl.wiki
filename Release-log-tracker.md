@@ -23,10 +23,13 @@ Contributors for this release:
 - Generalize `reduce_order` to `AbstractZonotope` ([#3071](https://github.com/JuliaReach/LazySets.jl/pull/3071))
 - Generalize `box_approximation` to `LazySet` ([#3072](https://github.com/JuliaReach/LazySets.jl/pull/3072))
 - Generalize `low`, `high`, `extrema` to `LazySet` ([#3074](https://github.com/JuliaReach/LazySets.jl/pull/3074))
+- Generalize some `overapproximate` methods to `LazySet` ([#3075](https://github.com/JuliaReach/LazySets.jl/pull/3075))
+- Let `box_approximation` use `extrema`, which is sometimes more efficient ([#3076](https://github.com/JuliaReach/LazySets.jl/pull/3076))
+- Revise `EmptySet` code ([#3079](https://github.com/JuliaReach/LazySets.jl/pull/3079))
 
 #### Bug fixes
 
-- 
+- Fix output dimension of `linear_map` for an `EmptySet` ([#3079](https://github.com/JuliaReach/LazySets.jl/pull/3079))
 
 #### Internal changes
 
