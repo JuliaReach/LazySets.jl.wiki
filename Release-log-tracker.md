@@ -25,7 +25,7 @@ Contributors for this release:
 - Generalize `low`, `high`, `extrema` to `LazySet` ([#3074](https://github.com/JuliaReach/LazySets.jl/pull/3074))
 - Generalize some `overapproximate` methods to `LazySet` ([#3075](https://github.com/JuliaReach/LazySets.jl/pull/3075))
 - Let `box_approximation` use `extrema`, which is sometimes more efficient ([#3076](https://github.com/JuliaReach/LazySets.jl/pull/3076))
-- Revise `EmptySet` code ([#3079](https://github.com/JuliaReach/LazySets.jl/pull/3079))
+- Revise `EmptySet` code ([#3079](https://github.com/JuliaReach/LazySets.jl/pull/3079), [#3080](https://github.com/JuliaReach/LazySets.jl/pull/3080))
 
 #### Bug fixes
 
