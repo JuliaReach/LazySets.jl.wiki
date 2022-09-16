@@ -35,3 +35,4 @@ Contributors for this release:
 
 - Move docstrings for sparse polynomial zonotopes and code of `exact_sum` to files for binary operations ([#3067](https://github.com/JuliaReach/LazySets.jl/pull/3067))
 - Update packages using `LazySets` ([#3066](https://github.com/JuliaReach/LazySets.jl/pull/3066))
+- Reorder polynomial zonotopes in docs ([#3083](https://github.com/JuliaReach/LazySets.jl/pull/3083))
