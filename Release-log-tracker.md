@@ -27,6 +27,8 @@ Contributors for this release:
 - Let `box_approximation` use `extrema`, which is sometimes more efficient ([#3076](https://github.com/JuliaReach/LazySets.jl/pull/3076))
 - Revise `EmptySet` code ([#3079](https://github.com/JuliaReach/LazySets.jl/pull/3079), [#3080](https://github.com/JuliaReach/LazySets.jl/pull/3080))
 - Revise `HalfSpace` code ([#3079](https://github.com/JuliaReach/LazySets.jl/pull/3079), [#3081](https://github.com/JuliaReach/LazySets.jl/pull/3081))
+- Revise `Interval` code ([#3084](https://github.com/JuliaReach/LazySets.jl/pull/3079), [#3081](https://github.com/JuliaReach/LazySets.jl/pull/3084))
+- Revise `HParallelotope` code ([#3085](https://github.com/JuliaReach/LazySets.jl/pull/3079), [#3081](https://github.com/JuliaReach/LazySets.jl/pull/3085))
 
 #### Bug fixes
 
