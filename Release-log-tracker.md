@@ -26,13 +26,17 @@ Contributors for this release:
 - Generalize some `overapproximate` methods to `LazySet` ([#3075](https://github.com/JuliaReach/LazySets.jl/pull/3075))
 - Let `box_approximation` use `extrema`, which is sometimes more efficient ([#3076](https://github.com/JuliaReach/LazySets.jl/pull/3076))
 - Revise `EmptySet` code ([#3079](https://github.com/JuliaReach/LazySets.jl/pull/3079), [#3080](https://github.com/JuliaReach/LazySets.jl/pull/3080))
-- Revise `HalfSpace` code ([#3079](https://github.com/JuliaReach/LazySets.jl/pull/3079), [#3081](https://github.com/JuliaReach/LazySets.jl/pull/3081))
-- Revise `Interval` code ([#3084](https://github.com/JuliaReach/LazySets.jl/pull/3079), [#3081](https://github.com/JuliaReach/LazySets.jl/pull/3084))
-- Revise `HParallelotope` code ([#3085](https://github.com/JuliaReach/LazySets.jl/pull/3079), [#3081](https://github.com/JuliaReach/LazySets.jl/pull/3085))
+- Revise `HalfSpace` code ([#3081](https://github.com/JuliaReach/LazySets.jl/pull/3081))
+- Revise `Interval` code ([#3084](https://github.com/JuliaReach/LazySets.jl/pull/3084), [#3087](https://github.com/JuliaReach/LazySets.jl/pull/3087))
+- Revise `HParallelotope` code ([#3085](https://github.com/JuliaReach/LazySets.jl/pull/3085), [#3087](https://github.com/JuliaReach/LazySets.jl/pull/3087))
+- Revise `Line2D` code ([#3088](https://github.com/JuliaReach/LazySets.jl/pull/3088))
+- Revise `LineSegment` code ([#3089](https://github.com/JuliaReach/LazySets.jl/pull/3089))
+
 
 #### Bug fixes
 
 - Fix output dimension of `linear_map` for an `EmptySet` ([#3079](https://github.com/JuliaReach/LazySets.jl/pull/3079))
+- Fix `project` of `Line2D` with block `[2, 1]` ([#3088](https://github.com/JuliaReach/LazySets.jl/pull/3088))
 
 #### Internal changes
 
