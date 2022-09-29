@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- The `normalize` option in the `Line` constructor now defaults to `false` ([#3086](https://github.com/JuliaReach/LazySets.jl/pull/3086))
 
 #### Features
 
@@ -31,12 +31,23 @@ Contributors for this release:
 - Revise `HParallelotope` code ([#3085](https://github.com/JuliaReach/LazySets.jl/pull/3085), [#3087](https://github.com/JuliaReach/LazySets.jl/pull/3087))
 - Revise `Line2D` code ([#3088](https://github.com/JuliaReach/LazySets.jl/pull/3088))
 - Revise `LineSegment` code ([#3089](https://github.com/JuliaReach/LazySets.jl/pull/3089))
+- Revise `Line` code ([#3086](https://github.com/JuliaReach/LazySets.jl/pull/3086))
+- Revise `Hyperplane` code ([#3090](https://github.com/JuliaReach/LazySets.jl/pull/3090))
+- Revise `RotatedHyperrectangle` code ([#3091](https://github.com/JuliaReach/LazySets.jl/pull/3091))
+- Revise `Singleton` code ([#3092](https://github.com/JuliaReach/LazySets.jl/pull/3092))
+- Revise `ZeroSet` code ([#3093](https://github.com/JuliaReach/LazySets.jl/pull/3093))
+- Revise `Universe` code ([#3094](https://github.com/JuliaReach/LazySets.jl/pull/3094))
+- Revise `Hyperrectangle` code ([#3095](https://github.com/JuliaReach/LazySets.jl/pull/3095))
 
 
 #### Bug fixes
 
 - Fix output dimension of `linear_map` for an `EmptySet` ([#3079](https://github.com/JuliaReach/LazySets.jl/pull/3079))
 - Fix `project` of `Line2D` with block `[2, 1]` ([#3088](https://github.com/JuliaReach/LazySets.jl/pull/3088))
+- Fix `normalize` option in `Line` constructor ([#3086](https://github.com/JuliaReach/LazySets.jl/pull/3086))
+- Fix `linear_map` for `Line` (could fail if the result was a singleton) ([#3086](https://github.com/JuliaReach/LazySets.jl/pull/3086))
+- Fix `linear_map` for `ZeroSet` (always returned a `Float64` set) ([#3093](https://github.com/JuliaReach/LazySets.jl/pull/3093))
+- Fix `genmat` for `Hyperrectangle`s with sparse vectors ([#3095](https://github.com/JuliaReach/LazySets.jl/pull/3095))
 
 #### Internal changes
 
