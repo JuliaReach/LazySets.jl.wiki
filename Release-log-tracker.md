@@ -38,7 +38,11 @@ Contributors for this release:
 - Revise `ZeroSet` code ([#3093](https://github.com/JuliaReach/LazySets.jl/pull/3093))
 - Revise `Universe` code ([#3094](https://github.com/JuliaReach/LazySets.jl/pull/3094))
 - Revise `Hyperrectangle` code ([#3095](https://github.com/JuliaReach/LazySets.jl/pull/3095))
-
+- Revise `Star` code; in particular, `rand` now returns a more general set ([#3096](https://github.com/JuliaReach/LazySets.jl/pull/3096))
+- Revise `Zonotope` code ([#3097](https://github.com/JuliaReach/LazySets.jl/pull/3097))
+- Generalize `Javis` and `Polyhedra` interfaces to `LazySet` ([#3098](https://github.com/JuliaReach/LazySets.jl/pull/3098))
+- Revise `QuadraticMap` code ([#3099](https://github.com/JuliaReach/LazySets.jl/pull/3099))
+- Revise sampling code and generalize to `LazySet` ([#3100](https://github.com/JuliaReach/LazySets.jl/pull/3100))
 
 #### Bug fixes
 
