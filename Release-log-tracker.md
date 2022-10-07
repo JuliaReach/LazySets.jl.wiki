@@ -43,6 +43,14 @@ Contributors for this release:
 - Generalize `Javis` and `Polyhedra` interfaces to `LazySet` ([#3098](https://github.com/JuliaReach/LazySets.jl/pull/3098))
 - Revise `QuadraticMap` code ([#3099](https://github.com/JuliaReach/LazySets.jl/pull/3099))
 - Revise sampling code and generalize to `LazySet` ([#3100](https://github.com/JuliaReach/LazySets.jl/pull/3100))
+- Revise `HPolytope` code ([#3102](https://github.com/JuliaReach/LazySets.jl/pull/3102))
+- Add `isbounded` method for list of constraints ([#3102](https://github.com/JuliaReach/LazySets.jl/pull/3102))
+- Revise `VPolygon` code ([#3106](https://github.com/JuliaReach/LazySets.jl/pull/3106))
+- Revise `AbstractPolynomialZonotope` and `AbstractStar` code ([#3109](https://github.com/JuliaReach/LazySets.jl/pull/3109))
+- Revise helper functions and generalize to `LazySet` ([#3110](https://github.com/JuliaReach/LazySets.jl/pull/3110))
+- Revise `Parallel` code and generalize to `LazySet` ([#3112](https://github.com/JuliaReach/LazySets.jl/pull/3112))
+- Revise `paraview` code and generalize to `LazySet` ([#3113](https://github.com/JuliaReach/LazySets.jl/pull/3113))
+- Revise `plot3d` code and generalize to `LazySet` ([#3114](https://github.com/JuliaReach/LazySets.jl/pull/3114))
 
 #### Bug fixes
 
@@ -52,6 +60,8 @@ Contributors for this release:
 - Fix `linear_map` for `Line` (could fail if the result was a singleton) ([#3086](https://github.com/JuliaReach/LazySets.jl/pull/3086))
 - Fix `linear_map` for `ZeroSet` (always returned a `Float64` set) ([#3093](https://github.com/JuliaReach/LazySets.jl/pull/3093))
 - Fix `genmat` for `Hyperrectangle`s with sparse vectors ([#3095](https://github.com/JuliaReach/LazySets.jl/pull/3095))
+- Fix `project` of `VPolygon` ([#3106](https://github.com/JuliaReach/LazySets.jl/pull/3106))
+- Fix `(de)activate_assertions` ([#3111](https://github.com/JuliaReach/LazySets.jl/pull/3111))
 
 #### Internal changes
 
