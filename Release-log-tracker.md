@@ -51,6 +51,8 @@ Contributors for this release:
 - Revise `Parallel` code and generalize to `LazySet` ([#3112](https://github.com/JuliaReach/LazySets.jl/pull/3112))
 - Revise `paraview` code and generalize to `LazySet` ([#3113](https://github.com/JuliaReach/LazySets.jl/pull/3113))
 - Revise `plot3d` code and generalize to `LazySet` ([#3114](https://github.com/JuliaReach/LazySets.jl/pull/3114))
+- Revise `Complement` code and generalize to `LazySet` ([#3104](https://github.com/JuliaReach/LazySets.jl/pull/3104))
+- Revise `VPolytope` code ([#3107](https://github.com/JuliaReach/LazySets.jl/pull/3107))
 
 #### Bug fixes
 
@@ -62,6 +64,7 @@ Contributors for this release:
 - Fix `genmat` for `Hyperrectangle`s with sparse vectors ([#3095](https://github.com/JuliaReach/LazySets.jl/pull/3095))
 - Fix `project` of `VPolygon` ([#3106](https://github.com/JuliaReach/LazySets.jl/pull/3106))
 - Fix `(de)activate_assertions` ([#3111](https://github.com/JuliaReach/LazySets.jl/pull/3111))
+- Fix `translate!`, `project`, and `tohrep` for `VPolytope` ([#3107](https://github.com/JuliaReach/LazySets.jl/pull/3107))
 
 #### Internal changes
 
