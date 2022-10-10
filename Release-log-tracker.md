@@ -11,6 +11,7 @@ Contributors for this release:
 #### Breaking changes
 
 - The `normalize` option in the `Line` constructor now defaults to `false` ([#3086](https://github.com/JuliaReach/LazySets.jl/pull/3086))
+- `symmetric_interval_hull` of an `Interval` now also returns a `Hyperrectangle` (makes the function type stable) ([#3118](https://github.com/JuliaReach/LazySets.jl/pull/3118))
 
 #### Features
 
@@ -53,6 +54,8 @@ Contributors for this release:
 - Revise `plot3d` code and generalize to `LazySet` ([#3114](https://github.com/JuliaReach/LazySets.jl/pull/3114))
 - Revise `Complement` code and generalize to `LazySet` ([#3104](https://github.com/JuliaReach/LazySets.jl/pull/3104))
 - Revise `VPolytope` code ([#3107](https://github.com/JuliaReach/LazySets.jl/pull/3107))
+- Revise `box_approximation` `ballinf_approximation` and `symmetric_interval_hull` code ([#3118](https://github.com/JuliaReach/LazySets.jl/pull/3118))
+- `concretize(::SymmetricIntervalHull)` does not call `concretize` recursively anymore ([#3118](https://github.com/JuliaReach/LazySets.jl/pull/3118))
 
 #### Bug fixes
 
