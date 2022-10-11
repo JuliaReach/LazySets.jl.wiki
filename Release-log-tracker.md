@@ -56,6 +56,7 @@ Contributors for this release:
 - Revise `VPolytope` code ([#3107](https://github.com/JuliaReach/LazySets.jl/pull/3107))
 - Revise `box_approximation` `ballinf_approximation` and `symmetric_interval_hull` code ([#3118](https://github.com/JuliaReach/LazySets.jl/pull/3118))
 - `concretize(::SymmetricIntervalHull)` does not call `concretize` recursively anymore ([#3118](https://github.com/JuliaReach/LazySets.jl/pull/3118))
+- Revise some `Approximations` code, in particular extend `underapproximate` via support-vector queries in given directions to unbounded sets (at least in principle; many sets throw an error in these cases) ([#3119](https://github.com/JuliaReach/LazySets.jl/pull/3119))
 
 #### Bug fixes
 
@@ -68,6 +69,7 @@ Contributors for this release:
 - Fix `project` of `VPolygon` ([#3106](https://github.com/JuliaReach/LazySets.jl/pull/3106))
 - Fix `(de)activate_assertions` ([#3111](https://github.com/JuliaReach/LazySets.jl/pull/3111))
 - Fix `translate!`, `project`, and `tohrep` for `VPolytope` ([#3107](https://github.com/JuliaReach/LazySets.jl/pull/3107))
+- Fix `underapproximate` with a `Hyperrectangle` (sometimes crashed) ([#3119](https://github.com/JuliaReach/LazySets.jl/pull/3119))
 
 #### Internal changes
 
