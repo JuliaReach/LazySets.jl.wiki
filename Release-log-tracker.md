@@ -7,6 +7,7 @@ Contributors for this release:
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
 - Luca Ferranti ([@lucaferranti](https://github.com/lucaferranti))
+- Mauricio Vanzulli ([@mvanzulli](https://github.com/mvanzulli)) **first-time contribution**
 
 #### Breaking changes
 
@@ -18,6 +19,7 @@ Contributors for this release:
 - Add `reduce_order` for `SparsePolynomialZonotope` ([#3069](https://github.com/JuliaReach/LazySets.jl/pull/3069))
 - Add `overapproximate` of a `QuadraticMap` of a `SparsePolynomialZonotope` with a `SparsePolynomialZonotope` ([#3056](https://github.com/JuliaReach/LazySets.jl/pull/3056))
 - Add `translate` for `UnionSetArray` ([#3070](https://github.com/JuliaReach/LazySets.jl/pull/3070))
+- Add non-convex polygon type `VPolygonNC` ([#3116](https://github.com/JuliaReach/LazySets.jl/pull/3116))
 
 #### Enhancements
 
