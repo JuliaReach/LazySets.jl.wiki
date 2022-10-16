@@ -15,11 +15,14 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add some functionality for `VPolygonNC` ([#3127](https://github.com/JuliaReach/LazySets.jl/pull/3127))
 
 #### Enhancements
 
--  Revise `iterative_refinement` code ([#3121](https://github.com/JuliaReach/LazySets.jl/pull/3121))
+- Revise `iterative_refinement` code ([#3121](https://github.com/JuliaReach/LazySets.jl/pull/3121))
+- Revise `template_directions` code ([#3122](https://github.com/JuliaReach/LazySets.jl/pull/3122))
+- Revise `decompositions` code ([#3128](https://github.com/JuliaReach/LazySets.jl/pull/3128))
+- Generalize plotting to non-convex sets ([#3127](https://github.com/JuliaReach/LazySets.jl/pull/3127))
 
 #### Bug fixes
 
