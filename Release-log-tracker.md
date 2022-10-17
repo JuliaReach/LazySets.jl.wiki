@@ -6,8 +6,6 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
-- Luca Ferranti ([@lucaferranti](https://github.com/lucaferranti))
-- Mauricio Vanzulli ([@mvanzulli](https://github.com/mvanzulli))
 
 #### Breaking changes
 
@@ -28,6 +26,8 @@ Contributors for this release:
 - Revise `isstrictsubset` code and generalize to `LazySet` ([#3131](https://github.com/JuliaReach/LazySets.jl/pull/3131))
 - Revise `linear_combination` code ([#3132](https://github.com/JuliaReach/LazySets.jl/pull/3132))
 - Revise `minkowski_difference` code and generalize to `LazySet` ([#3133](https://github.com/JuliaReach/LazySets.jl/pull/3133))
+- Revise `difference` code and generalize to `LazySet` ([#3134](https://github.com/JuliaReach/LazySets.jl/pull/3134))
+- Revise `cartesian_product` code and generalize to `LazySet` ([#3135](https://github.com/JuliaReach/LazySets.jl/pull/3135))
 
 #### Bug fixes
 
