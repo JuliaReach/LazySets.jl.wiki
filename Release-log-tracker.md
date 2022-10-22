@@ -30,10 +30,11 @@ Contributors for this release:
 - Revise `cartesian_product` code and generalize to `LazySet` ([#3135](https://github.com/JuliaReach/LazySets.jl/pull/3135))
 - Revise plot recipes ([#3139](https://github.com/JuliaReach/LazySets.jl/pull/3139))
 - Change default overapproximation of polynomial zonotopes ([#3139](https://github.com/JuliaReach/LazySets.jl/pull/3139))
+- Revise `AbstractSingleton` code (in particular, the membership check is now approximate) ([#3143](https://github.com/JuliaReach/LazySets.jl/pull/3143))
 
 #### Bug fixes
 
-- 
+- Fix plotting of 3D singletons via `plot` ([#3143](https://github.com/JuliaReach/LazySets.jl/pull/3143))
 
 #### Internal changes
 
