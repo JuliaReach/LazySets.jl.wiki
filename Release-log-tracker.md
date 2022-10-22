@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Rename `VPolygonNC` to `Polygon` ([#3138](https://github.com/JuliaReach/LazySets.jl/pull/3138))
 
 #### Features
 
@@ -28,6 +28,8 @@ Contributors for this release:
 - Revise `minkowski_difference` code and generalize to `LazySet` ([#3133](https://github.com/JuliaReach/LazySets.jl/pull/3133))
 - Revise `difference` code and generalize to `LazySet` ([#3134](https://github.com/JuliaReach/LazySets.jl/pull/3134))
 - Revise `cartesian_product` code and generalize to `LazySet` ([#3135](https://github.com/JuliaReach/LazySets.jl/pull/3135))
+- Revise plot recipes ([#3139](https://github.com/JuliaReach/LazySets.jl/pull/3139))
+- Change default overapproximation of polynomial zonotopes ([#3139](https://github.com/JuliaReach/LazySets.jl/pull/3139))
 
 #### Bug fixes
 
