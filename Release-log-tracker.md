@@ -31,7 +31,9 @@ Contributors for this release:
 - Revise plot recipes ([#3139](https://github.com/JuliaReach/LazySets.jl/pull/3139))
 - Change default overapproximation of polynomial zonotopes ([#3139](https://github.com/JuliaReach/LazySets.jl/pull/3139))
 - Revise `AbstractSingleton` code (in particular, the membership check is now approximate) ([#3143](https://github.com/JuliaReach/LazySets.jl/pull/3143))
-- Remove unused type parameters ([#3141](https://github.com/JuliaReach/LazySets.jl/pull/3141)) 
+- Remove unused type parameters ([#3141](https://github.com/JuliaReach/LazySets.jl/pull/3141))
+- Revise `overapproximate` code and generalize to `LazySet` ([#3140](https://github.com/JuliaReach/LazySets.jl/pull/3140))
+- Add some sets to unions `CompactSet` and `NonCompactSet` ([#3142](https://github.com/JuliaReach/LazySets.jl/pull/3142))
 
 #### Bug fixes
 
