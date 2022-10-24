@@ -35,10 +35,13 @@ Contributors for this release:
 - Revise `overapproximate` code and generalize to `LazySet` ([#3140](https://github.com/JuliaReach/LazySets.jl/pull/3140))
 - Add some sets to unions `CompactSet` and `NonCompactSet` ([#3142](https://github.com/JuliaReach/LazySets.jl/pull/3142))
 - Revise `AbstractPolytope` code ([#3144](https://github.com/JuliaReach/LazySets.jl/pull/3144))
+- Revise `minkowski_sum` code and generalize to `LazySet` ([#3145](https://github.com/JuliaReach/LazySets.jl/pull/3145))
+- Revise `intersection` code and generalize to `LazySet` ([#3147](https://github.com/JuliaReach/LazySets.jl/pull/3147))
 
 #### Bug fixes
 
 - Fix plotting of 3D singletons via `plot` ([#3143](https://github.com/JuliaReach/LazySets.jl/pull/3143))
+- Fix empty `intersection` of two `VPolygon`s/`VPolytope`s ([#3147](https://github.com/JuliaReach/LazySets.jl/pull/3147))
 
 #### Internal changes
 
