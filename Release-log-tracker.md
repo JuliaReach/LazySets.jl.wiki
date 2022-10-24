@@ -34,6 +34,7 @@ Contributors for this release:
 - Remove unused type parameters ([#3141](https://github.com/JuliaReach/LazySets.jl/pull/3141))
 - Revise `overapproximate` code and generalize to `LazySet` ([#3140](https://github.com/JuliaReach/LazySets.jl/pull/3140))
 - Add some sets to unions `CompactSet` and `NonCompactSet` ([#3142](https://github.com/JuliaReach/LazySets.jl/pull/3142))
+- Revise AbstractPolytope code ([#3144](https://github.com/JuliaReach/LazySets.jl/pull/3144))
 
 #### Bug fixes
 
