@@ -37,6 +37,8 @@ Contributors for this release:
 - Revise `AbstractPolytope` code ([#3144](https://github.com/JuliaReach/LazySets.jl/pull/3144))
 - Revise `minkowski_sum` code and generalize to `LazySet` ([#3145](https://github.com/JuliaReach/LazySets.jl/pull/3145))
 - Revise `intersection` code and generalize to `LazySet` ([#3147](https://github.com/JuliaReach/LazySets.jl/pull/3147))
+- Revise `LazySet` code ([#3149](https://github.com/JuliaReach/LazySets.jl/pull/3149))
+- Revise `AbstractPolygon` code ([#3151](https://github.com/JuliaReach/LazySets.jl/pull/3151))
 
 #### Bug fixes
 
