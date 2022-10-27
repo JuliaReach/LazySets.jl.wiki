@@ -14,6 +14,7 @@ Contributors for this release:
 #### Features
 
 - Add some functionality for `VPolygonNC` ([#3127](https://github.com/JuliaReach/LazySets.jl/pull/3127))
+- Add unary convex hull of general sets with a `vertices_list` method ([#3148](https://github.com/JuliaReach/LazySets.jl/pull/3148))
 
 #### Enhancements
 
@@ -39,6 +40,10 @@ Contributors for this release:
 - Revise `intersection` code and generalize to `LazySet` ([#3147](https://github.com/JuliaReach/LazySets.jl/pull/3147))
 - Revise `LazySet` code ([#3149](https://github.com/JuliaReach/LazySets.jl/pull/3149))
 - Revise `AbstractPolygon` code ([#3151](https://github.com/JuliaReach/LazySets.jl/pull/3151))
+- Revise `convex_hull` code and generalize to `LazySet` (behavioral change: vertices are sorted in 1D) ([#3148](https://github.com/JuliaReach/LazySets.jl/pull/3148))
+- Revise `AbstractPolyhedron` code ([#3150](https://github.com/JuliaReach/LazySets.jl/pull/3150))
+- Revise `AbstractCentrallySymmetric` code ([#3152](https://github.com/JuliaReach/LazySets.jl/pull/3152))
+- Revise `AbstractCentrallySymmetricPolytopic` code ([#3153](https://github.com/JuliaReach/LazySets.jl/pull/3153))
 
 #### Bug fixes
 
