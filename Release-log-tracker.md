@@ -46,6 +46,7 @@ Contributors for this release:
 - Revise `AbstractCentrallySymmetric` code ([#3152](https://github.com/JuliaReach/LazySets.jl/pull/3152))
 - Revise `AbstractCentrallySymmetricPolytopic` code ([#3153](https://github.com/JuliaReach/LazySets.jl/pull/3153))
 - Revise `issubset` code and generalize to `LazySet` (behavioral change: use some approximate equality checks) ([#3154](https://github.com/JuliaReach/LazySets.jl/pull/3154))
+- Revise `Bloating` code ([#3103](https://github.com/JuliaReach/LazySets.jl/pull/3103))
 
 #### Bug fixes
 
