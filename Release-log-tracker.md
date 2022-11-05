@@ -48,6 +48,17 @@ Contributors for this release:
 - Revise `issubset` code and generalize to `LazySet` (behavioral change: use some approximate equality checks) ([#3154](https://github.com/JuliaReach/LazySets.jl/pull/3154))
 - Revise `Bloating` code ([#3103](https://github.com/JuliaReach/LazySets.jl/pull/3103))
 
+- Revise `isdisjoint` code and generalize to `LazySet` ([#3156](https://github.com/JuliaReach/LazySets.jl/pull/3156))
+- Revise `AbstractHyperrectangle` code ([#3157](https://github.com/JuliaReach/LazySets.jl/pull/3157))
+- Revise `convert` code and generalize to `LazySet` ([#3159](https://github.com/JuliaReach/LazySets.jl/pull/3159))
+- Revise `AbstractPolyhedron` code ([#3161](https://github.com/JuliaReach/LazySets.jl/pull/3161))
+- Revise `HPolyhedron` code ([#3162](https://github.com/JuliaReach/LazySets.jl/pull/3162))
+- Revise `AbstractAffineMap` code ([#3163](https://github.com/JuliaReach/LazySets.jl/pull/3163))
+- Revise `HPolygon`, `HPolygonOpt, and `AbstractHPolygon` code ([#3164](https://github.com/JuliaReach/LazySets.jl/pull/3164))
+- Revise `macros` code ([#3165](https://github.com/JuliaReach/LazySets.jl/pull/3165))
+- Revise `DensePolynomialZonotope` code ([#3166](https://github.com/JuliaReach/LazySets.jl/pull/3166))
+- Revise `SimpleSparsePolynomialZonotope` code ([#3167](https://github.com/JuliaReach/LazySets.jl/pull/3167))
+
 #### Bug fixes
 
 - Fix plotting of 3D singletons via `plot` ([#3143](https://github.com/JuliaReach/LazySets.jl/pull/3143))
