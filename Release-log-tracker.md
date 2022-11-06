@@ -16,6 +16,7 @@ Contributors for this release:
 - Add some functionality for `VPolygonNC` ([#3127](https://github.com/JuliaReach/LazySets.jl/pull/3127))
 - Add unary convex hull of general sets with a `vertices_list` method ([#3148](https://github.com/JuliaReach/LazySets.jl/pull/3148))
 - Add `is_polyhedral` for `Bloating` ([#3154](https://github.com/JuliaReach/LazySets.jl/pull/3154))
+- Add `isboundedtype` for `CachedMinkowskiSum` ([#3170](https://github.com/JuliaReach/LazySets.jl/pull/3170))
 
 #### Enhancements
 
@@ -57,12 +58,27 @@ Contributors for this release:
 - Revise `macros` code ([#3165](https://github.com/JuliaReach/LazySets.jl/pull/3165))
 - Revise `DensePolynomialZonotope` code ([#3166](https://github.com/JuliaReach/LazySets.jl/pull/3166))
 - Revise `SimpleSparsePolynomialZonotope` code ([#3167](https://github.com/JuliaReach/LazySets.jl/pull/3167))
+- Revise `AffineMap` code ([#3168](https://github.com/JuliaReach/LazySets.jl/pull/3168))
+- Revise `CachedMinkowskiSum` code ([#3170](https://github.com/JuliaReach/LazySets.jl/pull/3170))
+- Revise `CartesianProductArray` code ([#3171](https://github.com/JuliaReach/LazySets.jl/pull/3171))
+- Revise `ConvexHullArray` code and generalize to `LazySet` ([#3172](https://github.com/JuliaReach/LazySets.jl/pull/3172))
+- Revise `IntersectionArray` code ([#3173](https://github.com/JuliaReach/LazySets.jl/pull/3173))
+- Revise `MinkowskiSumArray` code ([#3174](https://github.com/JuliaReach/LazySets.jl/pull/3174))
+- Revise `UnionSetArray` code and generalize to `LazySet` ([#3175](https://github.com/JuliaReach/LazySets.jl/pull/3175))
+- Revise `CartesianProduct` code ([#3176](https://github.com/JuliaReach/LazySets.jl/pull/3176))
+- Revise `ConvexHull` code and generalize to `LazySet` ([#3177](https://github.com/JuliaReach/LazySets.jl/pull/3177))
+- Revise `Intersection` code ([#3178](https://github.com/JuliaReach/LazySets.jl/pull/3178))
+- Revise `MinkowskiSum` code ([#3179](https://github.com/JuliaReach/LazySets.jl/pull/3179))
+- Revise `UnionSet` code and generalize to `LazySet` ([#3180](https://github.com/JuliaReach/LazySets.jl/pull/3180))
+- Revise `InverseLinearMap` code ([#3181](https://github.com/JuliaReach/LazySets.jl/pull/3181))
 
 #### Bug fixes
 
 - Fix plotting of 3D singletons via `plot` ([#3143](https://github.com/JuliaReach/LazySets.jl/pull/3143))
 - Fix empty `intersection` of two `VPolygon`s/`VPolytope`s ([#3147](https://github.com/JuliaReach/LazySets.jl/pull/3147))
 - Fix a crash in `⊆(::LazySet, ::UnionSetArray)` ([#3154](https://github.com/JuliaReach/LazySets.jl/pull/3154))
+- Let the `InverseLinearMap` constructors from `ZeroSet` and `EmptySet` produce consistent dimensions ([#3181](https://github.com/JuliaReach/LazySets.jl/pull/3181))
+- Make `dim` of `ConvexHullArray` and `UnionSetArray` consistent with other array set types ([#3172](https://github.com/JuliaReach/LazySets.jl/pull/3172), [#3175](https://github.com/JuliaReach/LazySets.jl/pull/3175))
 
 #### Internal changes
 
