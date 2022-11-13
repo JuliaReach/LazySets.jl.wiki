@@ -10,6 +10,7 @@ Contributors for this release:
 #### Breaking changes
 
 - Rename `VPolygonNC` to `Polygon` ([#3138](https://github.com/JuliaReach/LazySets.jl/pull/3138))
+- `Translation` of `EmptySet` and `Universe` are now simplified automatically (absorbing elements) ([#3184](https://github.com/JuliaReach/LazySets.jl/pull/3184))
 
 #### Features
 
@@ -71,6 +72,15 @@ Contributors for this release:
 - Revise `MinkowskiSum` code ([#3179](https://github.com/JuliaReach/LazySets.jl/pull/3179))
 - Revise `UnionSet` code and generalize to `LazySet` ([#3180](https://github.com/JuliaReach/LazySets.jl/pull/3180))
 - Revise `InverseLinearMap` code ([#3181](https://github.com/JuliaReach/LazySets.jl/pull/3181))
+- Revise `QuadraticMap` code ([#3182](https://github.com/JuliaReach/LazySets.jl/pull/3182))
+- Revise `ResetMap` code ([#3183](https://github.com/JuliaReach/LazySets.jl/pull/3183))
+- Revise `Translation` code ([#3184](https://github.com/JuliaReach/LazySets.jl/pull/3184))
+- Generalize `ConvexSet` methods to `LazySet` ([#3185](https://github.com/JuliaReach/LazySets.jl/pull/3185))
+- Revise `SymmetricIntervalHull` code and generalize to `LazySet` ([#3187](https://github.com/JuliaReach/LazySets.jl/pull/3187))
+- Revise `LinearMap` code ([#3188](https://github.com/JuliaReach/LazySets.jl/pull/3188))
+- Revise `ExponentialMap` code ([#3189](https://github.com/JuliaReach/LazySets.jl/pull/3189))
+- Revise `SparsePolynomialZonotope` code ([#3190](https://github.com/JuliaReach/LazySets.jl/pull/3190))
+- Revise `AbstractZonotope` code ([#3191](https://github.com/JuliaReach/LazySets.jl/pull/3191))
 
 #### Bug fixes
 
@@ -79,7 +89,10 @@ Contributors for this release:
 - Fix a crash in `⊆(::LazySet, ::UnionSetArray)` ([#3154](https://github.com/JuliaReach/LazySets.jl/pull/3154))
 - Let the `InverseLinearMap` constructors from `ZeroSet` and `EmptySet` produce consistent dimensions ([#3181](https://github.com/JuliaReach/LazySets.jl/pull/3181))
 - Make `dim` of `ConvexHullArray` and `UnionSetArray` consistent with other array set types ([#3172](https://github.com/JuliaReach/LazySets.jl/pull/3172), [#3175](https://github.com/JuliaReach/LazySets.jl/pull/3175))
+- `LinearMap` of an `EmptySet` now correctly changes the dimension ([#3188](https://github.com/JuliaReach/LazySets.jl/pull/3188))
+- `ExponentialMap` of an `EmptySet` now correctly changes the dimension ([#3189](https://github.com/JuliaReach/LazySets.jl/pull/3189))
 
 #### Internal changes
 
-- 
+- Outsource `ExponentialProjectionMap` to its own file ([#3189](https://github.com/JuliaReach/LazySets.jl/pull/3189))
+- Outsource `FallbackGeneratorIterator` to `ReachabilityBase` (now called `ColumnIterator`)
