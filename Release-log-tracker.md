@@ -81,6 +81,7 @@ Contributors for this release:
 - Revise `ExponentialMap` code ([#3189](https://github.com/JuliaReach/LazySets.jl/pull/3189))
 - Revise `SparsePolynomialZonotope` code ([#3190](https://github.com/JuliaReach/LazySets.jl/pull/3190))
 - Revise `AbstractZonotope` code ([#3191](https://github.com/JuliaReach/LazySets.jl/pull/3191))
+- Revise `Rectification` code (in particular finish the `∈` implementation) and generalize to `LazySet` ([#3192](https://github.com/JuliaReach/LazySets.jl/pull/3192))
 
 #### Bug fixes
 
