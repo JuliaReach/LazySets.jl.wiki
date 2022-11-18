@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Generalize `ConvexSet` to `LazySet` in lazy operations ([#3195](https://github.com/JuliaReach/LazySets.jl/pull/3195))
+- 
 
 #### Features
 
