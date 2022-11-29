@@ -13,15 +13,16 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `overapproximate` for `Intersection` of `AbstractZonotope` and `Hyperplane` ([#3201](https://github.com/JuliaReach/LazySets.jl/pull/3201))
+- Add `volume` for `HParallelotope` ([#3204](https://github.com/JuliaReach/LazySets.jl/pull/3204))
 
 #### Enhancements
 
-- 
+- Faster support function and support vector for `CartesianProduct` and `CartesianProductArray` ([#3199](https://github.com/JuliaReach/LazySets.jl/pull/3199))
 
 #### Bug fixes
 
-- 
+- Fix support vector of `Ball2` in zero direction ([#3200](https://github.com/JuliaReach/LazySets.jl/pull/3200))
 
 #### Internal changes
 
