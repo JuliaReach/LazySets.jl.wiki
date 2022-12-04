@@ -15,6 +15,7 @@ Contributors for this release:
 
 - Add `overapproximate` for `Intersection` of `AbstractZonotope` and `Hyperplane` ([#3201](https://github.com/JuliaReach/LazySets.jl/pull/3201))
 - Add `volume` for `HParallelotope` ([#3204](https://github.com/JuliaReach/LazySets.jl/pull/3204))
+- Add order-reduction method with parallelotope ([#3205](https://github.com/JuliaReach/LazySets.jl/pull/3205))
 
 #### Enhancements
 
