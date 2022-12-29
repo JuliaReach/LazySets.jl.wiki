@@ -24,7 +24,10 @@ Contributors for this release:
 #### Bug fixes
 
 - Fix support vector of `Ball2` in zero direction ([#3200](https://github.com/JuliaReach/LazySets.jl/pull/3200))
+- Use `rng` in all calls to `rand` etc. ([#3224](https://github.com/JuliaReach/LazySets.jl/pull/3224))
 
 #### Internal changes
 
-- 
+- Use newer version of `Makie` in tests ([#3220](https://github.com/JuliaReach/LazySets.jl/pull/3220))
+- Add publications ([#3222](https://github.com/JuliaReach/LazySets.jl/pull/3222))
+- Fix warning with `Polyhedra` in test ([#3225](https://github.com/JuliaReach/LazySets.jl/pull/3225))
