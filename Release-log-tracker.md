@@ -31,3 +31,4 @@ Contributors for this release:
 - Use newer version of `Makie` in tests ([#3220](https://github.com/JuliaReach/LazySets.jl/pull/3220))
 - Add publications ([#3222](https://github.com/JuliaReach/LazySets.jl/pull/3222))
 - Fix warning with `Polyhedra` in test ([#3225](https://github.com/JuliaReach/LazySets.jl/pull/3225))
+- Pull out documentation from `requires` blocks ([#3217](https://github.com/JuliaReach/LazySets.jl/pull/3217))
