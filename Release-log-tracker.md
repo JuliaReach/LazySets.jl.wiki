@@ -32,3 +32,4 @@ Contributors for this release:
 - Add publications ([#3222](https://github.com/JuliaReach/LazySets.jl/pull/3222))
 - Fix warning with `Polyhedra` in test ([#3225](https://github.com/JuliaReach/LazySets.jl/pull/3225))
 - Pull out documentation from `requires` blocks ([#3217](https://github.com/JuliaReach/LazySets.jl/pull/3217))
+- Add test for MiniQhull ([#3216](https://github.com/JuliaReach/LazySets.jl/pull/3216))
