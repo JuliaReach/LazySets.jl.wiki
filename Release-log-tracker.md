@@ -28,6 +28,7 @@ Contributors for this release:
 - Fix support vector of `Ball2` in zero direction ([#3200](https://github.com/JuliaReach/LazySets.jl/pull/3200))
 - Use `rng` in all calls to `rand` etc. ([#3224](https://github.com/JuliaReach/LazySets.jl/pull/3224))
 - Fix check for elimination algorithm in `minkowski_sum` ([#3227](https://github.com/JuliaReach/LazySets.jl/pull/3227), [#3230](https://github.com/JuliaReach/LazySets.jl/pull/3230))
+- Fix undefined variable in `overapproximate` with `HPolyhedron` ([#3228](https://github.com/JuliaReach/LazySets.jl/pull/3228))
 
 #### Internal changes
 
