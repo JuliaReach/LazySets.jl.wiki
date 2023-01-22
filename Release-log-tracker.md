@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Frederik Baymler Mathiesen ([@Zinoex](https://github.com/Zinoex)) (**first-time contributor**)
 
 #### Breaking changes
 
