@@ -20,11 +20,13 @@ Contributors for this release:
 #### Enhancements
 
 - Faster support function and support vector for `CartesianProduct` and `CartesianProductArray` ([#3199](https://github.com/JuliaReach/LazySets.jl/pull/3199))
+- Improved bound for line search ([#3214](https://github.com/JuliaReach/LazySets.jl/pull/3214))
 
 #### Bug fixes
 
 - Fix support vector of `Ball2` in zero direction ([#3200](https://github.com/JuliaReach/LazySets.jl/pull/3200))
 - Use `rng` in all calls to `rand` etc. ([#3224](https://github.com/JuliaReach/LazySets.jl/pull/3224))
+- Fix check for elimination algorithm in `minkowski_sum` ([#3227](https://github.com/JuliaReach/LazySets.jl/pull/3227), [#3230](https://github.com/JuliaReach/LazySets.jl/pull/3230))
 
 #### Internal changes
 
@@ -33,3 +35,4 @@ Contributors for this release:
 - Fix warning with `Polyhedra` in test ([#3225](https://github.com/JuliaReach/LazySets.jl/pull/3225))
 - Pull out documentation from `requires` blocks ([#3217](https://github.com/JuliaReach/LazySets.jl/pull/3217))
 - Add test for MiniQhull ([#3216](https://github.com/JuliaReach/LazySets.jl/pull/3216))
+- Simplify `remove_redundant_constraints!` ([#3218](https://github.com/JuliaReach/LazySets.jl/pull/3218))
