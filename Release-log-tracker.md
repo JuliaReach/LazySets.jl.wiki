@@ -38,3 +38,4 @@ Contributors for this release:
 - Pull out documentation from `requires` blocks ([#3217](https://github.com/JuliaReach/LazySets.jl/pull/3217))
 - Add test for MiniQhull ([#3216](https://github.com/JuliaReach/LazySets.jl/pull/3216))
 - Simplify `remove_redundant_constraints!` ([#3218](https://github.com/JuliaReach/LazySets.jl/pull/3218))
+- Make names `dir`/`dirs` consistent ([#3229](https://github.com/JuliaReach/LazySets.jl/pull/3229))
