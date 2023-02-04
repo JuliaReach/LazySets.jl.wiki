@@ -29,6 +29,7 @@ Contributors for this release:
 - Use `rng` in all calls to `rand` etc. ([#3224](https://github.com/JuliaReach/LazySets.jl/pull/3224))
 - Fix check for elimination algorithm in `minkowski_sum` ([#3227](https://github.com/JuliaReach/LazySets.jl/pull/3227), [#3230](https://github.com/JuliaReach/LazySets.jl/pull/3230))
 - Fix undefined variable in `overapproximate` with `HPolyhedron` ([#3228](https://github.com/JuliaReach/LazySets.jl/pull/3228))
+- Fix `CartesianProduct` constructor with `EmptySet` ([#3208](https://github.com/JuliaReach/LazySets.jl/pull/3208))
 
 #### Internal changes
 
