@@ -36,6 +36,7 @@ Contributors for this release:
 - Fix `constraints_list` of flat zonotopes ([#3210](https://github.com/JuliaReach/LazySets.jl/pull/3210))
 - Fix automatic generation of template-direction instances ([#3211](https://github.com/JuliaReach/LazySets.jl/pull/3211))
 - Fix support vector of unbounded `HPolyhedron` ([#3234](https://github.com/JuliaReach/LazySets.jl/pull/3234))
+- Fix binary search in `addconstraint!` for (H-)polygons ([#3213](https://github.com/JuliaReach/LazySets.jl/pull/3213))
 
 #### Internal changes
 
