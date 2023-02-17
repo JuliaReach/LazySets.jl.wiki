@@ -31,6 +31,8 @@ Contributors for this release:
 - Fix check for elimination algorithm in `minkowski_sum` ([#3227](https://github.com/JuliaReach/LazySets.jl/pull/3227), [#3230](https://github.com/JuliaReach/LazySets.jl/pull/3230))
 - Fix undefined variable in `overapproximate` with `HPolyhedron` ([#3228](https://github.com/JuliaReach/LazySets.jl/pull/3228))
 - Fix `CartesianProduct` constructor with `EmptySet` ([#3208](https://github.com/JuliaReach/LazySets.jl/pull/3208))
+- Fix `linear_map` of polyhedra (`vrep_chull` algorithm) ([#3207](https://github.com/JuliaReach/LazySets.jl/pull/3207))
+- Fix `constraints_list` of flat zonotopes ([#3210](https://github.com/JuliaReach/LazySets.jl/pull/3210))
 
 #### Internal changes
 
