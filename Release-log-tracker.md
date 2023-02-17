@@ -33,6 +33,7 @@ Contributors for this release:
 - Fix `CartesianProduct` constructor with `EmptySet` ([#3208](https://github.com/JuliaReach/LazySets.jl/pull/3208))
 - Fix `linear_map` of polyhedra (`vrep_chull` algorithm) ([#3207](https://github.com/JuliaReach/LazySets.jl/pull/3207))
 - Fix `constraints_list` of flat zonotopes ([#3210](https://github.com/JuliaReach/LazySets.jl/pull/3210))
+- Fix automatic generation of template-direction instances ([#3211](https://github.com/JuliaReach/LazySets.jl/pull/3211))
 
 #### Internal changes
 
