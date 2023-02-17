@@ -35,6 +35,7 @@ Contributors for this release:
 - Fix `linear_map` of polyhedra (`vrep_chull` algorithm) ([#3207](https://github.com/JuliaReach/LazySets.jl/pull/3207))
 - Fix `constraints_list` of flat zonotopes ([#3210](https://github.com/JuliaReach/LazySets.jl/pull/3210))
 - Fix automatic generation of template-direction instances ([#3211](https://github.com/JuliaReach/LazySets.jl/pull/3211))
+- Fix support vector of unbounded `HPolyhedron` ([#3234](https://github.com/JuliaReach/LazySets.jl/pull/3234))
 
 #### Internal changes
 
