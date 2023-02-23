@@ -25,6 +25,7 @@ Contributors for this release:
 - Faster support function and support vector for `CartesianProduct` and `CartesianProductArray` ([#3199](https://github.com/JuliaReach/LazySets.jl/pull/3199))
 - Improved bound for line search ([#3214](https://github.com/JuliaReach/LazySets.jl/pull/3214))
 - Concrete Minkowski difference for zonotopes ([#3206](https://github.com/JuliaReach/LazySets.jl/pull/3206))
+- Fix compatibility with `JuMP` v1.8 ([#3239](https://github.com/JuliaReach/LazySets.jl/pull/3239))
 
 #### Bug fixes
 
