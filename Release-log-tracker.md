@@ -13,11 +13,13 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Generalize `isempty` from `HPolyhedron` to (polyhedral) `LazySet` ([#3235](https://github.com/JuliaReach/LazySets.jl/pull/3235))
+- Add `is_polyhedral` for `IntersectionArray` ([#3235](https://github.com/JuliaReach/LazySets.jl/pull/3235))
 
 #### Enhancements
 
-- 
+- Remove remaining `N<:Real` annotations ([#3236](https://github.com/JuliaReach/LazySets.jl/pull/3236))
+- Make sure `rand` of `HParallelotope` returns a nonempty set ([#3221](https://github.com/JuliaReach/LazySets.jl/pull/3221))
 
 #### Bug fixes
 
