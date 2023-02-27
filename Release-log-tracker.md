@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Revise `HParallelotope`: add consistency check to constructor and use cheap `isempty` method ([#3219](https://github.com/JuliaReach/LazySets.jl/pull/3219))
 
 #### Features
 
@@ -27,4 +27,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Update manual ("Getting started") ([#3243](https://github.com/JuliaReach/LazySets.jl/pull/3243))
