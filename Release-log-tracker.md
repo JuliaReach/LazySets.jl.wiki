@@ -20,6 +20,7 @@ Contributors for this release:
 
 - Remove remaining `N<:Real` annotations ([#3236](https://github.com/JuliaReach/LazySets.jl/pull/3236))
 - Make sure `rand` of `HParallelotope` returns a nonempty set ([#3221](https://github.com/JuliaReach/LazySets.jl/pull/3221))
+- Remove dependency on `JuMP.MOI` ([#3245](https://github.com/JuliaReach/LazySets.jl/pull/3245))
 
 #### Bug fixes
 
@@ -28,3 +29,4 @@ Contributors for this release:
 #### Internal changes
 
 - Update manual ("Getting started") ([#3243](https://github.com/JuliaReach/LazySets.jl/pull/3243))
+- Move some code to interface files ([#3244](https://github.com/JuliaReach/LazySets.jl/pull/3244))
