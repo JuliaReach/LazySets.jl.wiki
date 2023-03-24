@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add `linear_map` for general polyhedral sets ([#3246](https://github.com/JuliaReach/LazySets.jl/pull/3246))
 
 #### Bug fixes
 
