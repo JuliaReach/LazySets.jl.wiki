@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Add missing backslash in docstring ([#3247](https://github.com/JuliaReach/LazySets.jl/pull/3247))
