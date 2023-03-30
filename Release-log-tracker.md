@@ -17,8 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- Add `linear_map` for general polyhedral sets ([#3246](https://github.com/JuliaReach/LazySets.jl/pull/3246))
-- Add `reflect` methods for `AbstractZonotope`, `AbstractHyperrectangle`, `AbstractSingleton` ([#3248](https://github.com/JuliaReach/LazySets.jl/pull/3248))
+- 
 
 #### Bug fixes
 
@@ -26,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- Add missing backslash in docstring ([#3247](https://github.com/JuliaReach/LazySets.jl/pull/3247))
+- 
