@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Generalize outer array container for VPolytope (https://github.com/JuliaReach/LazySets.jl/pull/3250)
 
 #### Bug fixes
 
