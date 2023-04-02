@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix function error (`raise` -> `throw`) ([#3252](https://github.com/JuliaReach/LazySets.jl/pull/3252))
 
 #### Internal changes
 
