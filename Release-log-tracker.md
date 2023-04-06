@@ -36,3 +36,4 @@ Contributors for this release:
 
 - Revise interface tests ([#3264](https://github.com/JuliaReach/LazySets.jl/pull/3264))
 - Use short form `IA` of `IntervalArithmetic` consistently ([#3265](https://github.com/JuliaReach/LazySets.jl/pull/3265))
+- Remove constructor lists from documentation ([#3266](https://github.com/JuliaReach/LazySets.jl/pull/3266))
