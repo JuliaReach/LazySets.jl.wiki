@@ -25,5 +25,5 @@ Contributors for this release:
 
 #### Internal changes
 
-- Add dependabot ([#3285](https://github.com/JuliaReach/LazySets.jl/pull/3285))
+- Add dependabot ([#3285](https://github.com/JuliaReach/LazySets.jl/pull/3285)) and bump scripts ([#3286](https://github.com/JuliaReach/LazySets.jl/pull/3286), [#3287](https://github.com/JuliaReach/LazySets.jl/pull/3287))
 - Also run `CompatHelper` in test folder ([#3288](https://github.com/JuliaReach/LazySets.jl/pull/3288))
