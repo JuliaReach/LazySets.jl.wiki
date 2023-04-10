@@ -29,3 +29,4 @@ Contributors for this release:
 - Add dependabot ([#3285](https://github.com/JuliaReach/LazySets.jl/pull/3285)) and bump scripts ([#3286](https://github.com/JuliaReach/LazySets.jl/pull/3286), [#3287](https://github.com/JuliaReach/LazySets.jl/pull/3287))
 - Also run `CompatHelper` in test folder ([#3288](https://github.com/JuliaReach/LazySets.jl/pull/3288))
 - Add invalidations CI script ([#3290](https://github.com/JuliaReach/LazySets.jl/pull/3290))
+- Update README and CI scripts ([#3294](https://github.com/JuliaReach/LazySets.jl/pull/3294))
