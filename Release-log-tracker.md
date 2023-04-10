@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Luca Ferranti ([@lucaferranti](https://github.com/lucaferranti))
 
 #### Breaking changes
 
@@ -13,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add support function for `SparsePolynomialZonotope` ([#3073](https://github.com/JuliaReach/LazySets.jl/pull/3073))
 
 #### Enhancements
 
