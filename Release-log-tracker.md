@@ -15,10 +15,11 @@ Contributors for this release:
 #### Features
 
 - Add support function for `SparsePolynomialZonotope` ([#3073](https://github.com/JuliaReach/LazySets.jl/pull/3073))
+- Add `sample` method for `DensePolynomialZonotope` ([#3268](https://github.com/JuliaReach/LazySets.jl/pull/3268))
 
 #### Enhancements
 
-- 
+- Faster brute-force search in support-vector computation of `VPolygon` ([#3277](https://github.com/JuliaReach/LazySets.jl/pull/3277))
 
 #### Bug fixes
 
