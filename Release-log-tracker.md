@@ -20,10 +20,12 @@ Contributors for this release:
 #### Enhancements
 
 - Faster brute-force search in support-vector computation of `VPolygon` ([#3277](https://github.com/JuliaReach/LazySets.jl/pull/3277))
+- Add `Real` type restriction to `normalize` (resolves an ambiguity with Julia v1.9) ([#3298](https://github.com/JuliaReach/LazySets.jl/pull/3298))
+- Fix warnings reported by VSCodium ([#3273](https://github.com/JuliaReach/LazySets.jl/pull/3273))
 
 #### Bug fixes
 
-- 
+- Fix error message in `split` with zero argument ([#3273](https://github.com/JuliaReach/LazySets.jl/pull/3273))
 
 #### Internal changes
 
@@ -31,3 +33,4 @@ Contributors for this release:
 - Also run `CompatHelper` in test folder ([#3288](https://github.com/JuliaReach/LazySets.jl/pull/3288))
 - Add invalidations CI script ([#3290](https://github.com/JuliaReach/LazySets.jl/pull/3290))
 - Update README and CI scripts ([#3294](https://github.com/JuliaReach/LazySets.jl/pull/3294))
+- Outsource LP-solver code to separate file ([#3292](https://github.com/JuliaReach/LazySets.jl/pull/3292))
