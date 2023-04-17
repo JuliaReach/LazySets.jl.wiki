@@ -26,6 +26,7 @@ Contributors for this release:
 #### Bug fixes
 
 - Fix error message in `split` with zero argument ([#3273](https://github.com/JuliaReach/LazySets.jl/pull/3273))
+- Fix `∈` for `Tetrahedron` when point is on the boundary ([#3304](https://github.com/JuliaReach/LazySets.jl/pull/3304))
 
 #### Internal changes
 
