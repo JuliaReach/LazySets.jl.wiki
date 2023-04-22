@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Specialized support function for `VPolytope` ([#3276](https://github.com/JuliaReach/LazySets.jl/pull/3276))
 
 #### Bug fixes
 
@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Fix typos ([#3305](https://github.com/JuliaReach/LazySets.jl/pull/3305))
