@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Specialized support function for `VPolytope` ([#3276](https://github.com/JuliaReach/LazySets.jl/pull/3276))
+- Allow to pass kwargs to `_expmv` and add method with default backend ([#3310](https://github.com/JuliaReach/LazySets.jl/pull/3310)) 
 
 #### Bug fixes
 
