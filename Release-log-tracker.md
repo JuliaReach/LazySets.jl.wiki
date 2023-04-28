@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- 3D plot recipe with `Plots` for polytopic sets ([#3281](https://github.com/JuliaReach/LazySets.jl/pull/3281))
 
 #### Enhancements
 
