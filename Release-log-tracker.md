@@ -14,6 +14,7 @@ Contributors for this release:
 #### Features
 
 - 3D plot recipe with `Plots` for polytopic sets ([#3281](https://github.com/JuliaReach/LazySets.jl/pull/3281))
+- `minkowski_difference` for hyperrectangular sets ([#3269](https://github.com/JuliaReach/LazySets.jl/pull/3269))
 
 #### Enhancements
 
@@ -27,3 +28,5 @@ Contributors for this release:
 #### Internal changes
 
 - Fix typos ([#3305](https://github.com/JuliaReach/LazySets.jl/pull/3305))
+- Require `PkgVersion` in tests ([#3289](https://github.com/JuliaReach/LazySets.jl/pull/3289))
+- Helper functions to simplify witness code ([#3279](https://github.com/JuliaReach/LazySets.jl/pull/3279))
