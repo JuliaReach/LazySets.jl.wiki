@@ -36,6 +36,7 @@ Contributors for this release:
 - Define `convert` methods to `HPolygon` in eval loop ([#3291](https://github.com/JuliaReach/LazySets.jl/pull/3291))
 - More efficient support vector for `UnionSet` and `UnionSetArray` ([#3308](https://github.com/JuliaReach/LazySets.jl/pull/3308))
 - Define `==` for `Intersection` to ignore the cache ([#3316](https://github.com/JuliaReach/LazySets.jl/pull/3316))
+- Quick sufficient `isdisjoint` check ([#3283](https://github.com/JuliaReach/LazySets.jl/pull/3283))
 
 #### Bug fixes
 
