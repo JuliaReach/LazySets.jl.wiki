@@ -37,10 +37,12 @@ Contributors for this release:
 - More efficient support vector for `UnionSet` and `UnionSetArray` ([#3308](https://github.com/JuliaReach/LazySets.jl/pull/3308))
 - Define `==` for `Intersection` to ignore the cache ([#3316](https://github.com/JuliaReach/LazySets.jl/pull/3316))
 - Quick sufficient `isdisjoint` check ([#3283](https://github.com/JuliaReach/LazySets.jl/pull/3283))
+- Make membership check in `AbstractZonotope` more efficient ([#3321](https://github.com/JuliaReach/LazySets.jl/pull/3321))
 
 #### Bug fixes
 
-- Fix `intersection` of `UnionSetArray` and `Interval` ([#3313](https://github.com/JuliaReach/LazySets.jl/pull/3313)) 
+- Fix `intersection` of `UnionSetArray` and `Interval` ([#3313](https://github.com/JuliaReach/LazySets.jl/pull/3313))
+- Fix kwargs in `default_lp_solver_polyhedra` ([#3320](https://github.com/JuliaReach/LazySets.jl/pull/3320))
 
 #### Internal changes
 
@@ -48,3 +50,4 @@ Contributors for this release:
 - Require `PkgVersion` in tests ([#3289](https://github.com/JuliaReach/LazySets.jl/pull/3289))
 - Helper functions to simplify witness code ([#3279](https://github.com/JuliaReach/LazySets.jl/pull/3279))
 - Change error in `SparseMatrixExp` constructor to `ArgumentError` ([#3309](https://github.com/JuliaReach/LazySets.jl/pull/3309))
+- Format code ([#3320](https://github.com/JuliaReach/LazySets.jl/pull/3320))
