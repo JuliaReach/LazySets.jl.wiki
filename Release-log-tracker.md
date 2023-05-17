@@ -14,6 +14,7 @@ Contributors for this release:
 #### Features
 
 - Add `linear_map` and `affine_map` for `Ellipsoid` ([#3323](https://github.com/JuliaReach/LazySets.jl/pull/3323))
+- Add support vector and support function for `Polygon` ([#3325](https://github.com/JuliaReach/LazySets.jl/pull/3325))
 
 #### Enhancements
 
