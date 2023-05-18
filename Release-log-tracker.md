@@ -26,4 +26,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Simplify code in 2D `minkowski_sum` ([#3327](https://github.com/JuliaReach/LazySets.jl/pull/3327))
