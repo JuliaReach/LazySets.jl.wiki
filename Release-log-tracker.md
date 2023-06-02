@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Peng Yu ([@yupbank](https://github.com/yupbank))
 
 #### Breaking changes
 
@@ -17,6 +18,7 @@ Contributors for this release:
 - Add support vector and support function for `Polygon` ([#3325](https://github.com/JuliaReach/LazySets.jl/pull/3325))
 - Add some `scale` and `scale!` methods ([#3326](https://github.com/JuliaReach/LazySets.jl/pull/3326))
 - Add inclusion check for nonconvex sets and zonotopic sets in a polyhedron ([#3328](https://github.com/JuliaReach/LazySets.jl/pull/3328))
+- Add `tohrep`/`tovrep` for general polyhedral sets ([#3329](https://github.com/JuliaReach/LazySets.jl/pull/3329))
 
 #### Enhancements
 
@@ -29,3 +31,5 @@ Contributors for this release:
 #### Internal changes
 
 - Simplify code in 2D `minkowski_sum` ([#3327](https://github.com/JuliaReach/LazySets.jl/pull/3327))
+- 2D zonotope vertex enumeration with linear complexity (currently unused) ([#2288](https://github.com/JuliaReach/LazySets.jl/pull/2288))
+- Example for `ExponentialProjectionMap` docs ([#3330](https://github.com/JuliaReach/LazySets.jl/pull/3330))
