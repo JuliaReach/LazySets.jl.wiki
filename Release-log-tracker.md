@@ -19,6 +19,7 @@ Contributors for this release:
 - Add some `scale` and `scale!` methods ([#3326](https://github.com/JuliaReach/LazySets.jl/pull/3326))
 - Add inclusion check for nonconvex sets and zonotopic sets in a polyhedron ([#3328](https://github.com/JuliaReach/LazySets.jl/pull/3328))
 - Add `tohrep`/`tovrep` for general polyhedral sets ([#3329](https://github.com/JuliaReach/LazySets.jl/pull/3329))
+- Add `isfeasible` check for a list of linear constraints ([#3338](https://github.com/JuliaReach/LazySets.jl/pull/3338))
 
 #### Enhancements
 
@@ -35,3 +36,4 @@ Contributors for this release:
 - Simplify code in 2D `minkowski_sum` ([#3327](https://github.com/JuliaReach/LazySets.jl/pull/3327))
 - 2D zonotope vertex enumeration with linear complexity (currently unused) ([#2288](https://github.com/JuliaReach/LazySets.jl/pull/2288))
 - Example for `ExponentialProjectionMap` docs ([#3330](https://github.com/JuliaReach/LazySets.jl/pull/3330))
+- Code polishing related to `one`/`ones` ([#3339](https://github.com/JuliaReach/LazySets.jl/pull/3339))
