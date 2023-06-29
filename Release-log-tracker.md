@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Frederik Baymler Mathiesen ([@Zinoex](https://github.com/Zinoex))
 - Peng Yu ([@yupbank](https://github.com/yupbank))
 
 #### Breaking changes
@@ -26,6 +27,7 @@ Contributors for this release:
 - Do not use `GLPK`'s presolver for removing redundant vertices (printed expected warnings about infeasibility) ([#3333](https://github.com/JuliaReach/LazySets.jl/pull/3333))
 - Faster disjointness check between zonotopic sets and polyhedra ([#3334](https://github.com/JuliaReach/LazySets.jl/pull/3334))
 - Added generic `overapproximate` by falling back to `convert` ([#3335](https://github.com/JuliaReach/LazySets.jl/pull/3335))
+- Overhaul usage of LP solver (cache default LP model, allow to pass a `JuMP` model directly, faster constraint generation) ([#3340](https://github.com/JuliaReach/LazySets.jl/pull/3340))
 
 #### Bug fixes
 
