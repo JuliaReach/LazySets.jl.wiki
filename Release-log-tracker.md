@@ -28,6 +28,7 @@ Contributors for this release:
 - Faster disjointness check between zonotopic sets and polyhedra ([#3334](https://github.com/JuliaReach/LazySets.jl/pull/3334))
 - Added generic `overapproximate` by falling back to `convert` ([#3335](https://github.com/JuliaReach/LazySets.jl/pull/3335))
 - Overhaul usage of LP solver (cache default LP model, allow to pass a `JuMP` model directly, faster constraint generation) ([#3340](https://github.com/JuliaReach/LazySets.jl/pull/3340))
+- Support additional LP-solver status and throw `ArgumentError` for infeasible LP ([#3344](https://github.com/JuliaReach/LazySets.jl/pull/3344))
 
 #### Bug fixes
 
