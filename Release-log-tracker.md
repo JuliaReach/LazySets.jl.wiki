@@ -32,7 +32,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix special cases in `linear_map_inverse` ([#3348](https://github.com/JuliaReach/LazySets.jl/pull/3348))
 
 #### Internal changes
 
