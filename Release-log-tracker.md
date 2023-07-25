@@ -6,10 +6,11 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Frederik Baymler Mathiesen ([Zinoex](https://github.com/Zinoex))
 
 #### Breaking changes
 
-- ([#](https://github.com/JuliaReach/LazySets.jl/pull/))
+- 
 
 #### Features
 
@@ -17,7 +18,9 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Better `constraints_list` of 1D and 2D `VPolytopes` ([#3350](https://github.com/JuliaReach/LazySets.jl/pull/3350))
+- Switch from thread-local to task-local LP solvers ([#3356](https://github.com/JuliaReach/LazySets.jl/pull/3356))
+- Fix plot of `UnionSet` and `UnionSetArray` ([#3355](https://github.com/JuliaReach/LazySets.jl/pull/3355))
 
 #### Bug fixes
 
