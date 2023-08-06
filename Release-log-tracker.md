@@ -28,4 +28,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Replace `ColumnIterator` with `eachcol` ([#3357](https://github.com/JuliaReach/LazySets.jl/pull/3357))
