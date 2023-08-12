@@ -14,7 +14,10 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Revise binary and n-ary lazy operations ([#3358](https://github.com/JuliaReach/LazySets.jl/pull/3358))
+  - new exported functions: `flatten`; `length` and `getindex` for binary operations; `iterate`
+  - define a default `∈` (for getting an error message instead of a wrong default via iterate)
+  - new internal features (not exported): `@declare_binary_operation` (some internal convenience definitions); `first` and `second` for binary operations; `concrete_function` (allows to define `concretize` only once)
 
 #### Enhancements
 
