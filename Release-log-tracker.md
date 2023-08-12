@@ -21,6 +21,7 @@ Contributors for this release:
 - Better `constraints_list` of 1D and 2D `VPolytopes` ([#3350](https://github.com/JuliaReach/LazySets.jl/pull/3350))
 - Switch from thread-local to task-local LP solvers ([#3356](https://github.com/JuliaReach/LazySets.jl/pull/3356))
 - Fix plot of `UnionSet` and `UnionSetArray` ([#3355](https://github.com/JuliaReach/LazySets.jl/pull/3355), [#3359](https://github.com/JuliaReach/LazySets.jl/pull/3359))
+- Generalize `linear_map_inverse` to `affine_map_inverse` (both unexported functions) ([#3360](https://github.com/JuliaReach/LazySets.jl/pull/3360)) 
 
 #### Bug fixes
 
