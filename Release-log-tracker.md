@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Removed type parameter for interval type from `Interval` ([#3378](https://github.com/JuliaReach/LazySets.jl/pull/3378))
+- 
 
 #### Features
 
@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- Compatibility with `IntervalArithmetic` v0.21 ([#3378](https://github.com/JuliaReach/LazySets.jl/pull/3378))
+- 
 
 #### Bug fixes
 
