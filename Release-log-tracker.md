@@ -25,4 +25,5 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Remove documentation of unexported `AbstractBallp` methods ([#3383](https://github.com/JuliaReach/LazySets.jl/pull/3383))
+- Update reference to Gitter -> Zulip ([#3384](https://github.com/JuliaReach/LazySets.jl/pull/3384))
