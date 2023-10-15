@@ -25,5 +25,7 @@ Contributors for this release:
 
 #### Internal changes
 
+- Support `Documenter` v1 in docs ([#3381](https://github.com/JuliaReach/LazySets.jl/pull/3381))
 - Remove documentation of unexported `AbstractBallp` methods ([#3383](https://github.com/JuliaReach/LazySets.jl/pull/3383))
 - Update reference to Gitter -> Zulip ([#3384](https://github.com/JuliaReach/LazySets.jl/pull/3384))
+- Support `IntervalMatrices` v0.9 in tests ([#3386](https://github.com/JuliaReach/LazySets.jl/pull/3386))
