@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Faster infinity norm ([#3390](https://github.com/JuliaReach/LazySets.jl/pull/3390))
 
 #### Bug fixes
 
@@ -29,3 +29,4 @@ Contributors for this release:
 - Remove documentation of unexported `AbstractBallp` methods ([#3383](https://github.com/JuliaReach/LazySets.jl/pull/3383))
 - Update reference to Gitter -> Zulip ([#3384](https://github.com/JuliaReach/LazySets.jl/pull/3384))
 - Support `IntervalMatrices` v0.9 in tests ([#3386](https://github.com/JuliaReach/LazySets.jl/pull/3386))
+- Add a spell checker and fix typos ([#3389](https://github.com/JuliaReach/LazySets.jl/pull/3389))
