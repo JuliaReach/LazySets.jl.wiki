@@ -32,3 +32,4 @@ Contributors for this release:
 - Support `IntervalMatrices` v0.9 in tests ([#3386](https://github.com/JuliaReach/LazySets.jl/pull/3386))
 - Add a spell checker and fix typos ([#3389](https://github.com/JuliaReach/LazySets.jl/pull/3389))
 - Support `Makie` v0.20 and `SCS` v2 in tests ([#3396](https://github.com/JuliaReach/LazySets.jl/pull/3396))
+- Set GR version in `docs/Project.toml` to v0.* ([#3403](https://github.com/JuliaReach/LazySets.jl/pull/3403))
