@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Faster infinity norm ([#3390](https://github.com/JuliaReach/LazySets.jl/pull/3390))
+- Robust subset check of zonotope in polyhedron ([#3397](https://github.com/JuliaReach/LazySets.jl/pull/3397))
 
 #### Bug fixes
 
