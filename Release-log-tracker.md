@@ -21,6 +21,7 @@ Contributors for this release:
 - Faster infinity norm ([#3390](https://github.com/JuliaReach/LazySets.jl/pull/3390))
 - Robust subset check of zonotope in polyhedron ([#3397](https://github.com/JuliaReach/LazySets.jl/pull/3397))
 - Freeze version of `IntervalArithmetic` to < v0.22 due to incompatibilities ([#3404](https://github.com/JuliaReach/LazySets.jl/pull/3404))
+- Better containment check in `LinearMap`/`AbstractAffineMap` ([#3395](https://github.com/JuliaReach/LazySets.jl/pull/3395))
 
 #### Bug fixes
 
