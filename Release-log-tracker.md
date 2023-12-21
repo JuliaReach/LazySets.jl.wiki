@@ -13,12 +13,14 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `is_polyhedral` for CartesianProductArray ([#3407](https://github.com/JuliaReach/LazySets.jl/pull/3407), [#3408](https://github.com/JuliaReach/LazySets.jl/pull/3408))
+- Add `concretize` methods for `UnionSet` and `UnionSetArray` ([#3406](https://github.com/JuliaReach/LazySets.jl/pull/3406))
 
 #### Enhancements
 
 - Faster infinity norm ([#3390](https://github.com/JuliaReach/LazySets.jl/pull/3390))
 - Robust subset check of zonotope in polyhedron ([#3397](https://github.com/JuliaReach/LazySets.jl/pull/3397))
+- Freeze version of `IntervalArithmetic` to < v0.22 due to incompatibilities ([#3404](https://github.com/JuliaReach/LazySets.jl/pull/3404))
 
 #### Bug fixes
 
@@ -33,3 +35,4 @@ Contributors for this release:
 - Add a spell checker and fix typos ([#3389](https://github.com/JuliaReach/LazySets.jl/pull/3389))
 - Support `Makie` v0.20 and `SCS` v2 in tests ([#3396](https://github.com/JuliaReach/LazySets.jl/pull/3396))
 - Set GR version in `docs/Project.toml` to v0.* ([#3403](https://github.com/JuliaReach/LazySets.jl/pull/3403))
+- Add publications ([#3402](https://github.com/JuliaReach/LazySets.jl/pull/3402))
