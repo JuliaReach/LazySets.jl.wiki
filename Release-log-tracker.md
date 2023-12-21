@@ -13,8 +13,8 @@ Contributors for this release:
 
 #### Features
 
-- Add `is_polyhedral` for `CartesianProductArray` ([#3407](https://github.com/JuliaReach/LazySets.jl/pull/3407), [#3408](https://github.com/JuliaReach/LazySets.jl/pull/3408))
 - Add `concretize` methods for `UnionSet` and `UnionSetArray` ([#3406](https://github.com/JuliaReach/LazySets.jl/pull/3406))
+- Add `is_polyhedral` for `CartesianProductArray` ([#3407](https://github.com/JuliaReach/LazySets.jl/pull/3407), [#3408](https://github.com/JuliaReach/LazySets.jl/pull/3408))
 
 #### Enhancements
 
