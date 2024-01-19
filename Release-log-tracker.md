@@ -17,11 +17,11 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Avoid `using .RangeEnclosures` and simplify init functions [#3426](https://github.com/JuliaReach/LazySets.jl/pull/3426)
 
 #### Bug fixes
 
-- 
+- Fix `linear_map` of `AbstractZonotope` for 1D output [#3428](https://github.com/JuliaReach/LazySets.jl/pull/3428)
 
 #### Internal changes
 
