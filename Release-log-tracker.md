@@ -25,3 +25,4 @@ Contributors for this release:
 #### Internal changes
 
 - Code formatting [#3430](https://github.com/JuliaReach/LazySets.jl/pull/3430)
+- Ignore CI results of Julia v1.6 runs (because it is mostly stalled nowadays) [#3431](https://github.com/JuliaReach/LazySets.jl/pull/3431)
