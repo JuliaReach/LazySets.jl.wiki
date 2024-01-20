@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add plotting of `SparsePolynomialZonotope` ([#3429](https://github.com/JuliaReach/LazySets.jl/pull/3429))
 
 #### Enhancements
 
