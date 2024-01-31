@@ -14,6 +14,7 @@ Contributors for this release:
 #### Features
 
 - Add plotting of `SparsePolynomialZonotope` ([#3429](https://github.com/JuliaReach/LazySets.jl/pull/3429))
+- Box approximation of Taylor model ([#3432](https://github.com/JuliaReach/LazySets.jl/pull/3432))
 
 #### Enhancements
 
