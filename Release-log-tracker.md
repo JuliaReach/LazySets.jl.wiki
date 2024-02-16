@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- `cartesian_product` for `SparsePolynomialZonotope` ([#3438](https://github.com/JuliaReach/LazySets.jl/pull/3438)) 
+- `cartesian_product` for `SparsePolynomialZonotope` ([#3438](https://github.com/JuliaReach/LazySets.jl/pull/3438))
 
 #### Enhancements
 
@@ -24,5 +24,5 @@ Contributors for this release:
 - 
 #### Internal changes
 
-- split and revise documentation pages ([#3436](https://github.com/JuliaReach/LazySets.jl/pull/3436))
+- Split and revise documentation pages ([#3436](https://github.com/JuliaReach/LazySets.jl/pull/3436))
 - CI results ([#3437](https://github.com/JuliaReach/LazySets.jl/pull/3437))
