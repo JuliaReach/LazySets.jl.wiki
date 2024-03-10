@@ -29,4 +29,6 @@ Contributors for this release:
 - Replace `$` with double backticks ([#3445](https://github.com/JuliaReach/LazySets.jl/pull/3445))
 - Run `Aqua` in tests and fix problems ([#3439](https://github.com/JuliaReach/LazySets.jl/pull/3439), [#3451](https://github.com/JuliaReach/LazySets.jl/pull/3451))
 - Fix Codecov ([#3452](https://github.com/JuliaReach/LazySets.jl/pull/3452))
+- Minor fixes ([#3454](https://github.com/JuliaReach/LazySets.jl/pull/3454))
+- Fix invalid character ([#3460](https://github.com/JuliaReach/LazySets.jl/pull/3460))
 - Remove `Javis` from test dependencies ([#3465](https://github.com/JuliaReach/LazySets.jl/pull/3465))
