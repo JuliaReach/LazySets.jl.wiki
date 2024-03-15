@@ -24,7 +24,7 @@ Contributors for this release:
 #### Internal changes
 
 - Split and revise documentation pages ([#3436](https://github.com/JuliaReach/LazySets.jl/pull/3436))
-- CI results ([#3437](https://github.com/JuliaReach/LazySets.jl/pull/3437))
+- Revise CI scripts ([#3437](https://github.com/JuliaReach/LazySets.jl/pull/3437))
 - Replace `$` with double backticks ([#3445](https://github.com/JuliaReach/LazySets.jl/pull/3445))
 - Run `Aqua` in tests and fix problems ([#3439](https://github.com/JuliaReach/LazySets.jl/pull/3439), [#3451](https://github.com/JuliaReach/LazySets.jl/pull/3451))
 - Fix Codecov ([#3452](https://github.com/JuliaReach/LazySets.jl/pull/3452))
