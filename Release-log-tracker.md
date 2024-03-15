@@ -9,19 +9,18 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
-
 #### Features
 
 - `cartesian_product` for `SparsePolynomialZonotope` ([#3438](https://github.com/JuliaReach/LazySets.jl/pull/3438))
 
 #### Enhancements
 
-- 
+- Fix unbound args ([#3461](https://github.com/JuliaReach/LazySets.jl/pull/3461))
+- Fix piracy with `<=` ([#3462](https://github.com/JuliaReach/LazySets.jl/pull/3462))
+- Fix piracies with `activate_assertions` & `deactivate_assertions` ([#3463](https://github.com/JuliaReach/LazySets.jl/pull/3463))
 
 #### Bug fixes
 
-- 
 #### Internal changes
 
 - Split and revise documentation pages ([#3436](https://github.com/JuliaReach/LazySets.jl/pull/3436))
