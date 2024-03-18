@@ -9,9 +9,14 @@ Contributors for this release:
 
 #### Breaking changes
 
+- Change keyword argument in `Zonotope` overapproximation of Taylor model ([#3446](https://github.com/JuliaReach/LazySets.jl/pull/3446))
+
 #### Features
 
 - `cartesian_product` for `SparsePolynomialZonotope` ([#3438](https://github.com/JuliaReach/LazySets.jl/pull/3438))
+- `translate` for most lazy operations ([#3474](https://github.com/JuliaReach/LazySets.jl/pull/3474))
+- Remove redundant generators in `Zonotope` overapproximations of Taylor model and `SparsePolynomialZonotope` ([#3446](https://github.com/JuliaReach/LazySets.jl/pull/3446))
+- `reduce_order` for `Zonotope` with static matrix ([#3467](https://github.com/JuliaReach/LazySets.jl/pull/3467))
 
 #### Enhancements
 
