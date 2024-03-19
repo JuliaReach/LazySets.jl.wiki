@@ -16,13 +16,14 @@ Contributors for this release:
 - `cartesian_product` for `SparsePolynomialZonotope` ([#3438](https://github.com/JuliaReach/LazySets.jl/pull/3438))
 - `translate` for most lazy operations ([#3474](https://github.com/JuliaReach/LazySets.jl/pull/3474))
 - Remove redundant generators in `Zonotope` overapproximations of Taylor model and `SparsePolynomialZonotope` ([#3446](https://github.com/JuliaReach/LazySets.jl/pull/3446))
-- `reduce_order` for `Zonotope` with static matrix ([#3467](https://github.com/JuliaReach/LazySets.jl/pull/3467))
+- `reduce_order` for `Zonotope` with static matrix ([#3467](https://github.com/JuliaReach/LazySets.jl/pull/3467), [#3476](https://github.com/JuliaReach/LazySets.jl/pull/3476))
 
 #### Enhancements
 
 - Fix unbound args ([#3461](https://github.com/JuliaReach/LazySets.jl/pull/3461))
 - Fix piracy with `<=` ([#3462](https://github.com/JuliaReach/LazySets.jl/pull/3462))
 - Fix piracies with `activate_assertions` & `deactivate_assertions` ([#3463](https://github.com/JuliaReach/LazySets.jl/pull/3463))
+- Add `convert` methods for `HPolytope`/`HPolyhedron` with fixed vector type ([#3466](https://github.com/JuliaReach/LazySets.jl/pull/3466))
 
 #### Bug fixes
 
@@ -36,3 +37,7 @@ Contributors for this release:
 - Minor fixes ([#3454](https://github.com/JuliaReach/LazySets.jl/pull/3454))
 - Fix invalid character ([#3460](https://github.com/JuliaReach/LazySets.jl/pull/3460))
 - Remove `Javis` from test dependencies ([#3465](https://github.com/JuliaReach/LazySets.jl/pull/3465))
+- Remove redundant calls to `uniqueID` ([#3448](https://github.com/JuliaReach/LazySets.jl/pull/3448))
+- Move `PkgVersion` code to central place ([#3459](https://github.com/JuliaReach/LazySets.jl/pull/3459))
+- Use `eachindex`/`axes` instead of `1:length`/`1:size` ([#3464](https://github.com/JuliaReach/LazySets.jl/pull/3464))
+- Remove `precompile` statement ([#3470](https://github.com/JuliaReach/LazySets.jl/pull/3470))
