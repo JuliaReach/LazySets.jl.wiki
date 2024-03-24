@@ -25,7 +25,7 @@ Contributors for this release:
 - Fix piracy with `<=` ([#3462](https://github.com/JuliaReach/LazySets.jl/pull/3462))
 - Fix piracies with `activate_assertions` & `deactivate_assertions` ([#3463](https://github.com/JuliaReach/LazySets.jl/pull/3463))
 - Add `convert` methods for `HPolytope`/`HPolyhedron` with fixed vector type ([#3466](https://github.com/JuliaReach/LazySets.jl/pull/3466))
-- Revise `rectify` of polyhedra (filter out empty sets) ([#3469](https://github.com/JuliaReach/LazySets.jl/pull/3469))
+- Revise `rectify` of polyhedra (filter out empty sets) ([#3469](https://github.com/JuliaReach/LazySets.jl/pull/3469), [#3479](https://github.com/JuliaReach/LazySets.jl/pull/3479))
 
 #### Bug fixes
 
