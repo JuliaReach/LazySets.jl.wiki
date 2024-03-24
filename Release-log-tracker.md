@@ -17,6 +17,7 @@ Contributors for this release:
 - `translate` for most lazy operations ([#3474](https://github.com/JuliaReach/LazySets.jl/pull/3474))
 - Remove redundant generators in `Zonotope` overapproximations of Taylor model and `SparsePolynomialZonotope` ([#3446](https://github.com/JuliaReach/LazySets.jl/pull/3446))
 - `reduce_order` for `Zonotope` with static matrix ([#3467](https://github.com/JuliaReach/LazySets.jl/pull/3467), [#3476](https://github.com/JuliaReach/LazySets.jl/pull/3476))
+- Add `overapproximate` of zonotopic unions with `Zonotope` ([#3458](https://github.com/JuliaReach/LazySets.jl/pull/3458))
 
 #### Enhancements
 
@@ -24,6 +25,7 @@ Contributors for this release:
 - Fix piracy with `<=` ([#3462](https://github.com/JuliaReach/LazySets.jl/pull/3462))
 - Fix piracies with `activate_assertions` & `deactivate_assertions` ([#3463](https://github.com/JuliaReach/LazySets.jl/pull/3463))
 - Add `convert` methods for `HPolytope`/`HPolyhedron` with fixed vector type ([#3466](https://github.com/JuliaReach/LazySets.jl/pull/3466))
+- Revise `rectify` of polyhedra (filter out empty sets) ([#3469](https://github.com/JuliaReach/LazySets.jl/pull/3469))
 
 #### Bug fixes
 
@@ -41,3 +43,5 @@ Contributors for this release:
 - Move `PkgVersion` code to central place ([#3459](https://github.com/JuliaReach/LazySets.jl/pull/3459))
 - Use `eachindex`/`axes` instead of `1:length`/`1:size` ([#3464](https://github.com/JuliaReach/LazySets.jl/pull/3464))
 - Remove `precompile` statement ([#3470](https://github.com/JuliaReach/LazySets.jl/pull/3470))
+- Make test conditional on `IntervalArithmetic` version ([#3477](https://github.com/JuliaReach/LazySets.jl/pull/3477))
+- Run doctests when building docs instead of tests ([#3478](https://github.com/JuliaReach/LazySets.jl/pull/3478))
