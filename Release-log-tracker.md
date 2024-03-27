@@ -44,3 +44,4 @@ Contributors for this release:
 - Remove `precompile` statement ([#3470](https://github.com/JuliaReach/LazySets.jl/pull/3470))
 - Make test conditional on `IntervalArithmetic` version ([#3477](https://github.com/JuliaReach/LazySets.jl/pull/3477))
 - Run doctests when building docs instead of tests ([#3478](https://github.com/JuliaReach/LazySets.jl/pull/3478))
+- Add Aqua badge ([#3453](https://github.com/JuliaReach/LazySets.jl/pull/3453))
