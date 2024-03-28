@@ -13,17 +13,18 @@ Contributors for this release:
 
 #### Features
 
-- `cartesian_product` for `SparsePolynomialZonotope` ([#3438](https://github.com/JuliaReach/LazySets.jl/pull/3438))
-- `translate` for most lazy operations ([#3474](https://github.com/JuliaReach/LazySets.jl/pull/3474))
-- Remove redundant generators in `Zonotope` overapproximations of Taylor model and `SparsePolynomialZonotope` ([#3446](https://github.com/JuliaReach/LazySets.jl/pull/3446))
-- `reduce_order` for `Zonotope` with static matrix ([#3467](https://github.com/JuliaReach/LazySets.jl/pull/3467), [#3476](https://github.com/JuliaReach/LazySets.jl/pull/3476))
+- Add `cartesian_product` for `SparsePolynomialZonotope` ([#3438](https://github.com/JuliaReach/LazySets.jl/pull/3438))
+- Add `translate` for most lazy operations ([#3474](https://github.com/JuliaReach/LazySets.jl/pull/3474))
+- Add `reduce_order` for `Zonotope` with static matrix ([#3467](https://github.com/JuliaReach/LazySets.jl/pull/3467), [#3476](https://github.com/JuliaReach/LazySets.jl/pull/3476))
 - Add `overapproximate` of zonotopic unions with `Zonotope` ([#3458](https://github.com/JuliaReach/LazySets.jl/pull/3458))
+- Add `convert` methods for `HPolytope`/`HPolyhedron` with fixed vector type ([#3466](https://github.com/JuliaReach/LazySets.jl/pull/3466))
+- Add `decompose` for fixed target type (with overapproximation) ([#3468](https://github.com/JuliaReach/LazySets.jl/pull/3468))
 
 #### Enhancements
 
+- Remove redundant generators in `Zonotope` overapproximations of Taylor model and `SparsePolynomialZonotope` ([#3446](https://github.com/JuliaReach/LazySets.jl/pull/3446))
 - Fix unbound args ([#3461](https://github.com/JuliaReach/LazySets.jl/pull/3461))
 - Fix piracies (`<=`, `activate_assertions`, `deactivate_assertions`, `rand`) ([#3462](https://github.com/JuliaReach/LazySets.jl/pull/3462), [#3463](https://github.com/JuliaReach/LazySets.jl/pull/3463), [#3481](https://github.com/JuliaReach/LazySets.jl/pull/3481))
-- Add `convert` methods for `HPolytope`/`HPolyhedron` with fixed vector type ([#3466](https://github.com/JuliaReach/LazySets.jl/pull/3466))
 - Revise `rectify` of polyhedra (filter out empty sets) ([#3469](https://github.com/JuliaReach/LazySets.jl/pull/3469), [#3479](https://github.com/JuliaReach/LazySets.jl/pull/3479))
 
 #### Bug fixes
