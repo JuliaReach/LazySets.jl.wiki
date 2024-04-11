@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Add missing `convert` methods for `HPolytope`/`HPolyhedron` ([#3491](https://github.com/JuliaReach/LazySets.jl/pull/3491))
 
 #### Internal changes
 
