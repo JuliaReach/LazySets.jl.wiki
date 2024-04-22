@@ -14,10 +14,12 @@ Contributors for this release:
 #### Features
 
 - `convert` between `SparsePolynomialZonotope` and Taylor model ([#3447](https://github.com/JuliaReach/LazySets.jl/pull/3447))
+- `convert` from zonotopic set to `Hyperrectangle` ([#3484](https://github.com/JuliaReach/LazySets.jl/pull/3484))
 
 #### Enhancements
 
 - Replace `Integer` by `Int` ([#3443](https://github.com/JuliaReach/LazySets.jl/pull/3443))
+- Generalize order-reducing `overapproximate` method ([#3444](https://github.com/JuliaReach/LazySets.jl/pull/3444))
 
 #### Bug fixes
 
