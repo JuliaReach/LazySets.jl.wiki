@@ -28,4 +28,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Bring back `IntervalConstraintProgramming` in tests ([#3482](https://github.com/JuliaReach/LazySets.jl/pull/3482))
