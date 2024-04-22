@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Replace `Integer` by `Int` ([#3443](https://github.com/JuliaReach/LazySets.jl/pull/3443))
 
 #### Bug fixes
 
