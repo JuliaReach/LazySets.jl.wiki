@@ -23,6 +23,7 @@ Contributors for this release:
 - Generalize order-reducing `overapproximate` method ([#3444](https://github.com/JuliaReach/LazySets.jl/pull/3444))
 - Use exact LP solver for sets represented with integers ([#3486](https://github.com/JuliaReach/LazySets.jl/pull/3486))
 - Let binary `convex_hull` with `EmptySet` fall back to the unary method ([#3500](https://github.com/JuliaReach/LazySets.jl/pull/3500))
+- Outsource documentation to new `API` module ([#3497](https://github.com/JuliaReach/LazySets.jl/pull/3497))
 
 #### Bug fixes
 
