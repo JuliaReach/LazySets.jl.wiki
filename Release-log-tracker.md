@@ -13,14 +13,16 @@ Contributors for this release:
 
 #### Features
 
-- `convert` between `SparsePolynomialZonotope` and Taylor model ([#3447](https://github.com/JuliaReach/LazySets.jl/pull/3447), [#3498](https://github.com/JuliaReach/LazySets.jl/pull/3498))
-- `convert` from zonotopic set to `Hyperrectangle` ([#3484](https://github.com/JuliaReach/LazySets.jl/pull/3484))
+- Add `convert` between `SparsePolynomialZonotope` and Taylor model ([#3447](https://github.com/JuliaReach/LazySets.jl/pull/3447), [#3498](https://github.com/JuliaReach/LazySets.jl/pull/3498))
+- Add `convert` from zonotopic set to `Hyperrectangle` ([#3484](https://github.com/JuliaReach/LazySets.jl/pull/3484))
+- Add `isempty` and `convex_hull` for `Polygon` ([#3499](https://github.com/JuliaReach/LazySets.jl/pull/3499))
 
 #### Enhancements
 
 - Replace `Integer` by `Int` ([#3443](https://github.com/JuliaReach/LazySets.jl/pull/3443))
 - Generalize order-reducing `overapproximate` method ([#3444](https://github.com/JuliaReach/LazySets.jl/pull/3444))
 - Use exact LP solver for sets represented with integers ([#3486](https://github.com/JuliaReach/LazySets.jl/pull/3486))
+- Let binary `convex_hull` with `EmptySet` fall back to the unary method ([#3500](https://github.com/JuliaReach/LazySets.jl/pull/3500))
 
 #### Bug fixes
 
