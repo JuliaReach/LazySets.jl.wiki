@@ -33,3 +33,4 @@ Contributors for this release:
 
 - Bring back `IntervalConstraintProgramming` in tests ([#3482](https://github.com/JuliaReach/LazySets.jl/pull/3482))
 - Use Unicode symbols in documentation ([#3496](https://github.com/JuliaReach/LazySets.jl/pull/3496))
+- Bump compat for `Makie` v0.21 in tests ([#3508](https://github.com/JuliaReach/LazySets.jl/pull/3508))
