@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Outsource `basetype` to ReachabilityBase (this is technically breaking but was not meant to be part of the API) ([#3503](https://github.com/JuliaReach/LazySets.jl/pull/3503))
 
 #### Features
 
@@ -18,6 +18,8 @@ Contributors for this release:
 - Add `convert` from zonotopic set to `Hyperrectangle` ([#3484](https://github.com/JuliaReach/LazySets.jl/pull/3484))
 - Add `permute` for `Zonotope` ([#3485](https://github.com/JuliaReach/LazySets.jl/pull/3485))
 - Add `permute` for `HalfSpace`, `HPolytope`, `HPolyhedron` ([#3487](https://github.com/JuliaReach/LazySets.jl/pull/3487))
+- `minkowski_sum` for `SparsePolynomialZonotope` and zonotopic set ([#3493](https://github.com/JuliaReach/LazySets.jl/pull/3493))
+- `extrema` approximation for `SparsePolynomialZonotope` ([#3494](https://github.com/JuliaReach/LazySets.jl/pull/3494))
 - Add `isempty` and `convex_hull` for `Polygon` ([#3499](https://github.com/JuliaReach/LazySets.jl/pull/3499))
 - Non-uniform `split` for hyperrectangles ([#3505](https://github.com/JuliaReach/LazySets.jl/pull/3505))
 
@@ -42,4 +44,3 @@ Contributors for this release:
 - Bring back `IntervalConstraintProgramming` in tests ([#3482](https://github.com/JuliaReach/LazySets.jl/pull/3482))
 - Use Unicode symbols in documentation ([#3496](https://github.com/JuliaReach/LazySets.jl/pull/3496))
 - Bump compat for `Makie` v0.21 in tests ([#3508](https://github.com/JuliaReach/LazySets.jl/pull/3508))
-- Outsource `basetype` to ReachabilityBase ([#3503](https://github.com/JuliaReach/LazySets.jl/pull/3503))
