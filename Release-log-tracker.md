@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Added `MatrixSets` with `MatrixZonotope` (not exported; planned to be outsourced later) ([#3510](https://github.com/JuliaReach/LazySets.jl/pull/3510))
 
 #### Enhancements
 
