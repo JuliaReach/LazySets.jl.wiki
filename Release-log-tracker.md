@@ -20,11 +20,13 @@ Contributors for this release:
 
 - Make `Interval`'s `diameter` consistent with `radius` ([#3514](https://github.com/JuliaReach/LazySets.jl/pull/3514))
 - Add `radius` for `Interval` ([#3515](https://github.com/JuliaReach/LazySets.jl/pull/3515))
-- Revise and test `convert` to `Interval` ([#](https://github.com/JuliaReach/LazySets.jl/pull/))
+- Revise and test `convert` to `Interval` ([#3517](https://github.com/JuliaReach/LazySets.jl/pull/3517))
+- Add space in error message ([#3523](https://github.com/JuliaReach/LazySets.jl/pull/3523))
+- Revise `translate` and `translate!` ([#3525](https://github.com/JuliaReach/LazySets.jl/pull/3525))
 
 #### Bug fixes
 
-- 
+- Export missing function `permute` ([#3521](https://github.com/JuliaReach/LazySets.jl/pull/3521))
 
 #### Internal changes
 
@@ -32,3 +34,4 @@ Contributors for this release:
 - Remove `mince` import ([#3516](https://github.com/JuliaReach/LazySets.jl/pull/3516))
 - More tests for `split` of `Interval` ([#3518](https://github.com/JuliaReach/LazySets.jl/pull/3518))
 - Tests for `issubset` between `Interval`s ([#3519](https://github.com/JuliaReach/LazySets.jl/pull/3519))
+- Fix `Array` package source in tests ([#3524](https://github.com/JuliaReach/LazySets.jl/pull/3524))
