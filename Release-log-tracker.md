@@ -15,6 +15,7 @@ Contributors for this release:
 
 - Add `MatrixSets` with `MatrixZonotope` (not exported; planned to be outsourced later) ([#3510](https://github.com/JuliaReach/LazySets.jl/pull/3510))
 - Add `center` to `API` module ([#3513](https://github.com/JuliaReach/LazySets.jl/pull/3513))
+- Outsource `Interval` to its own module ([#3520](https://github.com/JuliaReach/LazySets.jl/pull/3520))
 
 #### Enhancements
 
