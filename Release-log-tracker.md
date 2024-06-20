@@ -36,3 +36,5 @@ Contributors for this release:
 - More tests for `split` of `Interval` ([#3518](https://github.com/JuliaReach/LazySets.jl/pull/3518))
 - Tests for `issubset` between `Interval`s ([#3519](https://github.com/JuliaReach/LazySets.jl/pull/3519))
 - Fix `Array` package source in tests ([#3524](https://github.com/JuliaReach/LazySets.jl/pull/3524))
+- Allow passing `nothing` argument to tests ([#3522](https://github.com/JuliaReach/LazySets.jl/pull/3522))
+- Move API in docs ([#3527](https://github.com/JuliaReach/LazySets.jl/pull/3527))
