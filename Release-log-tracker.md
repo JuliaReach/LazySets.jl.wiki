@@ -29,6 +29,7 @@ Contributors for this release:
 - Add space in error message ([#3523](https://github.com/JuliaReach/LazySets.jl/pull/3523))
 - Revise `translate` and `translate!` ([#3525](https://github.com/JuliaReach/LazySets.jl/pull/3525))
 - Support `is_interior_point` for mixed numeric types ([#3526](https://github.com/JuliaReach/LazySets.jl/pull/3526))
+- Support ReachabilityBase v0.3 ([#3537](https://github.com/JuliaReach/LazySets.jl/pull/3537))
 
 #### Bug fixes
 
