@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Allow SymEngine v0.12 ([#3541](https://github.com/JuliaReach/LazySets.jl/pull/3541))
 
 #### Bug fixes
 
