@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Temporary fix for Symbolics doctest ([#3542](https://github.com/JuliaReach/LazySets.jl/pull/3542))
