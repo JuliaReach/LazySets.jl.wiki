@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Allow SymEngine v0.12 ([#3541](https://github.com/JuliaReach/LazySets.jl/pull/3541))
+- Make all `API` functions available in `IntervalModule` & `EmptySetModule` ([#3545](https://github.com/JuliaReach/LazySets.jl/pull/3545))
 
 #### Bug fixes
 
@@ -26,3 +27,4 @@ Contributors for this release:
 #### Internal changes
 
 - Temporary fix for Symbolics doctest ([#3542](https://github.com/JuliaReach/LazySets.jl/pull/3542))
+- Add space in error message ([#3544](https://github.com/JuliaReach/LazySets.jl/pull/3544))
