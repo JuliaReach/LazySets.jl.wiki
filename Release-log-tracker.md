@@ -28,3 +28,4 @@ Contributors for this release:
 
 - Temporary fix for Symbolics doctest ([#3542](https://github.com/JuliaReach/LazySets.jl/pull/3542))
 - Add space in error message ([#3544](https://github.com/JuliaReach/LazySets.jl/pull/3544))
+- Define `AbstractBallp` interface functions ([#3546](https://github.com/JuliaReach/LazySets.jl/pull/3546))
