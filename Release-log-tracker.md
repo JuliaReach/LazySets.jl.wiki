@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add more and better operations for `Interval` ([#3533](https://github.com/JuliaReach/LazySets.jl/pull/3533))
 
 #### Enhancements
 
