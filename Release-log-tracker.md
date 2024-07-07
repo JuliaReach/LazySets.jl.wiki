@@ -19,6 +19,10 @@ Contributors for this release:
 
 - Allow SymEngine v0.12 ([#3541](https://github.com/JuliaReach/LazySets.jl/pull/3541))
 - Make all `API` functions available in `IntervalModule` & `EmptySetModule` ([#3545](https://github.com/JuliaReach/LazySets.jl/pull/3545))
+- Outsource `Ball1` to its own module ([#3547](https://github.com/JuliaReach/LazySets.jl/pull/3547))
+- Outsource `Ball2` to its own module ([#3549](https://github.com/JuliaReach/LazySets.jl/pull/3549))
+- Outsource `BallInf` to its own module ([#3550](https://github.com/JuliaReach/LazySets.jl/pull/3550))
+- Outsource `Ballp` to its own module ([#3548](https://github.com/JuliaReach/LazySets.jl/pull/3548))
 
 #### Bug fixes
 
