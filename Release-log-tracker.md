@@ -39,3 +39,4 @@ Contributors for this release:
 - Define `AbstractBallp` interface functions ([#3546](https://github.com/JuliaReach/LazySets.jl/pull/3546))
 - Define `AbstractSingleton` interface function ([#3560](https://github.com/JuliaReach/LazySets.jl/pull/3560))
 - Update docs ([#3559](https://github.com/JuliaReach/LazySets.jl/pull/3559))
+- Add option for shorter tests, used in PkgEval ([#3563](https://github.com/JuliaReach/LazySets.jl/pull/3563))
