@@ -23,6 +23,10 @@ Contributors for this release:
 - Outsource `Ball2` to its own module ([#3549](https://github.com/JuliaReach/LazySets.jl/pull/3549))
 - Outsource `BallInf` to its own module ([#3550](https://github.com/JuliaReach/LazySets.jl/pull/3550))
 - Outsource `Ballp` to its own module ([#3548](https://github.com/JuliaReach/LazySets.jl/pull/3548))
+- Outsource `Ellipsoid` to its own module ([#3555](https://github.com/JuliaReach/LazySets.jl/pull/3555))
+- Outsource `LineSegment` to its own module ([#3556](https://github.com/JuliaReach/LazySets.jl/pull/3556))
+- Outsource `ZeroSet` to its own module ([#3557](https://github.com/JuliaReach/LazySets.jl/pull/3557))
+- Outsource `Singleton` to its own module ([#3558](https://github.com/JuliaReach/LazySets.jl/pull/3558))
 
 #### Bug fixes
 
