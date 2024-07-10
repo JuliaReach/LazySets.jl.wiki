@@ -27,6 +27,7 @@ Contributors for this release:
 - Outsource `LineSegment` to its own module ([#3556](https://github.com/JuliaReach/LazySets.jl/pull/3556))
 - Outsource `ZeroSet` to its own module ([#3557](https://github.com/JuliaReach/LazySets.jl/pull/3557))
 - Outsource `Singleton` to its own module ([#3558](https://github.com/JuliaReach/LazySets.jl/pull/3558))
+- Outsource `Universe` to its own module ([#3564](https://github.com/JuliaReach/LazySets.jl/pull/3564))
 
 #### Bug fixes
 
