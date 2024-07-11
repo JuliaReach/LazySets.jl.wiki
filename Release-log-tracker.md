@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Outsource `Line` to its own module ([#3566](https://github.com/JuliaReach/LazySets.jl/pull/3566))
 
 #### Bug fixes
 
