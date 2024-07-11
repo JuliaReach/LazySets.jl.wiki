@@ -25,4 +25,5 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Add test for non-square `linear_map` of `Interval` ([#3568](https://github.com/JuliaReach/LazySets.jl/pull/3568))
+- Fix docs error ([#3569](https://github.com/JuliaReach/LazySets.jl/pull/3569))
