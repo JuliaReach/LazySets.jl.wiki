@@ -24,6 +24,7 @@ Contributors for this release:
 - Outsource `SparsePolynomialZonotope` to its own module ([#3575](https://github.com/JuliaReach/LazySets.jl/pull/3575))
 - Outsource `Line2D` to its own module ([#3577](https://github.com/JuliaReach/LazySets.jl/pull/3577))
 - Outsource `HParallelotope` to its own module ([#3579](https://github.com/JuliaReach/LazySets.jl/pull/3579))
+- Outsource `Tetrahedron` to its own module ([#3580](https://github.com/JuliaReach/LazySets.jl/pull/3580))
 
 #### Bug fixes
 
