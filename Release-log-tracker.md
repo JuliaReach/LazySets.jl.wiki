@@ -21,6 +21,7 @@ Contributors for this release:
 - Add `AbstractPolynomialZonotope` interface functions and implement for `SimpleSparsePolynomialZonotope` ([#3570](https://github.com/JuliaReach/LazySets.jl/pull/3570))
 - Outsource `DensePolynomialZonotope` to its own module ([#3571](https://github.com/JuliaReach/LazySets.jl/pull/3571))
 - Outsource `SimpleSparsePolynomialZonotope` to its own module ([#3573](https://github.com/JuliaReach/LazySets.jl/pull/3573))
+- Update `AbstractPolynomialZonotope` interface functions; add `AbstractSparsePolynomialZonotope` interface ([#3574](https://github.com/JuliaReach/LazySets.jl/pull/3574))
 
 #### Bug fixes
 
