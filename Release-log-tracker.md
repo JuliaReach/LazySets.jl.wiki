@@ -20,10 +20,11 @@ Contributors for this release:
 - Outsource `Line` to its own module ([#3566](https://github.com/JuliaReach/LazySets.jl/pull/3566))
 - Add `AbstractPolynomialZonotope` interface functions and implement for `SimpleSparsePolynomialZonotope` ([#3570](https://github.com/JuliaReach/LazySets.jl/pull/3570))
 - Outsource `DensePolynomialZonotope` to its own module ([#3571](https://github.com/JuliaReach/LazySets.jl/pull/3571))
+- Outsource `SimpleSparsePolynomialZonotope` to its own module ([#3573](https://github.com/JuliaReach/LazySets.jl/pull/3573))
 
 #### Bug fixes
 
-- 
+- Do not export internal function ([#3572](https://github.com/JuliaReach/LazySets.jl/pull/3572))
 
 #### Internal changes
 
