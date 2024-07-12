@@ -23,6 +23,7 @@ Contributors for this release:
 - Outsource `SimpleSparsePolynomialZonotope` to its own module ([#3573](https://github.com/JuliaReach/LazySets.jl/pull/3573), [#3578](https://github.com/JuliaReach/LazySets.jl/pull/3578))
 - Outsource `SparsePolynomialZonotope` to its own module ([#3575](https://github.com/JuliaReach/LazySets.jl/pull/3575))
 - Outsource `Line2D` to its own module ([#3577](https://github.com/JuliaReach/LazySets.jl/pull/3577))
+- Outsource `HParallelotope` to its own module ([#3579](https://github.com/JuliaReach/LazySets.jl/pull/3579))
 
 #### Bug fixes
 
