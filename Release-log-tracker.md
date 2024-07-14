@@ -26,6 +26,7 @@ Contributors for this release:
 - Outsource `HParallelotope` to its own module ([#3579](https://github.com/JuliaReach/LazySets.jl/pull/3579))
 - Outsource `Tetrahedron` to its own module ([#3580](https://github.com/JuliaReach/LazySets.jl/pull/3580))
 - Outsource `Polygon` to its own module ([#3581](https://github.com/JuliaReach/LazySets.jl/pull/3581))
+- Outsource `VPolytope` to its own module ([#3582](https://github.com/JuliaReach/LazySets.jl/pull/3582))
 
 #### Bug fixes
 
