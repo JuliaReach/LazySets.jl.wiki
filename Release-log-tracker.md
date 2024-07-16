@@ -31,6 +31,7 @@ Contributors for this release:
 - Outsource `VPolygon` to its own module ([#3584](https://github.com/JuliaReach/LazySets.jl/pull/3584))
 - Outsource `Star` to its own module ([#3585](https://github.com/JuliaReach/LazySets.jl/pull/3585))
 - Outsource `Hyperrectangle` to its own module ([#3587](https://github.com/JuliaReach/LazySets.jl/pull/3587))
+- Outsource `HPolyhedron` to its own module ([#3589](https://github.com/JuliaReach/LazySets.jl/pull/3589))
 
 #### Bug fixes
 
