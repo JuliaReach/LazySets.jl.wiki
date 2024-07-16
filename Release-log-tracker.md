@@ -30,6 +30,7 @@ Contributors for this release:
 - Outsource `HPolytope` to its own module ([#3583](https://github.com/JuliaReach/LazySets.jl/pull/3583))
 - Outsource `VPolygon` to its own module ([#3584](https://github.com/JuliaReach/LazySets.jl/pull/3584))
 - Outsource `Star` to its own module ([#3585](https://github.com/JuliaReach/LazySets.jl/pull/3585))
+- Outsource `Hyperrectangle` to its own module ([#3587](https://github.com/JuliaReach/LazySets.jl/pull/3587))
 
 #### Bug fixes
 
@@ -40,3 +41,4 @@ Contributors for this release:
 - Add test for non-square `linear_map` of `Interval` ([#3568](https://github.com/JuliaReach/LazySets.jl/pull/3568))
 - Fix docs error ([#3569](https://github.com/JuliaReach/LazySets.jl/pull/3569))
 - Add tests for SSPZ ([#3576](https://github.com/JuliaReach/LazySets.jl/pull/3576))
+- Add prefix `IA.` to `interval` in tests consistently ([#3586](https://github.com/JuliaReach/LazySets.jl/pull/3586))
