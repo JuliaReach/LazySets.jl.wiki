@@ -42,3 +42,4 @@ Contributors for this release:
 - Fix docs error ([#3569](https://github.com/JuliaReach/LazySets.jl/pull/3569))
 - Add tests for SSPZ ([#3576](https://github.com/JuliaReach/LazySets.jl/pull/3576))
 - Add prefix `IA.` to `interval` in tests consistently ([#3586](https://github.com/JuliaReach/LazySets.jl/pull/3586))
+- Replace `StaticArrays` by `StaticArraysCore` in `BallInfModule` ([#3588](https://github.com/JuliaReach/LazySets.jl/pull/3588))
