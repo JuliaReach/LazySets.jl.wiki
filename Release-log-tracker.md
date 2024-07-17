@@ -33,6 +33,7 @@ Contributors for this release:
 - Outsource `Hyperrectangle` to its own module ([#3587](https://github.com/JuliaReach/LazySets.jl/pull/3587))
 - Outsource `HPolyhedron` to its own module ([#3589](https://github.com/JuliaReach/LazySets.jl/pull/3589))
 - Outsource `Hyperplane` to its own module ([#3590](https://github.com/JuliaReach/LazySets.jl/pull/3590))
+- Outsource `HalfSpace` to its own module ([#3591](https://github.com/JuliaReach/LazySets.jl/pull/3591))
 
 #### Bug fixes
 
