@@ -35,6 +35,7 @@ Contributors for this release:
 - Outsource `Hyperplane` to its own module ([#3590](https://github.com/JuliaReach/LazySets.jl/pull/3590))
 - Outsource `HalfSpace` to its own module ([#3591](https://github.com/JuliaReach/LazySets.jl/pull/3591))
 - Outsource `HPolygon` to its own module ([#3593](https://github.com/JuliaReach/LazySets.jl/pull/3593))
+- Outsource `Zonotope` to its own module ([#3594](https://github.com/JuliaReach/LazySets.jl/pull/3594))
 
 #### Bug fixes
 
