@@ -51,3 +51,4 @@ Contributors for this release:
 - Some fixes for outsourced set types ([#3595](https://github.com/JuliaReach/LazySets.jl/pull/3595))
 - Fix namespace warnings in linter ([#3596](https://github.com/JuliaReach/LazySets.jl/pull/3596))
 - Resolve submodule dependencies via Requires ([#3597](https://github.com/JuliaReach/LazySets.jl/pull/3597))
+- Remove duplicate exports ([#3598](https://github.com/JuliaReach/LazySets.jl/pull/3598))
