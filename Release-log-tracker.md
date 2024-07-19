@@ -48,3 +48,4 @@ Contributors for this release:
 - Add tests for SSPZ ([#3576](https://github.com/JuliaReach/LazySets.jl/pull/3576))
 - Add prefix `IA.` to `interval` in tests consistently ([#3586](https://github.com/JuliaReach/LazySets.jl/pull/3586))
 - Replace `StaticArrays` by `StaticArraysCore` in `BallInfModule` ([#3588](https://github.com/JuliaReach/LazySets.jl/pull/3588))
+- Some fixes for outsourced set types ([#3595](https://github.com/JuliaReach/LazySets.jl/pull/3595))
