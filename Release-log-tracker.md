@@ -36,6 +36,13 @@ Contributors for this release:
 - Outsource `HalfSpace` to its own module ([#3591](https://github.com/JuliaReach/LazySets.jl/pull/3591))
 - Outsource `HPolygon` to its own module ([#3593](https://github.com/JuliaReach/LazySets.jl/pull/3593))
 - Outsource `Zonotope` to its own module ([#3594](https://github.com/JuliaReach/LazySets.jl/pull/3594))
+- Clean-up after outsourcing:
+   - Replace `StaticArrays` by `StaticArraysCore` in `BallInfModule` ([#3588](https://github.com/JuliaReach/LazySets.jl/pull/3588))
+   - Some fixes for outsourced set types ([#3595](https://github.com/JuliaReach/LazySets.jl/pull/3595))
+   - Resolve submodule dependencies via Requires ([#3597](https://github.com/JuliaReach/LazySets.jl/pull/3597), [#3602](https://github.com/JuliaReach/LazySets.jl/pull/3602))
+   - Remove duplicate exports ([#3598](https://github.com/JuliaReach/LazySets.jl/pull/3598))
+   - Outsource `convert` methods to set modules ([#3601](https://github.com/JuliaReach/LazySets.jl/pull/3601))
+   - Split Require functions for set types ([#3603](https://github.com/JuliaReach/LazySets.jl/pull/3603))
 
 #### Bug fixes
 
@@ -47,9 +54,4 @@ Contributors for this release:
 - Fix docs error ([#3569](https://github.com/JuliaReach/LazySets.jl/pull/3569))
 - Add tests for SSPZ ([#3576](https://github.com/JuliaReach/LazySets.jl/pull/3576))
 - Add prefix `IA.` to `interval` in tests consistently ([#3586](https://github.com/JuliaReach/LazySets.jl/pull/3586))
-- Replace `StaticArrays` by `StaticArraysCore` in `BallInfModule` ([#3588](https://github.com/JuliaReach/LazySets.jl/pull/3588))
-- Some fixes for outsourced set types ([#3595](https://github.com/JuliaReach/LazySets.jl/pull/3595))
 - Fix namespace warnings in linter ([#3596](https://github.com/JuliaReach/LazySets.jl/pull/3596))
-- Resolve submodule dependencies via Requires ([#3597](https://github.com/JuliaReach/LazySets.jl/pull/3597), [#3602](https://github.com/JuliaReach/LazySets.jl/pull/3602))
-- Remove duplicate exports ([#3598](https://github.com/JuliaReach/LazySets.jl/pull/3598))
-- Outsource `convert` methods to set modules ([#3601](https://github.com/JuliaReach/LazySets.jl/pull/3601))
