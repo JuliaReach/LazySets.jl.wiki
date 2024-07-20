@@ -42,7 +42,7 @@ Contributors for this release:
    - Resolve submodule dependencies via Requires ([#3597](https://github.com/JuliaReach/LazySets.jl/pull/3597), [#3602](https://github.com/JuliaReach/LazySets.jl/pull/3602))
    - Remove duplicate exports ([#3598](https://github.com/JuliaReach/LazySets.jl/pull/3598))
    - Outsource `convert` methods to set modules ([#3601](https://github.com/JuliaReach/LazySets.jl/pull/3601))
-   - Split Require functions for set types ([#3603](https://github.com/JuliaReach/LazySets.jl/pull/3603))
+   - Split Require functions for set modules ([#3603](https://github.com/JuliaReach/LazySets.jl/pull/3603))
 
 #### Bug fixes
 
