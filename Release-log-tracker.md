@@ -45,6 +45,8 @@ Contributors for this release:
    - Split Require functions for set modules ([#3603](https://github.com/JuliaReach/LazySets.jl/pull/3603))
    - Outsource binary operations to set modules ([#3604](https://github.com/JuliaReach/LazySets.jl/pull/3604))
    - Do not export internal functions from set modules ([#3605](https://github.com/JuliaReach/LazySets.jl/pull/3605))
+   - Move back `vertices_list` helper function from `ZonotopeModule` ([#3606](https://github.com/JuliaReach/LazySets.jl/pull/3606))
+   - Rename `load_*` functions in set modules ([#3607](https://github.com/JuliaReach/LazySets.jl/pull/3607))
 
 #### Bug fixes
 
