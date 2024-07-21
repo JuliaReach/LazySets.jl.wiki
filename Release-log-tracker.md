@@ -44,6 +44,7 @@ Contributors for this release:
    - Outsource `convert` methods to set modules ([#3601](https://github.com/JuliaReach/LazySets.jl/pull/3601))
    - Split Require functions for set modules ([#3603](https://github.com/JuliaReach/LazySets.jl/pull/3603))
    - Outsource binary operations to set modules ([#3604](https://github.com/JuliaReach/LazySets.jl/pull/3604))
+   - Do not export internal functions from set modules ([#3605](https://github.com/JuliaReach/LazySets.jl/pull/3605))
 
 #### Bug fixes
 
