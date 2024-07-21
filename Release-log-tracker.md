@@ -35,7 +35,7 @@ Contributors for this release:
 - Outsource `Hyperplane` to its own module ([#3590](https://github.com/JuliaReach/LazySets.jl/pull/3590))
 - Outsource `HalfSpace` to its own module ([#3591](https://github.com/JuliaReach/LazySets.jl/pull/3591))
 - Outsource `HPolygon` to its own module ([#3593](https://github.com/JuliaReach/LazySets.jl/pull/3593))
-- Outsource `Zonotope` to its own module ([#3594](https://github.com/JuliaReach/LazySets.jl/pull/3594))
+- Outsource `Zonotope` to its own module ([#3594](https://github.com/JuliaReach/LazySets.jl/pull/3594), [#3606](https://github.com/JuliaReach/LazySets.jl/pull/3606))
 - Clean-up after outsourcing:
    - Replace `StaticArrays` by `StaticArraysCore` in `BallInfModule` ([#3588](https://github.com/JuliaReach/LazySets.jl/pull/3588))
    - Some fixes for outsourced set types ([#3595](https://github.com/JuliaReach/LazySets.jl/pull/3595))
@@ -45,7 +45,6 @@ Contributors for this release:
    - Split Require functions for set modules ([#3603](https://github.com/JuliaReach/LazySets.jl/pull/3603))
    - Outsource binary operations to set modules ([#3604](https://github.com/JuliaReach/LazySets.jl/pull/3604))
    - Do not export internal functions from set modules ([#3605](https://github.com/JuliaReach/LazySets.jl/pull/3605))
-   - Move back `vertices_list` helper function from `ZonotopeModule` ([#3606](https://github.com/JuliaReach/LazySets.jl/pull/3606))
    - Rename `load_*` functions in set modules ([#3607](https://github.com/JuliaReach/LazySets.jl/pull/3607))
 
 #### Bug fixes
