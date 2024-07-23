@@ -50,6 +50,8 @@ Contributors for this release:
 #### Bug fixes
 
 - Do not export internal function ([#3572](https://github.com/JuliaReach/LazySets.jl/pull/3572))
+- Make `rand` of `Tetrahedron` consistent ([#3608](https://github.com/JuliaReach/LazySets.jl/pull/3608))
+- Fix `convert` of `HPolyhedron` from `Polyhedra.HRep` ([#3611](https://github.com/JuliaReach/LazySets.jl/pull/3611))
 
 #### Internal changes
 
