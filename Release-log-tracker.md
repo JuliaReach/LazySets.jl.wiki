@@ -52,6 +52,7 @@ Contributors for this release:
 - Do not export internal function ([#3572](https://github.com/JuliaReach/LazySets.jl/pull/3572))
 - Make `rand` of `Tetrahedron` consistent ([#3608](https://github.com/JuliaReach/LazySets.jl/pull/3608))
 - Fix `convert` of `HPolyhedron` from `Polyhedra.HRep` ([#3611](https://github.com/JuliaReach/LazySets.jl/pull/3611))
+- Rename and fix a pirating but unused `free_symbols` method (to `_free_symbols`) ([#3610](https://github.com/JuliaReach/LazySets.jl/pull/3610))
 
 #### Internal changes
 
@@ -60,3 +61,4 @@ Contributors for this release:
 - Add tests for SSPZ ([#3576](https://github.com/JuliaReach/LazySets.jl/pull/3576))
 - Add prefix `IA.` to `interval` in tests consistently ([#3586](https://github.com/JuliaReach/LazySets.jl/pull/3586))
 - Fix namespace warnings in linter ([#3596](https://github.com/JuliaReach/LazySets.jl/pull/3596))
+- Add tests for `SymEngine` code ([#3610](https://github.com/JuliaReach/LazySets.jl/pull/3610))
