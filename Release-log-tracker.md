@@ -50,6 +50,7 @@ Contributors for this release:
    - Remove redundant `_vertices_list` methods ([#3616](https://github.com/JuliaReach/LazySets.jl/pull/3616))
    - Clean up dependencies and reorder includes ([#3619](https://github.com/JuliaReach/LazySets.jl/pull/3619))
    - Add namespaces for linter warnings ([#3622](https://github.com/JuliaReach/LazySets.jl/pull/3622))
+   - Share `convert` code between `HPoly` ([#3624](https://github.com/JuliaReach/LazySets.jl/pull/3624))
 
 #### Bug fixes
 
