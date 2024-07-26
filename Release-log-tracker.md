@@ -46,6 +46,8 @@ Contributors for this release:
    - Outsource binary operations to set modules ([#3604](https://github.com/JuliaReach/LazySets.jl/pull/3604))
    - Do not export internal functions from set modules ([#3605](https://github.com/JuliaReach/LazySets.jl/pull/3605))
    - Rename `load_*` functions in set modules ([#3607](https://github.com/JuliaReach/LazySets.jl/pull/3607))
+   - Make `StarModule` independent of `HPolytopeModule` ([#3615](https://github.com/JuliaReach/LazySets.jl/pull/3615))
+   - Remove redundant `_vertices_list` methods ([#3616](https://github.com/JuliaReach/LazySets.jl/pull/3616))
 
 #### Bug fixes
 
