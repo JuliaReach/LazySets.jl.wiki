@@ -51,6 +51,7 @@ Contributors for this release:
    - Clean up dependencies and reorder includes ([#3619](https://github.com/JuliaReach/LazySets.jl/pull/3619))
    - Add namespaces for linter warnings ([#3622](https://github.com/JuliaReach/LazySets.jl/pull/3622))
    - Share `convert` code between `HPoly` ([#3624](https://github.com/JuliaReach/LazySets.jl/pull/3624))
+   - Share common `SymEngine` code ([#3626](https://github.com/JuliaReach/LazySets.jl/pull/3626))
 
 #### Bug fixes
 
