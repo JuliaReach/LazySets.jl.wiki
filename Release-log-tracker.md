@@ -52,6 +52,7 @@ Contributors for this release:
    - Add namespaces for linter warnings ([#3622](https://github.com/JuliaReach/LazySets.jl/pull/3622))
    - Share `convert` code between `HPoly` ([#3624](https://github.com/JuliaReach/LazySets.jl/pull/3624))
    - Share common `SymEngine` code ([#3626](https://github.com/JuliaReach/LazySets.jl/pull/3626))
+- Support `VPolygon` constructor from `SMatrix` ([#3632](https://github.com/JuliaReach/LazySets.jl/pull/3632))
 
 #### Bug fixes
 
