@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Adapt to Symbolics v6.1 (old versions are not supported anymore) ([#3637](https://github.com/JuliaReach/LazySets.jl/pull/3637))
+- Adapt to `Symbolics` v6.1 (old versions are not supported anymore) ([#3637](https://github.com/JuliaReach/LazySets.jl/pull/3637))
 
 #### Features
 
@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- Allow Symbolics v6.1 and SetProg v0.4 in tests ([#3637](https://github.com/JuliaReach/LazySets.jl/pull/3637))
+- Allow `Symbolics` v6.1 and `SetProg` v0.4 in tests ([#3637](https://github.com/JuliaReach/LazySets.jl/pull/3637))
