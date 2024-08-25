@@ -22,8 +22,9 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix `intersection` of `LineSegments` ([#3630](https://github.com/JuliaReach/LazySets.jl/pull/3630))
 
 #### Internal changes
 
 - Allow `Symbolics` v6.1 and `SetProg` v0.4 in tests ([#3637](https://github.com/JuliaReach/LazySets.jl/pull/3637))
+- Add commits since last release to README ([#3639](https://github.com/JuliaReach/LazySets.jl/pull/3639))
