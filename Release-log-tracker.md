@@ -11,6 +11,7 @@ Contributors for this release:
 
 - Adapt to `Symbolics` v6.1 (old versions are not supported anymore) ([#3637](https://github.com/JuliaReach/LazySets.jl/pull/3637))
 - Rename functions starting with `is_` consistently; in particular, rename `is_polyhedral` → `ispolyhedral` and `is_hyperplanar` → `ishyperplanar` ([#3627](https://github.com/JuliaReach/LazySets.jl/pull/3627))
+- Remove `RotatedHyperrectangle` ([#3592](https://github.com/JuliaReach/LazySets.jl/pull/3592))
 
 #### Features
 
