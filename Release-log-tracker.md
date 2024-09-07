@@ -12,6 +12,7 @@ Contributors for this release:
 - Adapt to `Symbolics` v6.1 (old versions are not supported anymore) ([#3637](https://github.com/JuliaReach/LazySets.jl/pull/3637))
 - Rename functions starting with `is_` consistently; in particular, rename `is_polyhedral` → `ispolyhedral` and `is_hyperplanar` → `ishyperplanar` ([#3627](https://github.com/JuliaReach/LazySets.jl/pull/3627))
 - Remove `RotatedHyperrectangle` ([#3592](https://github.com/JuliaReach/LazySets.jl/pull/3592))
+- Disallow `box_approximation` for unbounded sets ([#3553](https://github.com/JuliaReach/LazySets.jl/pull/3553))
 
 #### Features
 
@@ -29,3 +30,6 @@ Contributors for this release:
 
 - Allow `Symbolics` v6.1 and `SetProg` v0.4 in tests ([#3637](https://github.com/JuliaReach/LazySets.jl/pull/3637))
 - Add commits since last release to README ([#3639](https://github.com/JuliaReach/LazySets.jl/pull/3639))
+- Merge metaprogramming loops ([#3613](https://github.com/JuliaReach/LazySets.jl/pull/3613))
+- Rename and move helper function `arg_minmax` ([#3621](https://github.com/JuliaReach/LazySets.jl/pull/3621))
+- Remove unused function `minmax` ([#3620](https://github.com/JuliaReach/LazySets.jl/pull/3620))
