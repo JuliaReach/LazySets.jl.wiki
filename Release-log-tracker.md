@@ -34,3 +34,4 @@ Contributors for this release:
 - Merge metaprogramming loops ([#3613](https://github.com/JuliaReach/LazySets.jl/pull/3613))
 - Rename and move helper function `arg_minmax` ([#3621](https://github.com/JuliaReach/LazySets.jl/pull/3621))
 - Remove unused function `minmax` ([#3620](https://github.com/JuliaReach/LazySets.jl/pull/3620))
+- Split `convert.jl` into smaller files ([#3618](https://github.com/JuliaReach/LazySets.jl/pull/3618))
