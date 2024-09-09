@@ -20,7 +20,8 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add polyhedral check for `complement` method ([#3562](https://github.com/JuliaReach/LazySets.jl/pull/3562))
+- Avoid repeated creation of `zero_box`/`sym_box` ([#3609](https://github.com/JuliaReach/LazySets.jl/pull/3609))
 
 #### Bug fixes
 
