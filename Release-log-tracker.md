@@ -16,7 +16,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add general case to `linear_map` of `Hyperplane` ([#3612](https://github.com/JuliaReach/LazySets.jl/pull/3612))
 
 #### Enhancements
 
