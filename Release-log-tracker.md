@@ -35,3 +35,4 @@ Contributors for this release:
 - Rename and move helper function `arg_minmax` ([#3621](https://github.com/JuliaReach/LazySets.jl/pull/3621))
 - Remove unused function `minmax` ([#3620](https://github.com/JuliaReach/LazySets.jl/pull/3620))
 - Split `convert.jl` into smaller files ([#3618](https://github.com/JuliaReach/LazySets.jl/pull/3618))
+- Allow IntervalMatrices v0.11 in tests ([#3643](https://github.com/JuliaReach/LazySets.jl/pull/3643))
