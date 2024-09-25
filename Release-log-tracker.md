@@ -13,6 +13,7 @@ Contributors for this release:
 - Rename functions starting with `is_` consistently; in particular, rename `is_polyhedral` → `ispolyhedral` and `is_hyperplanar` → `ishyperplanar` ([#3627](https://github.com/JuliaReach/LazySets.jl/pull/3627))
 - Remove `RotatedHyperrectangle` ([#3592](https://github.com/JuliaReach/LazySets.jl/pull/3592))
 - Disallow `box_approximation` for unbounded sets ([#3553](https://github.com/JuliaReach/LazySets.jl/pull/3553))
+- Remove `+` and `-` methods for `Interval` ([#3614](https://github.com/JuliaReach/LazySets.jl/pull/3614))
 
 #### Features
 
