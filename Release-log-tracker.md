@@ -37,3 +37,5 @@ Contributors for this release:
 - Remove unused function `minmax` ([#3620](https://github.com/JuliaReach/LazySets.jl/pull/3620))
 - Split `convert.jl` into smaller files ([#3618](https://github.com/JuliaReach/LazySets.jl/pull/3618))
 - Allow IntervalMatrices v0.11 in tests ([#3643](https://github.com/JuliaReach/LazySets.jl/pull/3643))
+- Fix invalidations CI run ([#3646](https://github.com/JuliaReach/LazySets.jl/pull/3646))
+- Use `Aqua` v0.8.9 to test only for local ambiguities ([#3645](https://github.com/JuliaReach/LazySets.jl/pull/3645))
