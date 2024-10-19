@@ -39,3 +39,4 @@ Contributors for this release:
 - Allow IntervalMatrices v0.11 in tests ([#3643](https://github.com/JuliaReach/LazySets.jl/pull/3643))
 - Fix invalidations CI run ([#3646](https://github.com/JuliaReach/LazySets.jl/pull/3646))
 - Use `Aqua` v0.8.9 to test only for local ambiguities ([#3645](https://github.com/JuliaReach/LazySets.jl/pull/3645))
+- Update doctest for Julia v1.11 ([#3647](https://github.com/JuliaReach/LazySets.jl/pull/3647))
