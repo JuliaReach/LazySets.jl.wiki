@@ -14,10 +14,12 @@ Contributors for this release:
 - Remove `RotatedHyperrectangle` ([#3592](https://github.com/JuliaReach/LazySets.jl/pull/3592))
 - Disallow `box_approximation` for unbounded sets ([#3553](https://github.com/JuliaReach/LazySets.jl/pull/3553))
 - Remove `+` and `-` methods for `Interval` ([#3614](https://github.com/JuliaReach/LazySets.jl/pull/3614))
+- Let `remove_redundant_constraints` return an empty list if infeasible ([#3623](https://github.com/JuliaReach/LazySets.jl/pull/3623))
 
 #### Features
 
 - Add general case to `linear_map` of `Hyperplane` ([#3612](https://github.com/JuliaReach/LazySets.jl/pull/3612))
+- Add point in `Polygon` check ([#3628](https://github.com/JuliaReach/LazySets.jl/pull/3628))
 
 #### Enhancements
 
@@ -40,3 +42,4 @@ Contributors for this release:
 - Fix invalidations CI run ([#3646](https://github.com/JuliaReach/LazySets.jl/pull/3646))
 - Use `Aqua` v0.8.9 to test only for local ambiguities ([#3645](https://github.com/JuliaReach/LazySets.jl/pull/3645))
 - Update doctest for Julia v1.11 ([#3647](https://github.com/JuliaReach/LazySets.jl/pull/3647))
+- Bump codecov/codecov-action from 4 to 5 ([#3648](https://github.com/JuliaReach/LazySets.jl/pull/3648))
