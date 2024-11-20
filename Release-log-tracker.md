@@ -25,12 +25,15 @@ Contributors for this release:
 
 - Add polyhedral check for `complement` method ([#3562](https://github.com/JuliaReach/LazySets.jl/pull/3562))
 - Avoid repeated creation of `zero_box`/`sym_box` ([#3609](https://github.com/JuliaReach/LazySets.jl/pull/3609))
+- Remove redundant `convert` methods ([#3561](https://github.com/JuliaReach/LazySets.jl/pull/3561))
+- Fast `low`/`high`/`extrema` for polyhedra ([#3617](https://github.com/JuliaReach/LazySets.jl/pull/3617))
 
 #### Bug fixes
 
 - Fix `intersection` of `LineSegments` ([#3630](https://github.com/JuliaReach/LazySets.jl/pull/3630))
 - Fix `VPolygon` constructor in pre-v1.9 versions ([#3650](https://github.com/JuliaReach/LazySets.jl/pull/3650))
 - Fix `HPolytope` constructor with old `Symbolics` version ([#3651](https://github.com/JuliaReach/LazySets.jl/pull/3651))
+- Fix direction in alternative `Line` constructor ([#3567](https://github.com/JuliaReach/LazySets.jl/pull/3567))
 
 #### Internal changes
 
@@ -45,3 +48,4 @@ Contributors for this release:
 - Use `Aqua` v0.8.9 to test only for local ambiguities ([#3645](https://github.com/JuliaReach/LazySets.jl/pull/3645))
 - Update doctest for Julia v1.11 ([#3647](https://github.com/JuliaReach/LazySets.jl/pull/3647))
 - Bump codecov/codecov-action from 4 to 5 ([#3648](https://github.com/JuliaReach/LazySets.jl/pull/3648))
+- Revise documentation of `Interval` operations ([#3551](https://github.com/JuliaReach/LazySets.jl/pull/3551))
