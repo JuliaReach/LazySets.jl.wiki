@@ -50,3 +50,4 @@ Contributors for this release:
 - Bump codecov/codecov-action from 4 to 5 ([#3648](https://github.com/JuliaReach/LazySets.jl/pull/3648))
 - Revise documentation of `Interval` operations ([#3551](https://github.com/JuliaReach/LazySets.jl/pull/3551))
 - Make SymEngine tests robust for old Julia versions ([#3652](https://github.com/JuliaReach/LazySets.jl/pull/3652))
+- Use `hcat` in tests for old Julia versions ([#3653](https://github.com/JuliaReach/LazySets.jl/pull/3653))
