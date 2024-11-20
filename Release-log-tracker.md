@@ -29,6 +29,8 @@ Contributors for this release:
 #### Bug fixes
 
 - Fix `intersection` of `LineSegments` ([#3630](https://github.com/JuliaReach/LazySets.jl/pull/3630))
+- Fix `VPolygon` constructor in pre-v1.9 versions ([#3650](https://github.com/JuliaReach/LazySets.jl/pull/3650))
+- Fix `HPolytope` constructor with old `Symbolics` version ([#3651](https://github.com/JuliaReach/LazySets.jl/pull/3651))
 
 #### Internal changes
 
