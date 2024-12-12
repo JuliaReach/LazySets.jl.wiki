@@ -21,6 +21,8 @@ Contributors for this release:
 - Check dimensionality in `VPolygon` constructor ([#3658](https://github.com/JuliaReach/LazySets.jl/pull/3658))
 - Check dimensionality in `Tetrahedron` constructor ([#3659](https://github.com/JuliaReach/LazySets.jl/pull/3659))
 - Generalize `DensePolynomialZonotope` constructor ([#3660](https://github.com/JuliaReach/LazySets.jl/pull/3660))
+- Add unary `convex_hull` for `EmptySet` ([#3663](https://github.com/JuliaReach/LazySets.jl/pull/3663))
+- `EmptySet` operations now throw `ArgumentError`s ([#3663](https://github.com/JuliaReach/LazySets.jl/pull/3663))
 
 #### Bug fixes
 
@@ -28,4 +30,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Remove redundant API docs for `EmptySet` ([#3663](https://github.com/JuliaReach/LazySets.jl/pull/3663))
