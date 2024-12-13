@@ -21,7 +21,7 @@ Contributors for this release:
 - Check dimensionality in `VPolygon` constructor ([#3658](https://github.com/JuliaReach/LazySets.jl/pull/3658))
 - Check dimensionality in `Tetrahedron` constructor ([#3659](https://github.com/JuliaReach/LazySets.jl/pull/3659))
 - Generalize `DensePolynomialZonotope` constructor ([#3660](https://github.com/JuliaReach/LazySets.jl/pull/3660))
-- Small improvements for `EmptySet` ([#3663](https://github.com/JuliaReach/LazySets.jl/pull/3663), [#3664](https://github.com/JuliaReach/LazySets.jl/pull/3664), [#3665](https://github.com/JuliaReach/LazySets.jl/pull/3665))
+- Small improvements for `EmptySet` ([#3663](https://github.com/JuliaReach/LazySets.jl/pull/3663), [#3664](https://github.com/JuliaReach/LazySets.jl/pull/3664), [#3665](https://github.com/JuliaReach/LazySets.jl/pull/3665), [#3666](https://github.com/JuliaReach/LazySets.jl/pull/3666))
    - more efficient implementations of `surface`, `exponential_map`, `is_interior_point`, `isapprox`, and unary `convex_hull`
    - let operations throw `ArgumentError`s instead of `ErrorException`s
    - unify binary operations, e.g., use the same assertions
