@@ -26,7 +26,7 @@ Contributors for this release:
    - operations now throw `ArgumentError`s
    - unify binary operations
    - `promote_type` in `linear_map`
-   - better error message for `cartesian_product` of two `EmptySet`s
+   - make `cartesian_product` of two `EmptySet`s work
 
 #### Bug fixes
 
