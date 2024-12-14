@@ -36,3 +36,4 @@ Contributors for this release:
 #### Internal changes
 
 - Remove redundant API docs for `EmptySet` ([#3663](https://github.com/JuliaReach/LazySets.jl/pull/3663))
+- Improve documentation of `exact_sum` and `linear_combination` ([#3669](https://github.com/JuliaReach/LazySets.jl/pull/3669))
