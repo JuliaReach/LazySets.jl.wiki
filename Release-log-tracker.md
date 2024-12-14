@@ -28,6 +28,7 @@ Contributors for this release:
    - use `promote_type` in `linear_map`
    - make `cartesian_product` of two `EmptySet`s work
    - add assertion for `in`
+- Default implementation for `exact_sum` ([#3670](https://github.com/JuliaReach/LazySets.jl/pull/3670))
 
 #### Bug fixes
 
@@ -37,3 +38,4 @@ Contributors for this release:
 
 - Remove redundant API docs for `EmptySet` ([#3663](https://github.com/JuliaReach/LazySets.jl/pull/3663))
 - Improve documentation of `exact_sum` and `linear_combination` ([#3669](https://github.com/JuliaReach/LazySets.jl/pull/3669))
+- Clarify corner case in `minkowski_difference` documentation ([#3671](https://github.com/JuliaReach/LazySets.jl/pull/3671))
