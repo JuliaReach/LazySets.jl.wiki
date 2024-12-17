@@ -43,3 +43,4 @@ Contributors for this release:
 - Improve documentation of `exact_sum` and `linear_combination` ([#3669](https://github.com/JuliaReach/LazySets.jl/pull/3669))
 - Clarify corner case in `minkowski_difference` documentation ([#3671](https://github.com/JuliaReach/LazySets.jl/pull/3671))
 - `Interval`: remove type parameter from signatures ([#3675](https://github.com/JuliaReach/LazySets.jl/pull/3675))
+- `EmptySet`: remove type parameter from signature ([#3680](https://github.com/JuliaReach/LazySets.jl/pull/3680))
