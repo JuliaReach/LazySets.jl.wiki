@@ -39,7 +39,7 @@ Contributors for this release:
 
 #### Internal changes
 
-- Revise documentation for several set types ([#3663](https://github.com/JuliaReach/LazySets.jl/pull/3663), [#3681](https://github.com/JuliaReach/LazySets.jl/pull/3681), [#3683](https://github.com/JuliaReach/LazySets.jl/pull/3683))
+- Revise documentation for several set types ([#3663](https://github.com/JuliaReach/LazySets.jl/pull/3663), [#3681](https://github.com/JuliaReach/LazySets.jl/pull/3681), [#3683](https://github.com/JuliaReach/LazySets.jl/pull/3683), [#3684](https://github.com/JuliaReach/LazySets.jl/pull/3684))
 - Improve documentation of `exact_sum` and `linear_combination` ([#3669](https://github.com/JuliaReach/LazySets.jl/pull/3669))
 - Clarify corner case in `minkowski_difference` documentation ([#3671](https://github.com/JuliaReach/LazySets.jl/pull/3671))
-- Remove type parameter from signatures ([#3675](https://github.com/JuliaReach/LazySets.jl/pull/3675), [#3680](https://github.com/JuliaReach/LazySets.jl/pull/3680), [#3682](https://github.com/JuliaReach/LazySets.jl/pull/3682))
+- Remove type parameter from signatures ([#3675](https://github.com/JuliaReach/LazySets.jl/pull/3675), [#3680](https://github.com/JuliaReach/LazySets.jl/pull/3680), [#3682](https://github.com/JuliaReach/LazySets.jl/pull/3682), [#3684](https://github.com/JuliaReach/LazySets.jl/pull/3684))
