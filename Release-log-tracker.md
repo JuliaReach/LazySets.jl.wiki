@@ -21,7 +21,7 @@ Contributors for this release:
 - Check dimensionality in `VPolygon` constructor ([#3658](https://github.com/JuliaReach/LazySets.jl/pull/3658))
 - Check dimensionality in `Tetrahedron` constructor ([#3659](https://github.com/JuliaReach/LazySets.jl/pull/3659))
 - Generalize `DensePolynomialZonotope` constructor ([#3660](https://github.com/JuliaReach/LazySets.jl/pull/3660))
-- Small improvements for `EmptySet` ([#3663](https://github.com/JuliaReach/LazySets.jl/pull/3663), [#3664](https://github.com/JuliaReach/LazySets.jl/pull/3664), [#3665](https://github.com/JuliaReach/LazySets.jl/pull/3665), [#3666](https://github.com/JuliaReach/LazySets.jl/pull/3666), [#3668](https://github.com/JuliaReach/LazySets.jl/pull/3668), [#3672](https://github.com/JuliaReach/LazySets.jl/pull/3672))
+- Small improvements for `EmptySet` ([#3663](https://github.com/JuliaReach/LazySets.jl/pull/3663), [#3664](https://github.com/JuliaReach/LazySets.jl/pull/3664), [#3665](https://github.com/JuliaReach/LazySets.jl/pull/3665), [#3666](https://github.com/JuliaReach/LazySets.jl/pull/3666), [#3668](https://github.com/JuliaReach/LazySets.jl/pull/3668), [#3672](https://github.com/JuliaReach/LazySets.jl/pull/3672), [#3685](https://github.com/JuliaReach/LazySets.jl/pull/3685))
    - add (sometimes only more efficient) implementations of `surface`, `exponential_map`, `is_interior_point`, `isapprox`, unary `convex_hull`, `convert`, `copy`, `permute`, `difference`, `distance`, `linear_combination`, `minkowski_difference`, `minkowski_sum`, `cartesian_product`, `sample`
    - let operations throw `ArgumentError`s instead of `ErrorException`s
    - unify binary operations, e.g., use the same assertions, and use internal functions in main module
@@ -43,3 +43,4 @@ Contributors for this release:
 - Improve documentation of `exact_sum` and `linear_combination` ([#3669](https://github.com/JuliaReach/LazySets.jl/pull/3669))
 - Clarify corner case in `minkowski_difference` documentation ([#3671](https://github.com/JuliaReach/LazySets.jl/pull/3671))
 - Remove type parameter from signatures ([#3675](https://github.com/JuliaReach/LazySets.jl/pull/3675), [#3680](https://github.com/JuliaReach/LazySets.jl/pull/3680), [#3682](https://github.com/JuliaReach/LazySets.jl/pull/3682), [#3684](https://github.com/JuliaReach/LazySets.jl/pull/3684))
+- Clarify documentation of `chebyshev_center_radius` ([#3686](https://github.com/JuliaReach/LazySets.jl/pull/3686))
