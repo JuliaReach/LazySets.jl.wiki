@@ -32,6 +32,7 @@ Contributors for this release:
 - Type-preserving `copy` for `Universe` and `ZeroSet` ([#3674](https://github.com/JuliaReach/LazySets.jl/pull/3674))
 - `HPolytope`: simplify/fix `rand` in 1D/2D or for 0/1 vertex and add `convert` from `EmptySet` ([#3677](https://github.com/JuliaReach/LazySets.jl/pull/3677), [#3679](https://github.com/JuliaReach/LazySets.jl/pull/3679))
 - `VPolytope`: fix `rand` for `num_vertices=0` ([#3678](https://github.com/JuliaReach/LazySets.jl/pull/3678))
+- Let `tohrep` of an empty `VPolgyon` not return an `EmptySet` anymore (which makes it type stable)
 
 #### Bug fixes
 
