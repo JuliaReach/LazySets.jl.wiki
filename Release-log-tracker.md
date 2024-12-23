@@ -37,6 +37,7 @@ Contributors for this release:
 #### Bug fixes
 
 - Fixes in plotting ([#3657](https://github.com/JuliaReach/LazySets.jl/pull/3657))
+- Fix `isdisjoint` for two `HalfSpace`s ([#3696](https://github.com/JuliaReach/LazySets.jl/pull/3696))
 
 #### Internal changes
 
