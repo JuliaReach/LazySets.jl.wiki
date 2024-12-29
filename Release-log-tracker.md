@@ -35,11 +35,13 @@ Contributors for this release:
 - Let `tohrep` of an empty `VPolgyon` not return an `EmptySet` anymore (which makes the method type stable) ([#3688](https://github.com/JuliaReach/LazySets.jl/pull/3688))
 - Use `affine_map(M, X, v)` instead of `translate(linear_map(M, X), v)` ([#3712](https://github.com/JuliaReach/LazySets.jl/pull/3712))
 - Revise `triangulate` ([#3713](https://github.com/JuliaReach/LazySets.jl/pull/3713))
+- Generalize `linear_combination` to arbitrary convex sets ([#3716](https://github.com/JuliaReach/LazySets.jl/pull/3716))
 
 #### Bug fixes
 
 - Fixes in plotting ([#3657](https://github.com/JuliaReach/LazySets.jl/pull/3657))
 - Fix `isdisjoint` for two `HalfSpace`s ([#3696](https://github.com/JuliaReach/LazySets.jl/pull/3696))
+- Fix `linear_combination` ([#3716](https://github.com/JuliaReach/LazySets.jl/pull/3716))
 
 #### Internal changes
 
