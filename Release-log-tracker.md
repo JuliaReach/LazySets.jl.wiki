@@ -37,6 +37,7 @@ Contributors for this release:
 - Revise `triangulate` ([#3713](https://github.com/JuliaReach/LazySets.jl/pull/3713))
 - Generalize `linear_combination` to arbitrary convex sets ([#3716](https://github.com/JuliaReach/LazySets.jl/pull/3716))
 - Move `isdisjoint` method to `LineSegmentModule` ([#3740](https://github.com/JuliaReach/LazySets.jl/pull/3740))
+- Move methods to `HalfSpaceModule` ([#3742](https://github.com/JuliaReach/LazySets.jl/pull/3742))
 
 #### Bug fixes
 
