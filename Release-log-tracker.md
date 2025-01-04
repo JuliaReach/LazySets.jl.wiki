@@ -14,6 +14,9 @@ Contributors for this release:
 #### Features
 
 - `convert` from `AbstractZonotope` to `DensePolynomialZonotope` ([#3660](https://github.com/JuliaReach/LazySets.jl/pull/3660))
+- `AbstractPolynomialZonotope`: add `center(P, i)` ([#3769](https://github.com/JuliaReach/LazySets.jl/pull/3769))
+- `AbstractPolynomialZonotope`: add `isempty` and `isuniversal` ([#3770](https://github.com/JuliaReach/LazySets.jl/pull/3770))
+- `Star`: add `center(S, i)` ([#3771](https://github.com/JuliaReach/LazySets.jl/pull/3771))
 
 #### Enhancements
 
@@ -39,6 +42,7 @@ Contributors for this release:
 - Move `isdisjoint` method to `LineSegmentModule` ([#3740](https://github.com/JuliaReach/LazySets.jl/pull/3740))
 - Move methods to `HalfSpaceModule` ([#3742](https://github.com/JuliaReach/LazySets.jl/pull/3742))
 - `tohrep` returns an `HPolytope` if argument is bounded; `tovrep` asserts boundedness ([#3747](https://github.com/JuliaReach/LazySets.jl/pull/3747))
+- `Universe`: fix `rationalize` ([#3772](https://github.com/JuliaReach/LazySets.jl/pull/3772))
 
 #### Bug fixes
 
