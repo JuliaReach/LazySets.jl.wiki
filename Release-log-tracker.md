@@ -49,6 +49,7 @@ Contributors for this release:
 - Fixes in plotting ([#3657](https://github.com/JuliaReach/LazySets.jl/pull/3657))
 - Fix `isdisjoint` for two `HalfSpace`s ([#3696](https://github.com/JuliaReach/LazySets.jl/pull/3696))
 - Fix `linear_combination` ([#3716](https://github.com/JuliaReach/LazySets.jl/pull/3716))
+- Remove invalid `linewidth` argument from `plot3d` ([#3786](https://github.com/JuliaReach/LazySets.jl/pull/3786))
 
 #### Internal changes
 
@@ -61,3 +62,5 @@ Contributors for this release:
 - Revise interface tests ([#3727](https://github.com/JuliaReach/LazySets.jl/pull/3727))
 - Remove redundanct `isconvextype` methods ([#3734](https://github.com/JuliaReach/LazySets.jl/pull/3734))
 - Remove redundant requirements from `AbstractPolyhedron` interface ([#3747](https://github.com/JuliaReach/LazySets.jl/pull/3747))
+- Update test dependencies (`Polyhedra`, `CDDLib`, `Makie`) ([#3780](https://github.com/JuliaReach/LazySets.jl/pull/3780), [#3789](https://github.com/JuliaReach/LazySets.jl/pull/3789))
+- Use `DocumenterCitations` in documentation ([#3654](https://github.com/JuliaReach/LazySets.jl/pull/3654))
