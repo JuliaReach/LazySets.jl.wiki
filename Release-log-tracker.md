@@ -26,3 +26,4 @@ Contributors for this release:
 #### Internal changes
 
 - Collect references in docstrings ([#3792](https://github.com/JuliaReach/LazySets.jl/pull/3792))
+- Shorten some links in documentation ([#3793](https://github.com/JuliaReach/LazySets.jl/pull/3793))
