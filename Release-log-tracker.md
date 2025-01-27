@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Prajwal ([@crisiumnih](https://github.com/crisiumnih)) (*first-time contributor*)
 
 #### Breaking changes
 
@@ -13,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add minimal-area rotated hyperrectangle overapproximation ([#3795](https://github.com/JuliaReach/LazySets.jl/pull/3795))
 
 #### Enhancements
 
