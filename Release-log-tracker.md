@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- Add minimal-area rotated hyperrectangle overapproximation ([#3795](https://github.com/JuliaReach/LazySets.jl/pull/3795))
+- Add minimal-area rotated hyperrectangle overapproximation ([#3795](https://github.com/JuliaReach/LazySets.jl/pull/3795), [#3796](https://github.com/JuliaReach/LazySets.jl/pull/3796))
 
 #### Enhancements
 
