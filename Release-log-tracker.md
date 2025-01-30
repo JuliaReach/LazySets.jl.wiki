@@ -28,3 +28,4 @@ Contributors for this release:
 
 - Collect references in docstrings ([#3792](https://github.com/JuliaReach/LazySets.jl/pull/3792), [#3794](https://github.com/JuliaReach/LazySets.jl/pull/3794))
 - Shorten some links in documentation ([#3793](https://github.com/JuliaReach/LazySets.jl/pull/3793))
+- Revise documentation of `volume` ([#3714](https://github.com/JuliaReach/LazySets.jl/pull/3714))
