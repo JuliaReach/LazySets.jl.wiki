@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Remove constructors from `HRep`/`VRep` (use `convert` instead) ([#3715](https://github.com/JuliaReach/LazySets.jl/pull/3715))
 
 #### Features
 
@@ -18,7 +18,8 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add `distance` between point and set to API ([#3722](https://github.com/JuliaReach/LazySets.jl/pull/3722))
+- Add `distance` between point and `EmptySet` ([#3722](https://github.com/JuliaReach/LazySets.jl/pull/3722))
 
 #### Bug fixes
 
