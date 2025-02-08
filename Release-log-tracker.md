@@ -20,10 +20,11 @@ Contributors for this release:
 
 - Add `distance` between point and set to API ([#3722](https://github.com/JuliaReach/LazySets.jl/pull/3722))
 - Add `distance` between point and `EmptySet` ([#3722](https://github.com/JuliaReach/LazySets.jl/pull/3722))
+- Check dimensionality in `minkowski_sum` method ([#3799](https://github.com/JuliaReach/LazySets.jl/pull/3799))
 
 #### Bug fixes
 
-- 
+- Fix numeric type in `cartesian_product` of `Universe`s ([#3798](https://github.com/JuliaReach/LazySets.jl/pull/3798))
 
 #### Internal changes
 
