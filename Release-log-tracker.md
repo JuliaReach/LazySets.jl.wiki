@@ -21,6 +21,7 @@ Contributors for this release:
 - Add `distance` between point and set to API ([#3722](https://github.com/JuliaReach/LazySets.jl/pull/3722))
 - Add `distance` between point and `EmptySet` ([#3722](https://github.com/JuliaReach/LazySets.jl/pull/3722))
 - Check dimensionality in `minkowski_sum` method ([#3799](https://github.com/JuliaReach/LazySets.jl/pull/3799))
+- Allow `≈` for `EmptySet`s of different dimension ([#3802](https://github.com/JuliaReach/LazySets.jl/pull/3802))
 
 #### Bug fixes
 
