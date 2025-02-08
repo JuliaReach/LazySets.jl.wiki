@@ -14,14 +14,16 @@ Contributors for this release:
 
 #### Features
 
+- Add `distance` between point and `EmptySet` ([#3722](https://github.com/JuliaReach/LazySets.jl/pull/3722))
 - Add minimal-area rotated rectangle overapproximation of a polygon ([#3795](https://github.com/JuliaReach/LazySets.jl/pull/3795), [#3796](https://github.com/JuliaReach/LazySets.jl/pull/3796))
+- Add `constrained_dimensions` for `EmptySet` ([#3803](https://github.com/JuliaReach/LazySets.jl/pull/3803))
 
 #### Enhancements
 
 - Add `distance` between point and set to API ([#3722](https://github.com/JuliaReach/LazySets.jl/pull/3722))
-- Add `distance` between point and `EmptySet` ([#3722](https://github.com/JuliaReach/LazySets.jl/pull/3722))
 - Check dimensionality in `minkowski_sum` method ([#3799](https://github.com/JuliaReach/LazySets.jl/pull/3799))
 - Allow `≈` for `EmptySet`s of different dimension ([#3802](https://github.com/JuliaReach/LazySets.jl/pull/3802))
+- Let `exponential_map` of `EmptySet` check for square matrix ([#3806](https://github.com/JuliaReach/LazySets.jl/pull/3806))
 
 #### Bug fixes
 
@@ -32,5 +34,5 @@ Contributors for this release:
 - Collect references in docstrings ([#3792](https://github.com/JuliaReach/LazySets.jl/pull/3792), [#3794](https://github.com/JuliaReach/LazySets.jl/pull/3794))
 - Shorten some links in documentation ([#3793](https://github.com/JuliaReach/LazySets.jl/pull/3793))
 - Revise documentation of `volume` ([#3714](https://github.com/JuliaReach/LazySets.jl/pull/3714))
-- Revise tests for `EmptySet` ([#3800](https://github.com/JuliaReach/LazySets.jl/pull/3800))
-- Revise tests for `Universe` ([#3801](https://github.com/JuliaReach/LazySets.jl/pull/3801))
+- Revise tests for `EmptySet` ([#3800](https://github.com/JuliaReach/LazySets.jl/pull/3800), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/3805))
+- Revise tests for `Universe` ([#3801](https://github.com/JuliaReach/LazySets.jl/pull/3801), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/)
