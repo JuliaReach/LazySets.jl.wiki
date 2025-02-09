@@ -41,4 +41,4 @@ Contributors for this release:
 - Shorten some links in documentation ([#3793](https://github.com/JuliaReach/LazySets.jl/pull/3793))
 - Revise documentation of `volume` ([#3714](https://github.com/JuliaReach/LazySets.jl/pull/3714))
 - Revise tests for `EmptySet` ([#3800](https://github.com/JuliaReach/LazySets.jl/pull/3800), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/3805))
-- Revise tests for `Universe` ([#3801](https://github.com/JuliaReach/LazySets.jl/pull/3801), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/)
+- Revise tests for `Universe` ([#3801](https://github.com/JuliaReach/LazySets.jl/pull/3801), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/))
