@@ -30,6 +30,7 @@ Contributors for this release:
 - Let `permute`/`project`/`ρ`/`σ` for `Universe` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Let `affine_map`/`is_interior_point`/`isequivalent`/`isstrictsubset`/`minkowski_difference` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Fix `sample`/`convex_hull`/`difference`/`distance`/`minkowski_sum`/`intersection`/`isdisjoint`/`issubset`/`linear_combination`/`minkowski_difference` for `Universe` ([#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
+- Add `isuniversal` to `Translation` ([#3809](https://github.com/JuliaReach/LazySets.jl/pull/3809))
 
 #### Bug fixes
 
