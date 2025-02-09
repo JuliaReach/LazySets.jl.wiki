@@ -24,6 +24,11 @@ Contributors for this release:
 - Check dimensionality in `minkowski_sum` method ([#3799](https://github.com/JuliaReach/LazySets.jl/pull/3799))
 - Allow `≈` for `EmptySet`s of different dimension ([#3802](https://github.com/JuliaReach/LazySets.jl/pull/3802))
 - Let `exponential_map` of `EmptySet` check for square matrix ([#3806](https://github.com/JuliaReach/LazySets.jl/pull/3806))
+- Let `diameter`/`radius`/`norm` for `Universe` throw `ArgumentError` ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
+- Add `volume` for `Universe` ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
+- Add input validation to `affine_map` ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
+- Change input validation for `linear_map` to assertion ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
+- Let `permute`/`project` for `Universe` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
 
 #### Bug fixes
 
