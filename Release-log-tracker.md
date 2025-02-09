@@ -17,6 +17,8 @@ Contributors for this release:
 - Add `distance` between point and `EmptySet` ([#3722](https://github.com/JuliaReach/LazySets.jl/pull/3722))
 - Add minimal-area rotated rectangle overapproximation of a polygon ([#3795](https://github.com/JuliaReach/LazySets.jl/pull/3795), [#3796](https://github.com/JuliaReach/LazySets.jl/pull/3796))
 - Add `constrained_dimensions` for `EmptySet` ([#3803](https://github.com/JuliaReach/LazySets.jl/pull/3803))
+- Add `volume` for `Universe` ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
+- Add `isuniversal` to `Translation` ([#3809](https://github.com/JuliaReach/LazySets.jl/pull/3809))
 
 #### Enhancements
 
@@ -25,12 +27,10 @@ Contributors for this release:
 - Allow `≈` for `EmptySet`s of different dimension ([#3802](https://github.com/JuliaReach/LazySets.jl/pull/3802))
 - Let `exponential_map` of `EmptySet` check for square matrix ([#3806](https://github.com/JuliaReach/LazySets.jl/pull/3806))
 - Let `diameter`/`radius`/`norm` for `Universe` throw `ArgumentError` ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
-- Add `volume` for `Universe` ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
 - Change input validation for `linear_map` to assertion ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
 - Let `permute`/`project`/`ρ`/`σ` for `Universe` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Let `affine_map`/`is_interior_point`/`isequivalent`/`isstrictsubset`/`minkowski_difference` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Fix `sample`/`convex_hull`/`difference`/`distance`/`minkowski_sum`/`intersection`/`isdisjoint`/`issubset`/`linear_combination`/`minkowski_difference` for `Universe` ([#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
-- Add `isuniversal` to `Translation` ([#3809](https://github.com/JuliaReach/LazySets.jl/pull/3809))
 
 #### Bug fixes
 
