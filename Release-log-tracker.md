@@ -26,9 +26,10 @@ Contributors for this release:
 - Let `exponential_map` of `EmptySet` check for square matrix ([#3806](https://github.com/JuliaReach/LazySets.jl/pull/3806))
 - Let `diameter`/`radius`/`norm` for `Universe` throw `ArgumentError` ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
 - Add `volume` for `Universe` ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
-- Add input validation to `affine_map` ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
 - Change input validation for `linear_map` to assertion ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
-- Let `permute`/`project` for `Universe` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
+- Let `permute`/`project`/`ρ`/`σ` for `Universe` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
+- Let `affine_map`/`is_interior_point`/`isequivalent`/`isstrictsubset`/`minkowski_difference` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
+- Fix `sample`/`convex_hull`/`difference`/`distance`/`minkowski_sum`/`intersection`/`isdisjoint`/`issubset`/`linear_combination`/`minkowski_difference` for `Universe` ([#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 
 #### Bug fixes
 
