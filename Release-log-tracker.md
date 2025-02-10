@@ -19,6 +19,7 @@ Contributors for this release:
 - Add `constrained_dimensions` for `EmptySet` ([#3803](https://github.com/JuliaReach/LazySets.jl/pull/3803))
 - Add `volume` for `Universe` ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
 - Add `isuniversal` to `Translation` ([#3809](https://github.com/JuliaReach/LazySets.jl/pull/3809))
+- Add `isuniversal` for `Polygon` ([#3810](https://github.com/JuliaReach/LazySets.jl/pull/3810))
 
 #### Enhancements
 
@@ -31,7 +32,6 @@ Contributors for this release:
 - Let `permute`/`project`/`ρ`/`σ` for `Universe` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Let `affine_map`/`is_interior_point`/`isequivalent`/`isstrictsubset`/`minkowski_difference` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Fix `sample`/`convex_hull`/`difference`/`distance`/`minkowski_sum`/`intersection`/`isdisjoint`/`issubset`/`linear_combination`/`minkowski_difference` for `Universe` ([#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
-- Add `isuniversal` for `Polygon` ([#3810](https://github.com/JuliaReach/LazySets.jl/pull/3810))
 
 #### Bug fixes
 
