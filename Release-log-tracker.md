@@ -31,6 +31,7 @@ Contributors for this release:
 - Let `permute`/`project`/`ρ`/`σ` for `Universe` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Let `affine_map`/`is_interior_point`/`isequivalent`/`isstrictsubset`/`minkowski_difference` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Fix `sample`/`convex_hull`/`difference`/`distance`/`minkowski_sum`/`intersection`/`isdisjoint`/`issubset`/`linear_combination`/`minkowski_difference` for `Universe` ([#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
+- Add `isuniversal` for `Polygon` ([#3810](https://github.com/JuliaReach/LazySets.jl/pull/3810))
 
 #### Bug fixes
 
@@ -41,5 +42,5 @@ Contributors for this release:
 - Collect references in docstrings ([#3792](https://github.com/JuliaReach/LazySets.jl/pull/3792), [#3794](https://github.com/JuliaReach/LazySets.jl/pull/3794))
 - Shorten some links in documentation ([#3793](https://github.com/JuliaReach/LazySets.jl/pull/3793))
 - Revise documentation of `volume` ([#3714](https://github.com/JuliaReach/LazySets.jl/pull/3714))
-- Revise tests for `EmptySet` ([#3800](https://github.com/JuliaReach/LazySets.jl/pull/3800), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/3805))
-- Revise tests for `Universe` ([#3801](https://github.com/JuliaReach/LazySets.jl/pull/3801), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/))
+- Revise tests for `EmptySet` ([#3800](https://github.com/JuliaReach/LazySets.jl/pull/3800), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/3805), [#3811](https://github.com/JuliaReach/LazySets.jl/pull/3811))
+- Revise tests for `Universe` ([#3801](https://github.com/JuliaReach/LazySets.jl/pull/3801), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/), [#3811](https://github.com/JuliaReach/LazySets.jl/pull/3811))
