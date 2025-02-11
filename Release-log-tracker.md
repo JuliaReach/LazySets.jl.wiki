@@ -36,6 +36,7 @@ Contributors for this release:
 #### Bug fixes
 
 - Fix numeric type in `cartesian_product` of `Universe`s ([#3798](https://github.com/JuliaReach/LazySets.jl/pull/3798))
+- Fix some disambiguation methods ([#3813](https://github.com/JuliaReach/LazySets.jl/pull/3813))
 
 #### Internal changes
 
@@ -45,3 +46,4 @@ Contributors for this release:
 - Revise tests for `EmptySet` ([#3800](https://github.com/JuliaReach/LazySets.jl/pull/3800), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/3805), [#3811](https://github.com/JuliaReach/LazySets.jl/pull/3811), [#3812](https://github.com/JuliaReach/LazySets.jl/pull/3812))
 - Revise tests for `Universe` ([#3801](https://github.com/JuliaReach/LazySets.jl/pull/3801), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/), [#3811](https://github.com/JuliaReach/LazySets.jl/pull/3811), [#3812](https://github.com/JuliaReach/LazySets.jl/pull/3812))
 - Use `intersection` and `cartesian_product` method from `EmptySetModule` ([#3812](https://github.com/JuliaReach/LazySets.jl/pull/3812))
+- Collect disambiguation code at bottom of files ([#3813](https://github.com/JuliaReach/LazySets.jl/pull/3813))
