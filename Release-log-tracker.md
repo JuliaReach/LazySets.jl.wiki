@@ -42,5 +42,6 @@ Contributors for this release:
 - Collect references in docstrings ([#3792](https://github.com/JuliaReach/LazySets.jl/pull/3792), [#3794](https://github.com/JuliaReach/LazySets.jl/pull/3794))
 - Shorten some links in documentation ([#3793](https://github.com/JuliaReach/LazySets.jl/pull/3793))
 - Revise documentation of `volume` ([#3714](https://github.com/JuliaReach/LazySets.jl/pull/3714))
-- Revise tests for `EmptySet` ([#3800](https://github.com/JuliaReach/LazySets.jl/pull/3800), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/3805), [#3811](https://github.com/JuliaReach/LazySets.jl/pull/3811))
-- Revise tests for `Universe` ([#3801](https://github.com/JuliaReach/LazySets.jl/pull/3801), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/), [#3811](https://github.com/JuliaReach/LazySets.jl/pull/3811))
+- Revise tests for `EmptySet` ([#3800](https://github.com/JuliaReach/LazySets.jl/pull/3800), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/3805), [#3811](https://github.com/JuliaReach/LazySets.jl/pull/3811), [#3812](https://github.com/JuliaReach/LazySets.jl/pull/3812))
+- Revise tests for `Universe` ([#3801](https://github.com/JuliaReach/LazySets.jl/pull/3801), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/), [#3811](https://github.com/JuliaReach/LazySets.jl/pull/3811), [#3812](https://github.com/JuliaReach/LazySets.jl/pull/3812))
+- Use `intersection` and `cartesian_product` method from `EmptySetModule` ([#3812](https://github.com/JuliaReach/LazySets.jl/pull/3812))
