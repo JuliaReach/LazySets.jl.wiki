@@ -37,6 +37,7 @@ Contributors for this release:
 
 - Fix numeric type in `cartesian_product` of `Universe`s ([#3798](https://github.com/JuliaReach/LazySets.jl/pull/3798))
 - Fix some disambiguation methods ([#3813](https://github.com/JuliaReach/LazySets.jl/pull/3813))
+- Fix 2D `convex_hull` with `-0.0` entries ([#3797](https://github.com/JuliaReach/LazySets.jl/pull/3797))
 
 #### Internal changes
 
