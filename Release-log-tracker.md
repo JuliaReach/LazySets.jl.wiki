@@ -11,6 +11,7 @@ Contributors for this release:
 #### Breaking changes
 
 - Remove constructors from `HRep`/`VRep` (use `convert` instead) ([#3715](https://github.com/JuliaReach/LazySets.jl/pull/3715))
+- Remove scalar `linear_map` (use `scale` instead) ([#3729](https://github.com/JuliaReach/LazySets.jl/pull/3729))
 
 #### Features
 
@@ -20,6 +21,8 @@ Contributors for this release:
 - Add `volume` for `Universe` ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807))
 - Add `isuniversal` to `Translation` ([#3809](https://github.com/JuliaReach/LazySets.jl/pull/3809))
 - Add `isuniversal` for `Polygon` ([#3810](https://github.com/JuliaReach/LazySets.jl/pull/3810))
+- Add `concretize` for several lazy set operations ([#3726](https://github.com/JuliaReach/LazySets.jl/pull/3726))
+- Add convenience function to create a unary lazy `ConvexHull` ([#3815](https://github.com/JuliaReach/LazySets.jl/pull/3815))
 
 #### Enhancements
 
@@ -32,12 +35,14 @@ Contributors for this release:
 - Let `permute`/`project`/`ρ`/`σ` for `Universe` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Let `affine_map`/`is_interior_point`/`isequivalent`/`isstrictsubset`/`minkowski_difference` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Fix `sample`/`convex_hull`/`difference`/`distance`/`minkowski_sum`/`intersection`/`isdisjoint`/`issubset`/`linear_combination`/`minkowski_difference` for `Universe` ([#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
+- Add binary `convex_hull` method to `API` ([#3662](https://github.com/JuliaReach/LazySets.jl/pull/3662))
 
 #### Bug fixes
 
 - Fix numeric type in `cartesian_product` of `Universe`s ([#3798](https://github.com/JuliaReach/LazySets.jl/pull/3798))
 - Fix some disambiguation methods ([#3813](https://github.com/JuliaReach/LazySets.jl/pull/3813))
 - Fix 2D `convex_hull` with `-0.0` entries ([#3797](https://github.com/JuliaReach/LazySets.jl/pull/3797))
+- Fix `distance` of point and `Line` (now unsupported with non-Euclidean norm) ([#3788](https://github.com/JuliaReach/LazySets.jl/pull/3788))
 
 #### Internal changes
 
@@ -48,3 +53,4 @@ Contributors for this release:
 - Revise tests for `Universe` ([#3801](https://github.com/JuliaReach/LazySets.jl/pull/3801), [#3805](https://github.com/JuliaReach/LazySets.jl/pull/), [#3811](https://github.com/JuliaReach/LazySets.jl/pull/3811), [#3812](https://github.com/JuliaReach/LazySets.jl/pull/3812))
 - Use `intersection` and `cartesian_product` method from `EmptySetModule` ([#3812](https://github.com/JuliaReach/LazySets.jl/pull/3812))
 - Collect disambiguation code at bottom of files ([#3813](https://github.com/JuliaReach/LazySets.jl/pull/3813))
+- Move `○` to `AbstractCentrallySymmetric` ([#3761](https://github.com/JuliaReach/LazySets.jl/pull/3761))
