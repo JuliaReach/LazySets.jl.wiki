@@ -12,6 +12,7 @@ Contributors for this release:
 
 - Remove constructors from `HRep`/`VRep` (use `convert` instead) ([#3715](https://github.com/JuliaReach/LazySets.jl/pull/3715))
 - Remove scalar `linear_map` (use `scale` instead) ([#3729](https://github.com/JuliaReach/LazySets.jl/pull/3729))
+- Remove `surface` function ([#3816](https://github.com/JuliaReach/LazySets.jl/pull/3816))
 
 #### Features
 
