@@ -13,6 +13,7 @@ Contributors for this release:
 - Remove constructors from `HRep`/`VRep` (use `convert` instead) ([#3715](https://github.com/JuliaReach/LazySets.jl/pull/3715))
 - Remove scalar `linear_map` (use `scale` instead) ([#3729](https://github.com/JuliaReach/LazySets.jl/pull/3729))
 - Remove `surface` function ([#3816](https://github.com/JuliaReach/LazySets.jl/pull/3816))
+- `EmptySet`: redefine `norm`/`radius`/`diameter` to 0 (instead of throwing an error) ([#3667](https://github.com/JuliaReach/LazySets.jl/pull/3667))
 
 #### Features
 
@@ -37,6 +38,7 @@ Contributors for this release:
 - Let `affine_map`/`is_interior_point`/`isequivalent`/`isstrictsubset`/`minkowski_difference` validate inputs ([#3807](https://github.com/JuliaReach/LazySets.jl/pull/3807), [#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Fix `sample`/`convex_hull`/`difference`/`distance`/`minkowski_sum`/`intersection`/`isdisjoint`/`issubset`/`linear_combination`/`minkowski_difference` for `Universe` ([#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Add binary `convex_hull` method to `API` ([#3662](https://github.com/JuliaReach/LazySets.jl/pull/3662))
+- Change default implementation of `scale` (to be more reliable) ([#3730](https://github.com/JuliaReach/LazySets.jl/pull/3730))
 
 #### Bug fixes
 
@@ -44,6 +46,7 @@ Contributors for this release:
 - Fix some disambiguation methods ([#3813](https://github.com/JuliaReach/LazySets.jl/pull/3813))
 - Fix 2D `convex_hull` with `-0.0` entries ([#3797](https://github.com/JuliaReach/LazySets.jl/pull/3797))
 - Fix `distance` of point and `Line` (now unsupported with non-Euclidean norm) ([#3788](https://github.com/JuliaReach/LazySets.jl/pull/3788))
+- Fix `minkowski_difference` for polyhedron and bounded set ([#3741](https://github.com/JuliaReach/LazySets.jl/pull/3741))
 
 #### Internal changes
 
@@ -55,3 +58,4 @@ Contributors for this release:
 - Use `intersection` and `cartesian_product` method from `EmptySetModule` ([#3812](https://github.com/JuliaReach/LazySets.jl/pull/3812))
 - Collect disambiguation code at bottom of files ([#3813](https://github.com/JuliaReach/LazySets.jl/pull/3813))
 - Move `○` to `AbstractCentrallySymmetric` ([#3761](https://github.com/JuliaReach/LazySets.jl/pull/3761))
+- `ConvexSet`: make `σ` a required method ([#3735](https://github.com/JuliaReach/LazySets.jl/pull/3735))
