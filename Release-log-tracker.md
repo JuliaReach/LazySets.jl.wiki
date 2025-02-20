@@ -59,3 +59,4 @@ Contributors for this release:
 - Collect disambiguation code at bottom of files ([#3813](https://github.com/JuliaReach/LazySets.jl/pull/3813))
 - Move `○` to `AbstractCentrallySymmetric` ([#3761](https://github.com/JuliaReach/LazySets.jl/pull/3761))
 - `ConvexSet`: make `σ` a required method ([#3735](https://github.com/JuliaReach/LazySets.jl/pull/3735))
+- Add `isparametrictype` trait ([#3725](https://github.com/JuliaReach/LazySets.jl/pull/3725))
