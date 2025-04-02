@@ -60,3 +60,4 @@ Contributors for this release:
 - Move `○` to `AbstractCentrallySymmetric` ([#3761](https://github.com/JuliaReach/LazySets.jl/pull/3761))
 - `ConvexSet`: make `σ` a required method ([#3735](https://github.com/JuliaReach/LazySets.jl/pull/3735))
 - Add `isparametrictype` trait ([#3725](https://github.com/JuliaReach/LazySets.jl/pull/3725))
+-  Allow `TaylorModels` v0.8 in tests and documentation ([#3826](https://github.com/JuliaReach/LazySets.jl/pull/3826))
