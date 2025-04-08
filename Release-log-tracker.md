@@ -26,6 +26,7 @@ Contributors for this release:
 - Add `isuniversal` for `Polygon` ([#3810](https://github.com/JuliaReach/LazySets.jl/pull/3810))
 - Add `concretize` for several lazy set operations ([#3726](https://github.com/JuliaReach/LazySets.jl/pull/3726))
 - Add convenience function to create a unary lazy `ConvexHull` ([#3815](https://github.com/JuliaReach/LazySets.jl/pull/3815))
+- Add `volume` for `AbstractAffineMap` with square matrix ([#3743](https://github.com/JuliaReach/LazySets.jl/pull/3743))
 
 #### Enhancements
 
