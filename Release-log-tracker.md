@@ -17,6 +17,7 @@ Contributors for this release:
 - Remove `surface` function ([#3816](https://github.com/JuliaReach/LazySets.jl/pull/3816))
 - `EmptySet`: redefine `norm`/`radius`/`diameter` to 0 (instead of throwing an error) ([#3667](https://github.com/JuliaReach/LazySets.jl/pull/3667))
 - Revise plot recipe of small or flat 2D sets; this may change the plotting of sets in some cases ([#3822](https://github.com/JuliaReach/LazySets.jl/pull/3822))
+- Rename and export `delaunay` and `triangulate` ([#3804](https://github.com/JuliaReach/LazySets.jl/pull/3804))
 
 #### Features
 
@@ -28,6 +29,7 @@ Contributors for this release:
 - Add `isuniversal` for `Polygon` ([#3810](https://github.com/JuliaReach/LazySets.jl/pull/3810))
 - Add `concretize` for several lazy set operations ([#3726](https://github.com/JuliaReach/LazySets.jl/pull/3726))
 - Add convenience function to create a unary lazy `ConvexHull` ([#3815](https://github.com/JuliaReach/LazySets.jl/pull/3815))
+- Add `overapproximate` of `SPZ` to `VPolytope` ([#3821](https://github.com/JuliaReach/LazySets.jl/pull/3821), [#3841](https://github.com/JuliaReach/LazySets.jl/pull/3841))
 - Add `volume` for `AbstractAffineMap` with square matrix ([#3743](https://github.com/JuliaReach/LazySets.jl/pull/3743))
 
 #### Enhancements
