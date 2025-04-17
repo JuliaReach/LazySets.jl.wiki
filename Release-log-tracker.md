@@ -43,7 +43,7 @@ Contributors for this release:
 - Add binary `convex_hull` method to `API` ([#3662](https://github.com/JuliaReach/LazySets.jl/pull/3662))
 - Change default implementation of `scale` (to be more reliable) ([#3730](https://github.com/JuliaReach/LazySets.jl/pull/3730))
 - Outsource common code in `concretize` of lazy array operations ([#3831](https://github.com/JuliaReach/LazySets.jl/pull/3831))
-- Outource common code in `BoxDiagDirections` and reduce allocations ([#3832](https://github.com/JuliaReach/LazySets.jl/pull/3832))
+- Outource common code in `BoxDiagDirections` and reduce allocations ([#3832](https://github.com/JuliaReach/LazySets.jl/pull/3832), [#3840](https://github.com/JuliaReach/LazySets.jl/pull/3840))
 
 #### Bug fixes
 
