@@ -17,7 +17,7 @@ Contributors for this release:
 - Remove `surface` function ([#3816](https://github.com/JuliaReach/LazySets.jl/pull/3816))
 - `EmptySet`: redefine `norm`/`radius`/`diameter` to 0 (instead of throwing an error) ([#3667](https://github.com/JuliaReach/LazySets.jl/pull/3667))
 - Revise plot recipe of small or flat 2D sets; this may change the plotting of sets in some cases ([#3822](https://github.com/JuliaReach/LazySets.jl/pull/3822))
-- Rename and export `delaunay` and `triangulate` ([#3804](https://github.com/JuliaReach/LazySets.jl/pull/3804))
+- Rename `delaunay` → `triangulate` and `triangulate` → `triangulate_faces` and export symbols ([#3804](https://github.com/JuliaReach/LazySets.jl/pull/3804))
 
 #### Features
 
