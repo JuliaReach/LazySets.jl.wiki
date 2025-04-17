@@ -7,6 +7,7 @@ Contributors for this release:
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
 - Prajwal ([@crisiumnih](https://github.com/crisiumnih)) (*first-time contributor*)
+- Alessandro Carraro ([@alecarraro](https://github.com/alecarraro)) (*first-time contributor*)
 
 #### Breaking changes
 
@@ -41,6 +42,7 @@ Contributors for this release:
 - Fix `sample`/`convex_hull`/`difference`/`distance`/`minkowski_sum`/`intersection`/`isdisjoint`/`issubset`/`linear_combination`/`minkowski_difference` for `Universe` ([#3808](https://github.com/JuliaReach/LazySets.jl/pull/3808))
 - Add binary `convex_hull` method to `API` ([#3662](https://github.com/JuliaReach/LazySets.jl/pull/3662))
 - Change default implementation of `scale` (to be more reliable) ([#3730](https://github.com/JuliaReach/LazySets.jl/pull/3730))
+- Outsource common `concretize` code of lazy array operations ([#3831](https://github.com/JuliaReach/LazySets.jl/pull/3831))
 
 #### Bug fixes
 
