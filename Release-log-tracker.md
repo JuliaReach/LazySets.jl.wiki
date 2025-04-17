@@ -8,6 +8,7 @@ Contributors for this release:
 - Christian Schilling ([@schillic](https://github.com/schillic))
 - Prajwal ([@crisiumnih](https://github.com/crisiumnih)) (*first-time contributor*)
 - Alessandro Carraro ([@alecarraro](https://github.com/alecarraro)) (*first-time contributor*)
+- Frederik Baymler Mathiesen ([@Zinoex](https://github.com/Zinoex))
 
 #### Breaking changes
 
@@ -52,6 +53,7 @@ Contributors for this release:
 - Fix 2D `convex_hull` with `-0.0` entries ([#3797](https://github.com/JuliaReach/LazySets.jl/pull/3797))
 - Fix `distance` of point and `Line` (now unsupported with non-Euclidean norm) ([#3788](https://github.com/JuliaReach/LazySets.jl/pull/3788))
 - Fix `minkowski_difference` for polyhedron and bounded set ([#3741](https://github.com/JuliaReach/LazySets.jl/pull/3741))
+- Fix  `minkowski_sum` for 2D polygons ([#3838](https://github.com/JuliaReach/LazySets.jl/pull/3838))
 
 #### Internal changes
 
