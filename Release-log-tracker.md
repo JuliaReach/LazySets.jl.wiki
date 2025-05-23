@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- Make `box_approximation` of polyhedral `Intersection`s precise and work ([#3845](https://github.com/JuliaReach/LazySets.jl/pull/3845))
+- 
 
 #### Internal changes
 
