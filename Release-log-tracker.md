@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Move `isfeasible` to `Utils` folder ([#3759](https://github.com/JuliaReach/LazySets.jl/pull/3759))
