@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- add `ZonotopeMD` including `cartesian_product` ([#3837](https://github.com/JuliaReach/LazySets.jl/pull/3837))
 
 #### Enhancements
 
