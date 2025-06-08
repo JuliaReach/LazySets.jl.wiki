@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Alessandro Carraro ([alecarraro](https://github.com/alecarraro))
 
 #### Breaking changes
 
@@ -13,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- add `ZonotopeMD` including `cartesian_product` ([#3837](https://github.com/JuliaReach/LazySets.jl/pull/3837))
+- add `ZonotopeMD` including `cartesian_product` ([#3837](https://github.com/JuliaReach/LazySets.jl/pull/3837), [#3848](https://github.com/JuliaReach/LazySets.jl/pull/3848))
 
 #### Enhancements
 
