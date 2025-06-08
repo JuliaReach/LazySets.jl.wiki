@@ -16,7 +16,7 @@ Contributors for this release:
 #### Features
 
 - add `ZonotopeMD` including `cartesian_product` ([#3837](https://github.com/JuliaReach/LazySets.jl/pull/3837), [#3848](https://github.com/JuliaReach/LazySets.jl/pull/3848))
-- add new zonotope order reduction method ([#3827](https://github.com/JuliaReach/LazySets.jl/pull/3827))
+- add new zonotope order reduction method ([#3827](https://github.com/JuliaReach/LazySets.jl/pull/3827), [#3849](https://github.com/JuliaReach/LazySets.jl/pull/3849))
 
 #### Enhancements
 
