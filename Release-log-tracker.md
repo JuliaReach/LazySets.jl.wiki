@@ -22,6 +22,7 @@ Contributors for this release:
 #### Enhancements
 
 - Add and improve some assertions ([#3865](https://github.com/JuliaReach/LazySets.jl/pull/3865))
+- Improve error message for `Ball*`s ([#3868](https://github.com/JuliaReach/LazySets.jl/pull/3868))
 
 #### Bug fixes
 
@@ -34,6 +35,6 @@ Contributors for this release:
 - Revise tests for `Interval` ([#3860](https://github.com/JuliaReach/LazySets.jl/pull/3860))
 - Revise tests for `EmptySet` and `Universe` ([#3861](https://github.com/JuliaReach/LazySets.jl/pull/3861))
 - Turn some one-liners into long functions ([#3863](https://github.com/JuliaReach/LazySets.jl/pull/3863))
-- Add some tests for `Line2D`, `Star`, `ZeroSet`, and `Ball*` ([#3864](https://github.com/JuliaReach/LazySets.jl/pull/3864))
+- Add some tests for `Line2D`, `Star`, `ZeroSet`, and `Ball*`s ([#3864](https://github.com/JuliaReach/LazySets.jl/pull/3864))
 - Rename variable to avoid warning ([#3866](https://github.com/JuliaReach/LazySets.jl/pull/3866))
 - Fix documentation of `AbstractHPolygon` ([#3867](https://github.com/JuliaReach/LazySets.jl/pull/3867))
