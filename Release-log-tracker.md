@@ -25,9 +25,11 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix missing import for `radius` of `Interval` ([#3862](https://github.com/JuliaReach/LazySets.jl/pull/3862))
 
 #### Internal changes
 
 - Move `isfeasible` to `Utils` folder ([#3759](https://github.com/JuliaReach/LazySets.jl/pull/3759))
 - Add missing binary `convex_hull` entries in docs ([#3850](https://github.com/JuliaReach/LazySets.jl/pull/3850))
+- Revise tests for `Interval` ([#3860](https://github.com/JuliaReach/LazySets.jl/pull/3860))
+- Revise tests for `EmptySet` and `Universe` ([#3861](https://github.com/JuliaReach/LazySets.jl/pull/3861))
