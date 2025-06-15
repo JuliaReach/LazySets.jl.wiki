@@ -34,4 +34,4 @@ Contributors for this release:
 - Revise tests for `Interval` ([#3860](https://github.com/JuliaReach/LazySets.jl/pull/3860))
 - Revise tests for `EmptySet` and `Universe` ([#3861](https://github.com/JuliaReach/LazySets.jl/pull/3861))
 - Turn some one-liners into long functions for code coverage ([#3863](https://github.com/JuliaReach/LazySets.jl/pull/3863))
-- Add some tests for `Line2D`, `Star`, and `ZeroSet` ([#3864](https://github.com/JuliaReach/LazySets.jl/pull/3864))
+- Add some tests for `Line2D`, `Star`, `ZeroSet`, and `Ball*` ([#3864](https://github.com/JuliaReach/LazySets.jl/pull/3864))
