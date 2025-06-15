@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add and improve some assertions ([#3865](https://github.com/JuliaReach/LazySets.jl/pull/3865))
 
 #### Bug fixes
 
@@ -33,5 +33,5 @@ Contributors for this release:
 - Add missing binary `convex_hull` entries in docs ([#3850](https://github.com/JuliaReach/LazySets.jl/pull/3850))
 - Revise tests for `Interval` ([#3860](https://github.com/JuliaReach/LazySets.jl/pull/3860))
 - Revise tests for `EmptySet` and `Universe` ([#3861](https://github.com/JuliaReach/LazySets.jl/pull/3861))
-- Turn some one-liners into long functions for code coverage ([#3863](https://github.com/JuliaReach/LazySets.jl/pull/3863))
+- Turn some one-liners into long functions ([#3863](https://github.com/JuliaReach/LazySets.jl/pull/3863))
 - Add some tests for `Line2D`, `Star`, `ZeroSet`, and `Ball*` ([#3864](https://github.com/JuliaReach/LazySets.jl/pull/3864))
