@@ -32,8 +32,8 @@ Contributors for this release:
 
 - Move `isfeasible` to `Utils` folder ([#3759](https://github.com/JuliaReach/LazySets.jl/pull/3759))
 - Add missing binary `convex_hull` entries in docs ([#3850](https://github.com/JuliaReach/LazySets.jl/pull/3850))
-- Revise tests for `Interval` ([#3860](https://github.com/JuliaReach/LazySets.jl/pull/3860))
-- Revise tests for `EmptySet` and `Universe` ([#3861](https://github.com/JuliaReach/LazySets.jl/pull/3861))
+- Revise tests for `Interval` ([#3860](https://github.com/JuliaReach/LazySets.jl/pull/3860), [#3870](https://github.com/JuliaReach/LazySets.jl/pull/3870))
+- Revise tests for `EmptySet` and `Universe` ([#3861](https://github.com/JuliaReach/LazySets.jl/pull/3861), [#3870](https://github.com/JuliaReach/LazySets.jl/pull/3870))
 - Turn some one-liners into long functions ([#3863](https://github.com/JuliaReach/LazySets.jl/pull/3863))
 - Add some tests for `Line2D`, `Star`, `ZeroSet`, and `Ball*`s ([#3864](https://github.com/JuliaReach/LazySets.jl/pull/3864))
 - Rename variable to avoid warning ([#3866](https://github.com/JuliaReach/LazySets.jl/pull/3866))
