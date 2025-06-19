@@ -23,6 +23,7 @@ Contributors for this release:
 
 - Add and improve some assertions ([#3865](https://github.com/JuliaReach/LazySets.jl/pull/3865))
 - Improve error message for `Ball*`s ([#3868](https://github.com/JuliaReach/LazySets.jl/pull/3868))
+- Simplify `affine_map_inverse` ([#3873](https://github.com/JuliaReach/LazySets.jl/pull/3873))
 
 #### Bug fixes
 
