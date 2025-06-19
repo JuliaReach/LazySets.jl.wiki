@@ -41,3 +41,4 @@ Contributors for this release:
 - Fix documentation of `AbstractHPolygon` ([#3867](https://github.com/JuliaReach/LazySets.jl/pull/3867))
 - Use `eachcol` ([#3871](https://github.com/JuliaReach/LazySets.jl/pull/3871))
 - Use witness helper functions ([#3872](https://github.com/JuliaReach/LazySets.jl/pull/3872))
+- Use capital letters for `Interval`s ([#3874](https://github.com/JuliaReach/LazySets.jl/pull/3874))
