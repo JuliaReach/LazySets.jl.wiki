@@ -38,3 +38,5 @@ Contributors for this release:
 - Add some tests for `Line2D`, `Star`, `ZeroSet`, and `Ball*`s ([#3864](https://github.com/JuliaReach/LazySets.jl/pull/3864))
 - Rename variable to avoid warning ([#3866](https://github.com/JuliaReach/LazySets.jl/pull/3866))
 - Fix documentation of `AbstractHPolygon` ([#3867](https://github.com/JuliaReach/LazySets.jl/pull/3867))
+- Use `eachcol` ([#3871](https://github.com/JuliaReach/LazySets.jl/pull/3871))
+- Use witness helper functions ([#3872](https://github.com/JuliaReach/LazySets.jl/pull/3872))
