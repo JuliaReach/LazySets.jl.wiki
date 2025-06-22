@@ -42,3 +42,4 @@ Contributors for this release:
 - Use `eachcol` ([#3871](https://github.com/JuliaReach/LazySets.jl/pull/3871))
 - Use witness helper functions ([#3872](https://github.com/JuliaReach/LazySets.jl/pull/3872))
 - Use capital letters for `Interval`s ([#3874](https://github.com/JuliaReach/LazySets.jl/pull/3874))
+- Bump compat for Makie to v0.24 in tests ([#3886](https://github.com/JuliaReach/LazySets.jl/pull/3886))
