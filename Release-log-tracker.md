@@ -17,7 +17,8 @@ Contributors for this release:
 
 - Add `ZonotopeMD` including `cartesian_product` ([#3837](https://github.com/JuliaReach/LazySets.jl/pull/3837), [#3848](https://github.com/JuliaReach/LazySets.jl/pull/3848), [#3851](https://github.com/JuliaReach/LazySets.jl/pull/3851))
 - Add new zonotope order reduction method ([#3827](https://github.com/JuliaReach/LazySets.jl/pull/3827), [#3849](https://github.com/JuliaReach/LazySets.jl/pull/3849))
-- Add sampler for sparse polynomial zonotopes ([#3847](https://github.com/JuliaReach/LazySets.jl/pull/3847), [#3854](https://github.com/JuliaReach/LazySets.jl/pull/3854)) 
+- Add sampler for sparse polynomial zonotopes ([#3847](https://github.com/JuliaReach/LazySets.jl/pull/3847), [#3854](https://github.com/JuliaReach/LazySets.jl/pull/3854))
+- Allow `area` for 3D sets (interpreted as the [surface area](https://en.wikipedia.org/wiki/Surface_area)) ([#3852](https://github.com/JuliaReach/LazySets.jl/pull/3852))
 
 #### Enhancements
 
