@@ -46,3 +46,4 @@ Contributors for this release:
 - Bump compat for Makie to v0.24 in tests ([#3886](https://github.com/JuliaReach/LazySets.jl/pull/3886))
 - Add missing documentation ([#3768](https://github.com/JuliaReach/LazySets.jl/pull/3768))
 - Make set tests standalone executable ([#3903](https://github.com/JuliaReach/LazySets.jl/pull/3903))
+- Remove `Makie` test dependency ([#3894](https://github.com/JuliaReach/LazySets.jl/pull/3894))
