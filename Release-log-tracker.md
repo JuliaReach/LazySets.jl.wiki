@@ -22,6 +22,7 @@ Contributors for this release:
 - Add `scale` for `SparsePolynomialZonotope` ([#3908](https://github.com/JuliaReach/LazySets.jl/pull/3908), [#3911](https://github.com/JuliaReach/LazySets.jl/pull/3911))
 - Add `distance` to point for `Universe` ([#3881](https://github.com/JuliaReach/LazySets.jl/pull/3881))
 - Add `merge_id` and generalize `exact_sum` for `SparsePolynomialZonotope` ([#3905](https://github.com/JuliaReach/LazySets.jl/pull/3905))
+- Generalize `SparsePolynomialZonotope` methods to `AbstractSparsePolynomialZonotope` ([#3859](https://github.com/JuliaReach/LazySets.jl/pull/3859))
 
 #### Enhancements
 
