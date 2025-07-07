@@ -21,6 +21,7 @@ Contributors for this release:
 - Add `area` for 3D sets (interpreted as the [surface area](https://en.wikipedia.org/wiki/Surface_area)) ([#3852](https://github.com/JuliaReach/LazySets.jl/pull/3852), [#3898](https://github.com/JuliaReach/LazySets.jl/pull/3898))
 - Add `scale` for `SparsePolynomialZonotope` ([#3908](https://github.com/JuliaReach/LazySets.jl/pull/3908), [#3911](https://github.com/JuliaReach/LazySets.jl/pull/3911))
 - Add `distance` to point for `Universe` ([#3881](https://github.com/JuliaReach/LazySets.jl/pull/3881))
+- Add `merge_id` and generalize `exact_sum` for `SparsePolynomialZonotope` ([#3905](https://github.com/JuliaReach/LazySets.jl/pull/3905))
 
 #### Enhancements
 
@@ -33,6 +34,7 @@ Contributors for this release:
 
 - Fix missing import for `radius` of `Interval` ([#3862](https://github.com/JuliaReach/LazySets.jl/pull/3862))
 - Fix `area` for `Universe` ([#3898](https://github.com/JuliaReach/LazySets.jl/pull/3898))
+- Fix `rectify` for `Universe` ([#3901](https://github.com/JuliaReach/LazySets.jl/pull/3901))
 
 #### Internal changes
 
