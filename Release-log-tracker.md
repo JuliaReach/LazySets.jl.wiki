@@ -29,6 +29,7 @@ Contributors for this release:
 - Improve error message for `Ball*`s ([#3868](https://github.com/JuliaReach/LazySets.jl/pull/3868))
 - Simplify `affine_map_inverse` ([#3873](https://github.com/JuliaReach/LazySets.jl/pull/3873))
 - Faster `support_vector` for `Universe` ([#3902](https://github.com/JuliaReach/LazySets.jl/pull/3902))
+- Better `intersection` with `Interval` and other set ([#3913](https://github.com/JuliaReach/LazySets.jl/pull/3913))
 
 #### Bug fixes
 
