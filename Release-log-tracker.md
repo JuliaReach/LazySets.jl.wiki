@@ -19,7 +19,7 @@ Contributors for this release:
 - Add new zonotope order reduction method ([#3827](https://github.com/JuliaReach/LazySets.jl/pull/3827), [#3849](https://github.com/JuliaReach/LazySets.jl/pull/3849))
 - Add sampler for sparse polynomial zonotopes ([#3847](https://github.com/JuliaReach/LazySets.jl/pull/3847), [#3854](https://github.com/JuliaReach/LazySets.jl/pull/3854))
 - Add `area` for 3D sets (interpreted as the [surface area](https://en.wikipedia.org/wiki/Surface_area)) ([#3852](https://github.com/JuliaReach/LazySets.jl/pull/3852), [#3898](https://github.com/JuliaReach/LazySets.jl/pull/3898))
-- Add `scale` for `SparsePolynomialZonotope` ([#3908](https://github.com/JuliaReach/LazySets.jl/pull/3908))
+- Add `scale` for `SparsePolynomialZonotope` ([#3908](https://github.com/JuliaReach/LazySets.jl/pull/3908), [#3911](https://github.com/JuliaReach/LazySets.jl/pull/3911))
 - Add `distance` to point for `Universe` ([#3881](https://github.com/JuliaReach/LazySets.jl/pull/3881))
 
 #### Enhancements
