@@ -58,3 +58,4 @@ Contributors for this release:
 - Fix documentation of `CombinedSampler` ([#3918](https://github.com/JuliaReach/LazySets.jl/pull/3918))
 - Add note to documentation of `==` and `≈` ([#3919](https://github.com/JuliaReach/LazySets.jl/pull/3919))
 - Remove direct dependency of `IntervalModule` on `UnionSet` ([#3920](https://github.com/JuliaReach/LazySets.jl/pull/3920))
+- Fix test ([#3927](https://github.com/JuliaReach/LazySets.jl/pull/3927))
