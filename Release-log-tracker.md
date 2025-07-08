@@ -55,3 +55,4 @@ Contributors for this release:
 - Add missing documentation ([#3768](https://github.com/JuliaReach/LazySets.jl/pull/3768))
 - Make set tests standalone executable ([#3903](https://github.com/JuliaReach/LazySets.jl/pull/3903))
 - Remove `Makie` test dependency ([#3894](https://github.com/JuliaReach/LazySets.jl/pull/3894))
+- Fix documentation of `CombinedSampler` ([#3918](https://github.com/JuliaReach/LazySets.jl/pull/3918))
