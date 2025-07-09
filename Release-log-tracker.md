@@ -23,6 +23,7 @@ Contributors for this release:
 - Add `distance` to point for `Universe` ([#3881](https://github.com/JuliaReach/LazySets.jl/pull/3881))
 - Add `merge_id` and generalize `exact_sum` for `SparsePolynomialZonotope` ([#3905](https://github.com/JuliaReach/LazySets.jl/pull/3905))
 - Generalize `SparsePolynomialZonotope` methods to `AbstractSparsePolynomialZonotope` ([#3859](https://github.com/JuliaReach/LazySets.jl/pull/3859))
+- Add `linear_combination` for `AbstractSparsePolynomialZonotope` ([#3929](https://github.com/JuliaReach/LazySets.jl/pull/3929))
 
 #### Enhancements
 
@@ -31,6 +32,7 @@ Contributors for this release:
 - Simplify `affine_map_inverse` ([#3873](https://github.com/JuliaReach/LazySets.jl/pull/3873))
 - Faster `support_vector` for `Universe` ([#3902](https://github.com/JuliaReach/LazySets.jl/pull/3902))
 - Better `intersection` with `Interval` and other set ([#3913](https://github.com/JuliaReach/LazySets.jl/pull/3913))
+- Use `RejectionSampler` for `AbstractHyperrectangle`s ([#3916](https://github.com/JuliaReach/LazySets.jl/pull/3916))
 
 #### Bug fixes
 
@@ -59,3 +61,5 @@ Contributors for this release:
 - Add note to documentation of `==` and `≈` ([#3919](https://github.com/JuliaReach/LazySets.jl/pull/3919))
 - Remove direct dependency of `IntervalModule` on `UnionSet` ([#3920](https://github.com/JuliaReach/LazySets.jl/pull/3920))
 - Fix test ([#3927](https://github.com/JuliaReach/LazySets.jl/pull/3927))
+- Inline one-line helper functions ([#3758](https://github.com/JuliaReach/LazySets.jl/pull/3758))
+- Remove unused internal `PolynomialZonotope` alias ([#3922](https://github.com/JuliaReach/LazySets.jl/pull/3922))
