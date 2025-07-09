@@ -33,12 +33,14 @@ Contributors for this release:
 - Faster `support_vector` for `Universe` ([#3902](https://github.com/JuliaReach/LazySets.jl/pull/3902))
 - Better `intersection` with `Interval` and other set ([#3913](https://github.com/JuliaReach/LazySets.jl/pull/3913))
 - Use `RejectionSampler` for `AbstractHyperrectangle`s ([#3916](https://github.com/JuliaReach/LazySets.jl/pull/3916))
+- Add assertion about `SparsePolynomialZonotope.idx` length ([#3931](https://github.com/JuliaReach/LazySets.jl/pull/3931))
 
 #### Bug fixes
 
 - Fix missing import for `radius` of `Interval` ([#3862](https://github.com/JuliaReach/LazySets.jl/pull/3862))
 - Fix `area` for `Universe` ([#3898](https://github.com/JuliaReach/LazySets.jl/pull/3898))
 - Fix `rectify` for `Universe` ([#3901](https://github.com/JuliaReach/LazySets.jl/pull/3901))
+- Fix  `SparsePolynomialZonotope.idx` in `convert` ([#3931](https://github.com/JuliaReach/LazySets.jl/pull/3931))
 
 #### Internal changes
 
