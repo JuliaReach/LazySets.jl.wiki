@@ -43,6 +43,7 @@ Contributors for this release:
 - Fix `area` for `Universe` ([#3898](https://github.com/JuliaReach/LazySets.jl/pull/3898))
 - Fix `rectify` for `Universe` ([#3901](https://github.com/JuliaReach/LazySets.jl/pull/3901))
 - Fix  `SparsePolynomialZonotope.idx` in `convert` ([#3931](https://github.com/JuliaReach/LazySets.jl/pull/3931))
+- Fix `ispolyhedral` for `UnionSet` ([#3878](https://github.com/JuliaReach/LazySets.jl/pull/3878))
 
 #### Internal changes
 
