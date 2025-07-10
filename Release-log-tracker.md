@@ -35,6 +35,7 @@ Contributors for this release:
 - Better `intersection` with `Interval` and other set ([#3913](https://github.com/JuliaReach/LazySets.jl/pull/3913))
 - Use `RejectionSampler` for `AbstractHyperrectangle`s ([#3916](https://github.com/JuliaReach/LazySets.jl/pull/3916))
 - Add assertion about `SparsePolynomialZonotope.idx` length ([#3931](https://github.com/JuliaReach/LazySets.jl/pull/3931))
+- Faster 1-`norm` for `AbstractZonotope` ([#3924](https://github.com/JuliaReach/LazySets.jl/pull/3924))
 
 #### Bug fixes
 
@@ -68,3 +69,4 @@ Contributors for this release:
 - Remove unused internal `PolynomialZonotope` alias ([#3922](https://github.com/JuliaReach/LazySets.jl/pull/3922))
 - Unify order of `N` in tests ([#3937](https://github.com/JuliaReach/LazySets.jl/pull/3937))
 - Test `rand` with `Float32` ([#3936](https://github.com/JuliaReach/LazySets.jl/pull/3936))
+- Split `translate` and add `translate!` for `SparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
