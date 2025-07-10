@@ -24,7 +24,7 @@ Contributors for this release:
 - Add `merge_id` and generalize `exact_sum` for `SparsePolynomialZonotope` ([#3905](https://github.com/JuliaReach/LazySets.jl/pull/3905))
 - Generalize `SparsePolynomialZonotope` methods to `AbstractSparsePolynomialZonotope` ([#3859](https://github.com/JuliaReach/LazySets.jl/pull/3859))
 - Add `linear_combination` for `AbstractSparsePolynomialZonotope` ([#3929](https://github.com/JuliaReach/LazySets.jl/pull/3929))
-- Add `overapproximate` of the l1 norm for `AbstractZonotope` ([#3925](https://github.com/JuliaReach/LazySets.jl/pull/3925))
+- Add `overapproximate` of the l1 norm for `AbstractZonotope` ([#3925](https://github.com/JuliaReach/LazySets.jl/pull/3925), [#3938](https://github.com/JuliaReach/LazySets.jl/pull/3938))
 
 #### Enhancements
 
