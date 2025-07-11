@@ -36,6 +36,7 @@ Contributors for this release:
 - Use `RejectionSampler` for `AbstractHyperrectangle`s ([#3916](https://github.com/JuliaReach/LazySets.jl/pull/3916))
 - Add assertion about `SparsePolynomialZonotope.idx` length ([#3931](https://github.com/JuliaReach/LazySets.jl/pull/3931))
 - Faster 1-`norm` for `AbstractZonotope` ([#3924](https://github.com/JuliaReach/LazySets.jl/pull/3924))
+- Generalize `overapproximate` to `AbstractSparsePolynomialZonotope` ([#3934](https://github.com/JuliaReach/LazySets.jl/pull/3934))
 
 #### Bug fixes
 
@@ -71,3 +72,4 @@ Contributors for this release:
 - Unify order of `N` in tests ([#3937](https://github.com/JuliaReach/LazySets.jl/pull/3937))
 - Test `rand` with `Float32` ([#3936](https://github.com/JuliaReach/LazySets.jl/pull/3936))
 - Split `translate` and add `translate!` for `SparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
+- Add `@validate` macro to validate inputs ([#3939](https://github.com/JuliaReach/LazySets.jl/pull/3939))
