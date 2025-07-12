@@ -27,6 +27,7 @@ Contributors for this release:
 - Add `overapproximate` of the l1 norm for `AbstractZonotope` ([#3925](https://github.com/JuliaReach/LazySets.jl/pull/3925), [#3938](https://github.com/JuliaReach/LazySets.jl/pull/3938))
 - Refactor and extend `MatrixSets` module ([#3933](https://github.com/JuliaReach/LazySets.jl/pull/3933), [#3940](https://github.com/JuliaReach/LazySets.jl/pull/3940))
 - Add `rationalize` for `Interval` ([#3890](https://github.com/JuliaReach/LazySets.jl/pull/3890))
+- Add `overapproximate` of `ConvexHull(::AbstractSparsePolynomialZonotope,::AbstractSparsePolynomialZonotope)` with `SparsePolynomialZonotope` ([#3777](https://github.com/JuliaReach/LazySets.jl/pull/3777))
 
 #### Enhancements
 
@@ -39,6 +40,8 @@ Contributors for this release:
 - Add assertion about `SparsePolynomialZonotope.idx` length ([#3931](https://github.com/JuliaReach/LazySets.jl/pull/3931))
 - Faster 1-`norm` for `AbstractZonotope` ([#3924](https://github.com/JuliaReach/LazySets.jl/pull/3924))
 - Generalize `overapproximate` to `AbstractSparsePolynomialZonotope` ([#3934](https://github.com/JuliaReach/LazySets.jl/pull/3934))
+- Allow to construct H-rep from mixed numeric types ([#3776](https://github.com/JuliaReach/LazySets.jl/pull/3776))
+- Let 1D `linear_map` of zonotopic set remove redundant generator ([#3764](https://github.com/JuliaReach/LazySets.jl/pull/3764))
 
 #### Bug fixes
 
@@ -47,6 +50,7 @@ Contributors for this release:
 - Fix `rectify` for `Universe` ([#3901](https://github.com/JuliaReach/LazySets.jl/pull/3901))
 - Fix  `SparsePolynomialZonotope.idx` in `convert` ([#3931](https://github.com/JuliaReach/LazySets.jl/pull/3931))
 - Fix `ispolyhedral` for `UnionSet` ([#3878](https://github.com/JuliaReach/LazySets.jl/pull/3878))
+- Fix error message in `convert` to `HPolygon*` ([#3776](https://github.com/JuliaReach/LazySets.jl/pull/3776))
 
 #### Internal changes
 
