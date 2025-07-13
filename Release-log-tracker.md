@@ -30,7 +30,7 @@ Contributors for this release:
 - Add `overapproximate` of `ConvexHull(::AbstractSparsePolynomialZonotope,::AbstractSparsePolynomialZonotope)` with `SparsePolynomialZonotope` ([#3777](https://github.com/JuliaReach/LazySets.jl/pull/3777))
 - Add `an_element` for `Polygon` ([#3882](https://github.com/JuliaReach/LazySets.jl/pull/3882))
 - Add `translate!` for `AbstractSparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
-- Add `norm` and `overapproximate_norm` for `MatrixZonotope` ([#3941](https://github.com/JuliaReach/LazySets.jl/pull/3941))
+- Add `norm` and `overapproximate_norm` for `MatrixZonotope` ([#3941](https://github.com/JuliaReach/LazySets.jl/pull/3941), [#3948](https://github.com/JuliaReach/LazySets.jl/pull/3948))
 
 #### Enhancements
 
