@@ -28,6 +28,7 @@ Contributors for this release:
 - Refactor and extend `MatrixSets` module ([#3933](https://github.com/JuliaReach/LazySets.jl/pull/3933), [#3940](https://github.com/JuliaReach/LazySets.jl/pull/3940))
 - Add `rationalize` for `Interval` ([#3890](https://github.com/JuliaReach/LazySets.jl/pull/3890))
 - Add `overapproximate` of `ConvexHull(::AbstractSparsePolynomialZonotope,::AbstractSparsePolynomialZonotope)` with `SparsePolynomialZonotope` ([#3777](https://github.com/JuliaReach/LazySets.jl/pull/3777))
+- Add `an_element` for `Polygon` ([#3882](https://github.com/JuliaReach/LazySets.jl/pull/3882))
 
 #### Enhancements
 
