@@ -81,3 +81,4 @@ Contributors for this release:
 - Remove unused internal `PolynomialZonotope` alias ([#3922](https://github.com/JuliaReach/LazySets.jl/pull/3922))
 - Unify order of `N` in tests ([#3937](https://github.com/JuliaReach/LazySets.jl/pull/3937))
 - Test `rand` with `Float32` ([#3936](https://github.com/JuliaReach/LazySets.jl/pull/3936))
+- Add macro to only run `Float64` tests ([#3949](https://github.com/JuliaReach/LazySets.jl/pull/3949))
