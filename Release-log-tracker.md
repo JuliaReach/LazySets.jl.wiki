@@ -29,6 +29,7 @@ Contributors for this release:
 - Add `rationalize` for `Interval` ([#3890](https://github.com/JuliaReach/LazySets.jl/pull/3890))
 - Add `overapproximate` of `ConvexHull(::AbstractSparsePolynomialZonotope,::AbstractSparsePolynomialZonotope)` with `SparsePolynomialZonotope` ([#3777](https://github.com/JuliaReach/LazySets.jl/pull/3777))
 - Add `an_element` for `Polygon` ([#3882](https://github.com/JuliaReach/LazySets.jl/pull/3882))
+- Add `translate!` for `AbstractSparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
 
 #### Enhancements
 
@@ -43,6 +44,7 @@ Contributors for this release:
 - Generalize `overapproximate` to `AbstractSparsePolynomialZonotope` ([#3934](https://github.com/JuliaReach/LazySets.jl/pull/3934))
 - Allow to construct H-rep from mixed numeric types ([#3776](https://github.com/JuliaReach/LazySets.jl/pull/3776), [#3944](https://github.com/JuliaReach/LazySets.jl/pull/3944))
 - Let 1D `linear_map` of zonotopic set remove redundant generator ([#3764](https://github.com/JuliaReach/LazySets.jl/pull/3764))
+- Split `translate` for `AbstractSparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
 
 #### Bug fixes
 
@@ -78,4 +80,3 @@ Contributors for this release:
 - Remove unused internal `PolynomialZonotope` alias ([#3922](https://github.com/JuliaReach/LazySets.jl/pull/3922))
 - Unify order of `N` in tests ([#3937](https://github.com/JuliaReach/LazySets.jl/pull/3937))
 - Test `rand` with `Float32` ([#3936](https://github.com/JuliaReach/LazySets.jl/pull/3936))
-- Split `translate` and add `translate!` for `SparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
