@@ -11,7 +11,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Add `@validate` macro to validate inputs; this is mildly breaking in cases where invalid inputs were previously accepted ([#3939](https://github.com/JuliaReach/LazySets.jl/pull/3939), [#3943](https://github.com/JuliaReach/LazySets.jl/pull/3943), [#3947](https://github.com/JuliaReach/LazySets.jl/pull/3947))
 
 #### Features
 
@@ -79,4 +79,3 @@ Contributors for this release:
 - Unify order of `N` in tests ([#3937](https://github.com/JuliaReach/LazySets.jl/pull/3937))
 - Test `rand` with `Float32` ([#3936](https://github.com/JuliaReach/LazySets.jl/pull/3936))
 - Split `translate` and add `translate!` for `SparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
-- Add `@validate` macro to validate inputs ([#3939](https://github.com/JuliaReach/LazySets.jl/pull/3939), [#3943](https://github.com/JuliaReach/LazySets.jl/pull/3943))
