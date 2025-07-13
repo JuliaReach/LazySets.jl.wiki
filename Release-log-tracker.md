@@ -40,7 +40,7 @@ Contributors for this release:
 - Add assertion about `SparsePolynomialZonotope.idx` length ([#3931](https://github.com/JuliaReach/LazySets.jl/pull/3931))
 - Faster 1-`norm` for `AbstractZonotope` ([#3924](https://github.com/JuliaReach/LazySets.jl/pull/3924))
 - Generalize `overapproximate` to `AbstractSparsePolynomialZonotope` ([#3934](https://github.com/JuliaReach/LazySets.jl/pull/3934))
-- Allow to construct H-rep from mixed numeric types ([#3776](https://github.com/JuliaReach/LazySets.jl/pull/3776))
+- Allow to construct H-rep from mixed numeric types ([#3776](https://github.com/JuliaReach/LazySets.jl/pull/3776), [#3944](https://github.com/JuliaReach/LazySets.jl/pull/3944))
 - Let 1D `linear_map` of zonotopic set remove redundant generator ([#3764](https://github.com/JuliaReach/LazySets.jl/pull/3764))
 
 #### Bug fixes
