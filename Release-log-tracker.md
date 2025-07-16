@@ -82,3 +82,5 @@ Contributors for this release:
 - Unify order of `N` in tests ([#3937](https://github.com/JuliaReach/LazySets.jl/pull/3937))
 - Test `rand` with `Float32` ([#3936](https://github.com/JuliaReach/LazySets.jl/pull/3936))
 - Add macro to only run `Float64` tests ([#3949](https://github.com/JuliaReach/LazySets.jl/pull/3949))
+- Revise docs of `is_interior_point` ([#3951](https://github.com/JuliaReach/LazySets.jl/pull/3951))
+- Revise tests for `SimpleSparsePolynomialZonotope` ([#3952](https://github.com/JuliaReach/LazySets.jl/pull/3952))
