@@ -46,6 +46,7 @@ Contributors for this release:
 - Allow to construct H-rep from mixed numeric types ([#3776](https://github.com/JuliaReach/LazySets.jl/pull/3776), [#3944](https://github.com/JuliaReach/LazySets.jl/pull/3944))
 - Let 1D `linear_map` of zonotopic set remove redundant generator ([#3764](https://github.com/JuliaReach/LazySets.jl/pull/3764))
 - Split `translate` for `AbstractSparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
+- Throw error in `an_element` of negative `Bloating` ([#3957](https://github.com/JuliaReach/LazySets.jl/pull/3957))
 
 #### Bug fixes
 
