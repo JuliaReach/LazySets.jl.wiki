@@ -47,6 +47,7 @@ Contributors for this release:
 - Let 1D `linear_map` of zonotopic set remove redundant generator ([#3764](https://github.com/JuliaReach/LazySets.jl/pull/3764))
 - Split `translate` for `AbstractSparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
 - Throw error in `an_element` of negative `Bloating` ([#3957](https://github.com/JuliaReach/LazySets.jl/pull/3957))
+- Faster `overapproximate` of `SparsePolynomialZonotope` with `UnionSetArray{<:Zonotope}` ([#3855](https://github.com/JuliaReach/LazySets.jl/pull/3855))
 
 #### Bug fixes
 
