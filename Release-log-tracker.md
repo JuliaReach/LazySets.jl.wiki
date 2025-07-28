@@ -48,6 +48,7 @@ Contributors for this release:
 - Split `translate` for `AbstractSparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
 - Throw error in `an_element` of negative `Bloating` ([#3957](https://github.com/JuliaReach/LazySets.jl/pull/3957))
 - Faster `overapproximate` of `SparsePolynomialZonotope` with `UnionSetArray{<:Zonotope}` ([#3855](https://github.com/JuliaReach/LazySets.jl/pull/3855))
+- Fix `overapproximate` of `AbstractSparsePolynomialZonotope` with `UnionSetArray{Zonotope}` if there are no dependent generators ([#3971](https://github.com/JuliaReach/LazySets.jl/pull/3971))
 
 #### Bug fixes
 
