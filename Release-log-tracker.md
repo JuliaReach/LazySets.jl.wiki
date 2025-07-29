@@ -34,6 +34,7 @@ Contributors for this release:
 - Add `translate!` for `AbstractSparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
 - Add `norm` and `overapproximate_norm` for `MatrixZonotope` ([#3941](https://github.com/JuliaReach/LazySets.jl/pull/3941), [#3948](https://github.com/JuliaReach/LazySets.jl/pull/3948))
 - Add `linear_map` for `AbstractMatrixZonotope` and  `SparsePolynomialZonotope` ([#3969](https://github.com/JuliaReach/LazySets.jl/pull/3969))
+- Add `overapproximate` for `LinearMap` between `AbstractMatrixZonotope` and `SparsePolynomialZonotope` ([#3975](https://github.com/JuliaReach/LazySets.jl/pull/3975))
 
 #### Enhancements
 
