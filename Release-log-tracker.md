@@ -57,7 +57,7 @@ Contributors for this release:
 - Split `translate` for `AbstractSparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
 - Throw error in `an_element` of negative `Bloating` ([#3957](https://github.com/JuliaReach/LazySets.jl/pull/3957))
 - Faster `overapproximate` of `SparsePolynomialZonotope` with `UnionSetArray{<:Zonotope}` ([#3855](https://github.com/JuliaReach/LazySets.jl/pull/3855))
-- Fix `overapproximate` of `AbstractSparsePolynomialZonotope` with `UnionSetArray{Zonotope}` if there are no dependent generators ([#3971](https://github.com/JuliaReach/LazySets.jl/pull/3971))
+- Support `witness` option of `isuniversal` for `Polygon` ([#3978](https://github.com/JuliaReach/LazySets.jl/pull/3978))
 
 #### Bug fixes
 
@@ -67,7 +67,8 @@ Contributors for this release:
 - Fix `SparsePolynomialZonotope.idx` in `convert` ([#3931](https://github.com/JuliaReach/LazySets.jl/pull/3931))
 - Fix `ispolyhedral` for `UnionSet` ([#3878](https://github.com/JuliaReach/LazySets.jl/pull/3878))
 - Fix error message in `convert` to `HPolygon*` ([#3776](https://github.com/JuliaReach/LazySets.jl/pull/3776))
-- Preserve ID in concrete `minkowski_sum` and `cartesian_product` between `SparsePolynomialZonotope` and `AbstractZonotope` ([#3977](https://github.com/JuliaReach/LazySets.jl/pull/3977))
+- Fix `overapproximate` of `AbstractSparsePolynomialZonotope` with `UnionSetArray{Zonotope}` if there are no dependent generators ([#3971](https://github.com/JuliaReach/LazySets.jl/pull/3971))
+- Fix IDs in `minkowski_sum` and `cartesian_product` between `SparsePolynomialZonotope` and `AbstractZonotope` ([#3977](https://github.com/JuliaReach/LazySets.jl/pull/3977))
 
 #### Internal changes
 
