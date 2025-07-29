@@ -12,7 +12,8 @@ Contributors for this release:
 #### Breaking changes
 
 - Add `@validate` macro to validate inputs; this is mildly breaking in cases where invalid inputs were previously accepted ([#3939](https://github.com/JuliaReach/LazySets.jl/pull/3939), [#3943](https://github.com/JuliaReach/LazySets.jl/pull/3943), [#3947](https://github.com/JuliaReach/LazySets.jl/pull/3947))
-- Extend `ExponentialMap` to support `MatrixZonotopeExp`s and rename `spmexp` field to `expmat` ([#3970](https://github.com/JuliaReach/LazySets.jl/pull/3970))
+- Extend `ExponentialMap` to support `MatrixZonotopeExp`s and rename `spmexp` field to `expmat` (use the `matrix` getter to be unaffected by this change)) ([#3970](https://github.com/JuliaReach/LazySets.jl/pull/3970))
+- Extend `LinearMap` to support `AbstractMatrixZonotope`s ([#3969](https://github.com/JuliaReach/LazySets.jl/pull/3969))
 
 #### Features
 
