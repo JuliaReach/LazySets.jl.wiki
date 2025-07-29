@@ -38,6 +38,8 @@ Contributors for this release:
 - Add `overapproximate` for `LinearMap` between `AbstractMatrixZonotope` and `SparsePolynomialZonotope` ([#3975](https://github.com/JuliaReach/LazySets.jl/pull/3975))
 - Add `linear_map_inverse` for `EmptySet` ([#3887](https://github.com/JuliaReach/LazySets.jl/pull/3887))
 - Add `isuniversal` for `AbstractAffineMap` ([#3744](https://github.com/JuliaReach/LazySets.jl/pull/3744))
+- Add `witness` option to `isempty` for `EmptySet` ([#3884](https://github.com/JuliaReach/LazySets.jl/pull/3884))
+- Add `linear_combination` and `convex_hull` for `AbstractPolynomialZonotope` ([#3778](https://github.com/JuliaReach/LazySets.jl/pull/3778))
 
 #### Enhancements
 
