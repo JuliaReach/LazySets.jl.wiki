@@ -14,6 +14,7 @@ Contributors for this release:
 - Add `@validate` macro to validate inputs; this is mildly breaking in cases where invalid inputs were previously accepted ([#3939](https://github.com/JuliaReach/LazySets.jl/pull/3939), [#3943](https://github.com/JuliaReach/LazySets.jl/pull/3943), [#3947](https://github.com/JuliaReach/LazySets.jl/pull/3947))
 - Extend `ExponentialMap` to support `MatrixZonotopeExp`s and rename `spmexp` field to `expmat` (use the `matrix` getter to be unaffected by this change)) ([#3970](https://github.com/JuliaReach/LazySets.jl/pull/3970))
 - Extend `LinearMap` to support `AbstractMatrixZonotope`s ([#3969](https://github.com/JuliaReach/LazySets.jl/pull/3969))
+- Rename `stack` to `directions` for template directions ([#3921](https://github.com/JuliaReach/LazySets.jl/pull/3921))
 
 #### Features
 
@@ -35,6 +36,8 @@ Contributors for this release:
 - Add `norm` and `overapproximate_norm` for `MatrixZonotope` ([#3941](https://github.com/JuliaReach/LazySets.jl/pull/3941), [#3948](https://github.com/JuliaReach/LazySets.jl/pull/3948))
 - Add `linear_map` for `AbstractMatrixZonotope` and  `SparsePolynomialZonotope` ([#3969](https://github.com/JuliaReach/LazySets.jl/pull/3969))
 - Add `overapproximate` for `LinearMap` between `AbstractMatrixZonotope` and `SparsePolynomialZonotope` ([#3975](https://github.com/JuliaReach/LazySets.jl/pull/3975))
+- Add `linear_map_inverse` for `EmptySet` ([#3887](https://github.com/JuliaReach/LazySets.jl/pull/3887))
+- Add `isuniversal` for `AbstractAffineMap` ([#3744](https://github.com/JuliaReach/LazySets.jl/pull/3744))
 
 #### Enhancements
 
@@ -92,3 +95,4 @@ Contributors for this release:
 - Add macro to only run `Float64` tests ([#3949](https://github.com/JuliaReach/LazySets.jl/pull/3949))
 - Revise docs of `is_interior_point` ([#3951](https://github.com/JuliaReach/LazySets.jl/pull/3951))
 - Revise tests for `SimpleSparsePolynomialZonotope` ([#3952](https://github.com/JuliaReach/LazySets.jl/pull/3952))
+- Remove documentation for aliases ([#3926](https://github.com/JuliaReach/LazySets.jl/pull/3926))
