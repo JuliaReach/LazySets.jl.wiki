@@ -58,9 +58,10 @@ Contributors for this release:
 - Fix missing import for `radius` of `Interval` ([#3862](https://github.com/JuliaReach/LazySets.jl/pull/3862))
 - Fix `area` for `Universe` ([#3898](https://github.com/JuliaReach/LazySets.jl/pull/3898))
 - Fix `rectify` for `Universe` ([#3901](https://github.com/JuliaReach/LazySets.jl/pull/3901))
-- Fix  `SparsePolynomialZonotope.idx` in `convert` ([#3931](https://github.com/JuliaReach/LazySets.jl/pull/3931))
+- Fix `SparsePolynomialZonotope.idx` in `convert` ([#3931](https://github.com/JuliaReach/LazySets.jl/pull/3931))
 - Fix `ispolyhedral` for `UnionSet` ([#3878](https://github.com/JuliaReach/LazySets.jl/pull/3878))
 - Fix error message in `convert` to `HPolygon*` ([#3776](https://github.com/JuliaReach/LazySets.jl/pull/3776))
+- Preserve ID in concrete `minkowski_sum` and `cartesian_product` between `SparsePolynomialZonotope` and `AbstractZonotope` ([#3977](https://github.com/JuliaReach/LazySets.jl/pull/3977))
 
 #### Internal changes
 
