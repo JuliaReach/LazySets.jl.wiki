@@ -12,9 +12,9 @@ Contributors for this release:
 #### Breaking changes
 
 - Add `@validate` macro to validate inputs; this is mildly breaking in cases where invalid inputs were previously accepted ([#3939](https://github.com/JuliaReach/LazySets.jl/pull/3939), [#3943](https://github.com/JuliaReach/LazySets.jl/pull/3943), [#3947](https://github.com/JuliaReach/LazySets.jl/pull/3947))
-- Extend `ExponentialMap` to support `MatrixZonotopeExp`s and rename `spmexp` field to `expmat` (use the `matrix` getter to be unaffected by this change)) ([#3970](https://github.com/JuliaReach/LazySets.jl/pull/3970))
+- Extend `ExponentialMap` to support `MatrixZonotopeExp`s and rename `spmexp` field to `expmat` (use the `matrix` getter to be unaffected by this change) ([#3970](https://github.com/JuliaReach/LazySets.jl/pull/3970))
 - Extend `LinearMap` to support `AbstractMatrixZonotope`s ([#3969](https://github.com/JuliaReach/LazySets.jl/pull/3969))
-- Rename `stack` to `directions` for template directions ([#3921](https://github.com/JuliaReach/LazySets.jl/pull/3921))
+- Rename `stack` fields to `directions` for some template directions ([#3921](https://github.com/JuliaReach/LazySets.jl/pull/3921))
 
 #### Features
 
@@ -40,6 +40,7 @@ Contributors for this release:
 - Add `isuniversal` for `AbstractAffineMap` ([#3744](https://github.com/JuliaReach/LazySets.jl/pull/3744))
 - Add `witness` option to `isempty` for `EmptySet` ([#3884](https://github.com/JuliaReach/LazySets.jl/pull/3884))
 - Add `linear_combination` and `convex_hull` for `AbstractPolynomialZonotope` ([#3778](https://github.com/JuliaReach/LazySets.jl/pull/3778))
+- Add `overapproximate` for `ExponentialMap` of `AbstractMatrixZonotope` with `SparsePolynomialZonotope` and `AbstractZonotope` ([#3979](https://github.com/JuliaReach/LazySets.jl/pull/3979))
 
 #### Enhancements
 
@@ -70,6 +71,7 @@ Contributors for this release:
 - Fix `overapproximate` of `AbstractSparsePolynomialZonotope` with `UnionSetArray{Zonotope}` if there are no dependent generators ([#3971](https://github.com/JuliaReach/LazySets.jl/pull/3971))
 - Fix IDs in `minkowski_sum` and `cartesian_product` between `SparsePolynomialZonotope` and `AbstractZonotope` ([#3977](https://github.com/JuliaReach/LazySets.jl/pull/3977))
 - Fix IDs in `linear_map` for `SparsePolynomialZonotope` ([#3980](https://github.com/JuliaReach/LazySets.jl/pull/3980))
+- Fix IDs in `remove_redundant_generators` for `SparsePolynomialZonotope` ([#3979](https://github.com/JuliaReach/LazySets.jl/pull/3979))
 
 #### Internal changes
 
