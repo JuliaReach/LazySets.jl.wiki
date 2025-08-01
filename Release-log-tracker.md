@@ -34,7 +34,7 @@ Contributors for this release:
 - Add `an_element` for `Polygon` ([#3882](https://github.com/JuliaReach/LazySets.jl/pull/3882))
 - Add `translate!` for `AbstractSparsePolynomialZonotope`s ([#3935](https://github.com/JuliaReach/LazySets.jl/pull/3935))
 - Add `norm` and `overapproximate_norm` for `MatrixZonotope` ([#3941](https://github.com/JuliaReach/LazySets.jl/pull/3941), [#3948](https://github.com/JuliaReach/LazySets.jl/pull/3948))
-- Add `linear_map` for `AbstractMatrixZonotope` and  `SparsePolynomialZonotope` ([#3969](https://github.com/JuliaReach/LazySets.jl/pull/3969))
+- Add `linear_map` for `AbstractMatrixZonotope` and  `SparsePolynomialZonotope` ([#3969](https://github.com/JuliaReach/LazySets.jl/pull/3969), [#3985](https://github.com/JuliaReach/LazySets.jl/pull/3985))
 - Add `overapproximate` for `LinearMap` between `AbstractMatrixZonotope` and `SparsePolynomialZonotope` ([#3975](https://github.com/JuliaReach/LazySets.jl/pull/3975))
 - Add `linear_map_inverse` for `EmptySet` ([#3887](https://github.com/JuliaReach/LazySets.jl/pull/3887))
 - Add `isuniversal` for `AbstractAffineMap` ([#3744](https://github.com/JuliaReach/LazySets.jl/pull/3744))
