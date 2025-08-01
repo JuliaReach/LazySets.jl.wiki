@@ -88,7 +88,7 @@ Contributors for this release:
 - Use capital letters for `Interval`s ([#3874](https://github.com/JuliaReach/LazySets.jl/pull/3874))
 - Bump compat for Makie to v0.24 in tests ([#3886](https://github.com/JuliaReach/LazySets.jl/pull/3886))
 - Add missing documentation ([#3768](https://github.com/JuliaReach/LazySets.jl/pull/3768))
-- Make set tests standalone executable ([#3903](https://github.com/JuliaReach/LazySets.jl/pull/3903))
+- Make set tests standalone executable ([#3903](https://github.com/JuliaReach/LazySets.jl/pull/3903), [#3983](https://github.com/JuliaReach/LazySets.jl/pull/3983))
 - Remove `Makie` test dependency ([#3894](https://github.com/JuliaReach/LazySets.jl/pull/3894))
 - Fix documentation of `CombinedSampler` ([#3918](https://github.com/JuliaReach/LazySets.jl/pull/3918))
 - Add note to documentation of `==` and `≈` ([#3919](https://github.com/JuliaReach/LazySets.jl/pull/3919))
