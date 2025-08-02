@@ -73,6 +73,7 @@ Contributors for this release:
 - Fix IDs in `minkowski_sum` and `cartesian_product` between `SparsePolynomialZonotope` and `AbstractZonotope` ([#3977](https://github.com/JuliaReach/LazySets.jl/pull/3977))
 - Fix IDs in `linear_map` for `SparsePolynomialZonotope` ([#3980](https://github.com/JuliaReach/LazySets.jl/pull/3980))
 - Fix IDs in `remove_redundant_generators` for `SparsePolynomialZonotope` ([#3979](https://github.com/JuliaReach/LazySets.jl/pull/3979))
+- Fix `remove_redundant_generators` for `SparsePolynomialZonotope` not removing all redundancies ([#3986](https://github.com/JuliaReach/LazySets.jl/pull/3986))
 
 #### Internal changes
 
@@ -89,7 +90,7 @@ Contributors for this release:
 - Use capital letters for `Interval`s ([#3874](https://github.com/JuliaReach/LazySets.jl/pull/3874))
 - Bump compat for Makie to v0.24 in tests ([#3886](https://github.com/JuliaReach/LazySets.jl/pull/3886))
 - Add missing documentation ([#3768](https://github.com/JuliaReach/LazySets.jl/pull/3768))
-- Make set tests standalone executable ([#3903](https://github.com/JuliaReach/LazySets.jl/pull/3903), [#3983](https://github.com/JuliaReach/LazySets.jl/pull/3983))
+- Make set tests standalone executable ([#3903](https://github.com/JuliaReach/LazySets.jl/pull/3903), [#3983](https://github.com/JuliaReach/LazySets.jl/pull/3983), [#3987](https://github.com/JuliaReach/LazySets.jl/pull/3987))
 - Remove `Makie` test dependency ([#3894](https://github.com/JuliaReach/LazySets.jl/pull/3894))
 - Fix documentation of `CombinedSampler` ([#3918](https://github.com/JuliaReach/LazySets.jl/pull/3918))
 - Add note to documentation of `==` and `≈` ([#3919](https://github.com/JuliaReach/LazySets.jl/pull/3919))
