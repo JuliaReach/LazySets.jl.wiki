@@ -11,7 +11,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Add `@validate` macro to validate inputs; this is mildly breaking in cases where invalid inputs were previously accepted ([#3939](https://github.com/JuliaReach/LazySets.jl/pull/3939), [#3943](https://github.com/JuliaReach/LazySets.jl/pull/3943), [#3947](https://github.com/JuliaReach/LazySets.jl/pull/3947), [#3992](https://github.com/JuliaReach/LazySets.jl/pull/3992))
+- Add `@validate` macro to validate inputs; this is mildly breaking in cases where invalid inputs were previously accepted ([#3939](https://github.com/JuliaReach/LazySets.jl/pull/3939), [#3943](https://github.com/JuliaReach/LazySets.jl/pull/3943), [#3947](https://github.com/JuliaReach/LazySets.jl/pull/3947), [#3992](https://github.com/JuliaReach/LazySets.jl/pull/3992), [#3994](https://github.com/JuliaReach/LazySets.jl/pull/3994))
 - Extend `ExponentialMap` to support `MatrixZonotopeExp`s and rename `spmexp` field to `expmat` (use the `matrix` getter to be unaffected by this change) ([#3970](https://github.com/JuliaReach/LazySets.jl/pull/3970))
 - Extend `LinearMap` to support `AbstractMatrixZonotope`s ([#3969](https://github.com/JuliaReach/LazySets.jl/pull/3969))
 - Rename `stack` fields to `directions` for some template directions ([#3921](https://github.com/JuliaReach/LazySets.jl/pull/3921))
@@ -104,3 +104,4 @@ Contributors for this release:
 - Revise docs of `is_interior_point` ([#3951](https://github.com/JuliaReach/LazySets.jl/pull/3951))
 - Revise tests for `SimpleSparsePolynomialZonotope` ([#3952](https://github.com/JuliaReach/LazySets.jl/pull/3952))
 - Remove documentation for aliases ([#3926](https://github.com/JuliaReach/LazySets.jl/pull/3926))
+- Deactivate Windows CI run ([#3993](https://github.com/JuliaReach/LazySets.jl/pull/3993))
