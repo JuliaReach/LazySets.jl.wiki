@@ -43,6 +43,8 @@ Contributors for this release:
 - Add `overapproximate` for `ExponentialMap` of `AbstractMatrixZonotope` with `SparsePolynomialZonotope` and `AbstractZonotope` ([#3979](https://github.com/JuliaReach/LazySets.jl/pull/3979), [#3982](https://github.com/JuliaReach/LazySets.jl/pull/3982))
 - Add `overapproximate` for `ExponentialMap` of `AbstractMatrix` with `SparsePolynomialZonotope` ([#3984](https://github.com/JuliaReach/LazySets.jl/pull/3984))
 - Add `remove_redundant_generators` for matrix ([#3988](https://github.com/JuliaReach/LazySets.jl/pull/3988))
+- Add `overapproximate` for `MatrixZonotope` with `IntervalMatrix` ([#3996](https://github.com/JuliaReach/LazySets.jl/pull/3996))
+- Add `overapproximate` for `MatrixZonotopeProduct` with `MatrixZonotope` ([#3996](https://github.com/JuliaReach/LazySets.jl/pull/3996))
 
 #### Enhancements
 
