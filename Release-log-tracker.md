@@ -42,6 +42,7 @@ Contributors for this release:
 - Add `linear_combination` and `convex_hull` for `AbstractPolynomialZonotope` ([#3778](https://github.com/JuliaReach/LazySets.jl/pull/3778))
 - Add `overapproximate` for `ExponentialMap` of `AbstractMatrixZonotope` with `SparsePolynomialZonotope` and `AbstractZonotope` ([#3979](https://github.com/JuliaReach/LazySets.jl/pull/3979), [#3982](https://github.com/JuliaReach/LazySets.jl/pull/3982))
 - Add `overapproximate` for `ExponentialMap` of `AbstractMatrix` with `SparsePolynomialZonotope` ([#3984](https://github.com/JuliaReach/LazySets.jl/pull/3984))
+- Add `remove_redundant_generators` for matrix ([#3988](https://github.com/JuliaReach/LazySets.jl/pull/3988))
 
 #### Enhancements
 
@@ -60,6 +61,7 @@ Contributors for this release:
 - Throw error in `an_element` of negative `Bloating` ([#3957](https://github.com/JuliaReach/LazySets.jl/pull/3957))
 - Faster `overapproximate` of `SparsePolynomialZonotope` with `UnionSetArray{<:Zonotope}` ([#3855](https://github.com/JuliaReach/LazySets.jl/pull/3855))
 - Support `witness` option of `isuniversal` for `Polygon` ([#3978](https://github.com/JuliaReach/LazySets.jl/pull/3978))
+- Make `isapprox` the main definition of `≈` ([#3923](https://github.com/JuliaReach/LazySets.jl/pull/3923))
 
 #### Bug fixes
 
