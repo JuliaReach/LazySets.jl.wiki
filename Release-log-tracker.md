@@ -67,6 +67,7 @@ Contributors for this release:
 - Add `isempty` witness for `AbstractCentrallySymmetric` ([#3899](https://github.com/JuliaReach/LazySets.jl/pull/3899))
 - Let `isequivalent` for `AbstractSingleton`s use approximate comparisons ([#3909](https://github.com/JuliaReach/LazySets.jl/pull/3909))
 - Use `_isapprox` instead of `isapprox` ([#3928](https://github.com/JuliaReach/LazySets.jl/pull/3928))
+- Better `isequivalent` for `AbstractSingleton` and `AbstractHyperrectangle` ([#3910](https://github.com/JuliaReach/LazySets.jl/pull/3910))
 
 #### Bug fixes
 
