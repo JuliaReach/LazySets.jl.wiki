@@ -68,7 +68,7 @@ Contributors for this release:
 - Let `isequivalent` for `AbstractSingleton`s use approximate comparisons ([#3909](https://github.com/JuliaReach/LazySets.jl/pull/3909))
 - Use `_isapprox` instead of `isapprox` ([#3928](https://github.com/JuliaReach/LazySets.jl/pull/3928))
 - Better `isequivalent` for `AbstractSingleton` and `AbstractHyperrectangle` ([#3910](https://github.com/JuliaReach/LazySets.jl/pull/3910))
-- Optimize `remove_redundant_generators` for matrices/zonotopes ([#3998](https://github.com/JuliaReach/LazySets.jl/pull/3998))
+- Faster `remove_redundant_generators` for matrices/zonotopes ([#3998](https://github.com/JuliaReach/LazySets.jl/pull/3998))
 
 #### Bug fixes
 
