@@ -64,6 +64,9 @@ Contributors for this release:
 - Faster `overapproximate` of `SparsePolynomialZonotope` with `UnionSetArray{<:Zonotope}` ([#3855](https://github.com/JuliaReach/LazySets.jl/pull/3855))
 - Support `witness` option of `isuniversal` for `Polygon` ([#3978](https://github.com/JuliaReach/LazySets.jl/pull/3978))
 - Make `isapprox` the main definition of `≈` ([#3923](https://github.com/JuliaReach/LazySets.jl/pull/3923))
+- Add `isempty` witness for `AbstractCentrallySymmetric` ([#3899](https://github.com/JuliaReach/LazySets.jl/pull/3899))
+- Let `isequivalent` for `AbstractSingleton`s use approximate comparisons ([#3909](https://github.com/JuliaReach/LazySets.jl/pull/3909))
+- Use `_isapprox` instead of `isapprox` ([#3928](https://github.com/JuliaReach/LazySets.jl/pull/3928))
 
 #### Bug fixes
 
@@ -78,6 +81,7 @@ Contributors for this release:
 - Fix IDs in `linear_map` for `SparsePolynomialZonotope` ([#3980](https://github.com/JuliaReach/LazySets.jl/pull/3980))
 - Fix IDs in `remove_redundant_generators` for `SparsePolynomialZonotope` ([#3979](https://github.com/JuliaReach/LazySets.jl/pull/3979))
 - Fix `remove_redundant_generators` for `SparsePolynomialZonotope` not removing all redundancies ([#3986](https://github.com/JuliaReach/LazySets.jl/pull/3986))
+- Fix `an_element` fallback for unbounded sets ([#3763](https://github.com/JuliaReach/LazySets.jl/pull/3763))
 
 #### Internal changes
 
