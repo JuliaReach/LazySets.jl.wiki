@@ -45,6 +45,7 @@ Contributors for this release:
 - Add `remove_redundant_generators` for matrix ([#3988](https://github.com/JuliaReach/LazySets.jl/pull/3988))
 - Add `overapproximate` for `MatrixZonotope` with `IntervalMatrix` ([#3996](https://github.com/JuliaReach/LazySets.jl/pull/3996))
 - Add `overapproximate` for `MatrixZonotopeProduct` with `MatrixZonotope` ([#3996](https://github.com/JuliaReach/LazySets.jl/pull/3996))
+- Add `order`, `reduce_order`, `remove_redundant_generators`, and `minkowski_sum`  for `MatrixZonotope` ([#3999](https://github.com/JuliaReach/LazySets.jl/pull/3999))
 
 #### Enhancements
 
