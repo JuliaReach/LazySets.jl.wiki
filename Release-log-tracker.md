@@ -70,6 +70,7 @@ Contributors for this release:
 - Use `_isapprox` instead of `isapprox` ([#3928](https://github.com/JuliaReach/LazySets.jl/pull/3928))
 - Better `isequivalent` for `AbstractSingleton` and `AbstractHyperrectangle` ([#3910](https://github.com/JuliaReach/LazySets.jl/pull/3910))
 - Faster `remove_redundant_generators` for matrices/zonotopes ([#3998](https://github.com/JuliaReach/LazySets.jl/pull/3998))
+- Add some `isconvextype` special cases for `Rectification` ([#3775](https://github.com/JuliaReach/LazySets.jl/pull/3775))
 
 #### Bug fixes
 
@@ -85,6 +86,7 @@ Contributors for this release:
 - Fix IDs in `remove_redundant_generators` for `SparsePolynomialZonotope` ([#3979](https://github.com/JuliaReach/LazySets.jl/pull/3979))
 - Fix `remove_redundant_generators` for `SparsePolynomialZonotope` not removing all redundancies ([#3986](https://github.com/JuliaReach/LazySets.jl/pull/3986))
 - Fix `an_element` fallback for unbounded sets ([#3763](https://github.com/JuliaReach/LazySets.jl/pull/3763))
+- Fix `isbounded` necessary check for `AbstractPolyhedron` ([#3774](https://github.com/JuliaReach/LazySets.jl/pull/3774))
 
 #### Internal changes
 
