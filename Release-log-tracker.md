@@ -118,4 +118,4 @@ Contributors for this release:
 - Revise tests for `SimpleSparsePolynomialZonotope` ([#3952](https://github.com/JuliaReach/LazySets.jl/pull/3952))
 - Remove documentation for aliases ([#3926](https://github.com/JuliaReach/LazySets.jl/pull/3926))
 - Deactivate Windows CI run ([#3993](https://github.com/JuliaReach/LazySets.jl/pull/3993))
-- Fix creation of tagged docs versions ([#3995](https://github.com/JuliaReach/LazySets.jl/pull/3995))
+- Fix creation of tagged docs versions ([#3995](https://github.com/JuliaReach/LazySets.jl/pull/3995), [#4005](https://github.com/JuliaReach/LazySets.jl/pull/4005))
