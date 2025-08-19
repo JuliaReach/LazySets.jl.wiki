@@ -71,6 +71,7 @@ Contributors for this release:
 - Better `isequivalent` for `AbstractSingleton` and `AbstractHyperrectangle` ([#3910](https://github.com/JuliaReach/LazySets.jl/pull/3910))
 - Faster `remove_redundant_generators` for matrices/zonotopes ([#3998](https://github.com/JuliaReach/LazySets.jl/pull/3998))
 - Add some `isconvextype` special cases for `Rectification` ([#3775](https://github.com/JuliaReach/LazySets.jl/pull/3775))
+- Move `convert` method to `SimpleSparsePolynomialZonotopeModule` ([#4010](https://github.com/JuliaReach/LazySets.jl/pull/4010))
 
 #### Bug fixes
 
