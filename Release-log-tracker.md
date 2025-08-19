@@ -15,6 +15,7 @@ Contributors for this release:
 - Extend `ExponentialMap` to support `MatrixZonotopeExp`s and rename `spmexp` field to `expmat` (use the `matrix` getter to be unaffected by this change) ([#3970](https://github.com/JuliaReach/LazySets.jl/pull/3970))
 - Extend `LinearMap` to support `AbstractMatrixZonotope`s ([#3969](https://github.com/JuliaReach/LazySets.jl/pull/3969))
 - Rename `stack` fields to `directions` for some template directions ([#3921](https://github.com/JuliaReach/LazySets.jl/pull/3921))
+- Remove methods for `IntervalArithmetic` types ([#3945](https://github.com/JuliaReach/LazySets.jl/pull/3945))
 
 #### Features
 
