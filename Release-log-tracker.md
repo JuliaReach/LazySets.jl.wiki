@@ -26,3 +26,4 @@ Contributors for this release:
 #### Internal changes
 
 - Allow SymEngine v0.13 in tests/docs ([#4016](https://github.com/JuliaReach/LazySets.jl/pull/4016))
+- Polish bibliography ([#4018](https://github.com/JuliaReach/LazySets.jl/pull/4018))
