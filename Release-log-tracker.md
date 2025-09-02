@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Change default `convert` from `AbstractZonotope` to `SparsePolynomialZonotope` ([#4017](https://github.com/JuliaReach/LazySets.jl/pull/4017))
 
 #### Bug fixes
 
