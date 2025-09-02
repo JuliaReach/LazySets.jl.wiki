@@ -27,3 +27,4 @@ Contributors for this release:
 
 - Allow SymEngine v0.13 in tests/docs ([#4016](https://github.com/JuliaReach/LazySets.jl/pull/4016))
 - Polish bibliography ([#4018](https://github.com/JuliaReach/LazySets.jl/pull/4018))
+- Use dynamic RNG seed in tests ([#4013](https://github.com/JuliaReach/LazySets.jl/pull/4013))
