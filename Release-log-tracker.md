@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix numeric type of `center` and `genmat` for `HParallelotope` ([#4020](https://github.com/JuliaReach/LazySets.jl/pull/4020))
 
 #### Internal changes
 
