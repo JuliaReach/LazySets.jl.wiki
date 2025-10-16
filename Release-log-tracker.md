@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `ispolyhedraltype` trait ([#3877](https://github.com/JuliaReach/LazySets.jl/pull/3877))
 
 #### Enhancements
 
