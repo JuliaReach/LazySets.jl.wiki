@@ -30,3 +30,4 @@ Contributors for this release:
 - Polish bibliography ([#4018](https://github.com/JuliaReach/LazySets.jl/pull/4018))
 - Use dynamic RNG seed in tests ([#4013](https://github.com/JuliaReach/LazySets.jl/pull/4013), [#4022](https://github.com/JuliaReach/LazySets.jl/pull/4022))
 - Fix error message ([#4021](https://github.com/JuliaReach/LazySets.jl/pull/4021))
+- Revise tests ([#4032](https://github.com/JuliaReach/LazySets.jl/pull/4032), [#4033](https://github.com/JuliaReach/LazySets.jl/pull/4033))
