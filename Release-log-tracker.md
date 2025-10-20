@@ -14,7 +14,7 @@ Contributors for this release:
 #### Features
 
 - Add `ispolyhedraltype` trait ([#3877](https://github.com/JuliaReach/LazySets.jl/pull/3877))
-- Add `ispolytopic` function ([#4008](https://github.com/JuliaReach/LazySets.jl/pull/4008))
+- Add `ispolytopic` function ([#4008](https://github.com/JuliaReach/LazySets.jl/pull/4008), [#4034](https://github.com/JuliaReach/LazySets.jl/pull/4034))
 
 #### Enhancements
 
