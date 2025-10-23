@@ -15,12 +15,16 @@ Contributors for this release:
 
 - Add `ispolyhedraltype` trait ([#3877](https://github.com/JuliaReach/LazySets.jl/pull/3877))
 - Add `ispolytopic` function ([#4008](https://github.com/JuliaReach/LazySets.jl/pull/4008), [#4034](https://github.com/JuliaReach/LazySets.jl/pull/4034), [#4035](https://github.com/JuliaReach/LazySets.jl/pull/4035))
+- Add `getindex` for caching template directions ([#3876](https://github.com/JuliaReach/LazySets.jl/pull/3876))
 
 #### Enhancements
 
 - Change default `convert` from `AbstractZonotope` to `SparsePolynomialZonotope` ([#4017](https://github.com/JuliaReach/LazySets.jl/pull/4017))
 - Faster conversion from `Rectification` of `Interval` to `Interval` ([#3869](https://github.com/JuliaReach/LazySets.jl/pull/3869))
 - Better `isequivalent` for `EmptySet` ([#3895](https://github.com/JuliaReach/LazySets.jl/pull/3895))
+- Better `difference` for `Interval` ([#3897](https://github.com/JuliaReach/LazySets.jl/pull/3897))
+- More robust `isdisjoint` witness for `Interval` ([#3907](https://github.com/JuliaReach/LazySets.jl/pull/3907))
+- Better `chebyshev_center_radius` for `AbstractHyperrectangle` ([#3930](https://github.com/JuliaReach/LazySets.jl/pull/3930))
 
 #### Bug fixes
 
@@ -29,6 +33,9 @@ Contributors for this release:
 - Fix `tohrep`: may return `HPolytope` ([#3879](https://github.com/JuliaReach/LazySets.jl/pull/3879))
 - Fix `isapprox` for `HPoly*` and `Star` ([#3883](https://github.com/JuliaReach/LazySets.jl/pull/3883))
 - Fix `linear_map_inverse`/`affine_map_inverse` for `EmptySet` result ([#3889](https://github.com/JuliaReach/LazySets.jl/pull/3889))
+- Let `vertices_list` of `AbstractHPolygon` with no constraints crash ([#3961](https://github.com/JuliaReach/LazySets.jl/pull/3961))
+- Fix `constraints_list` of `IntersectionArray` ([#3962](https://github.com/JuliaReach/LazySets.jl/pull/3962))
+- Fix `remove_redundant_constraints` for infeasible case ([#3991](https://github.com/JuliaReach/LazySets.jl/pull/3991))
 
 #### Internal changes
 
