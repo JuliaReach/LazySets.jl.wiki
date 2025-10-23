@@ -19,10 +19,16 @@ Contributors for this release:
 #### Enhancements
 
 - Change default `convert` from `AbstractZonotope` to `SparsePolynomialZonotope` ([#4017](https://github.com/JuliaReach/LazySets.jl/pull/4017))
+- Faster conversion from `Rectification` of `Interval` to `Interval` ([#3869](https://github.com/JuliaReach/LazySets.jl/pull/3869))
+- Better `isequivalent` for `EmptySet` ([#3895](https://github.com/JuliaReach/LazySets.jl/pull/3895))
 
 #### Bug fixes
 
 - Fix numeric type of `center` and `genmat` for `HParallelotope` ([#4020](https://github.com/JuliaReach/LazySets.jl/pull/4020))
+- Fix `isuniversal` for `AbstractPolytope` ([#3875](https://github.com/JuliaReach/LazySets.jl/pull/3875))
+- Fix `tohrep`: may return `HPolytope` ([#3879](https://github.com/JuliaReach/LazySets.jl/pull/3879))
+- Fix `isapprox` for `HPoly*` and `Star` ([#3883](https://github.com/JuliaReach/LazySets.jl/pull/3883))
+- Fix `linear_map_inverse`/`affine_map_inverse` for `EmptySet` result ([#3889](https://github.com/JuliaReach/LazySets.jl/pull/3889))
 
 #### Internal changes
 
