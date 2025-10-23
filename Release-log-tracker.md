@@ -44,3 +44,4 @@ Contributors for this release:
 - Use dynamic RNG seed in tests ([#4013](https://github.com/JuliaReach/LazySets.jl/pull/4013), [#4022](https://github.com/JuliaReach/LazySets.jl/pull/4022))
 - Fix error message ([#4021](https://github.com/JuliaReach/LazySets.jl/pull/4021))
 - Revise tests ([#4032](https://github.com/JuliaReach/LazySets.jl/pull/4032), [#4033](https://github.com/JuliaReach/LazySets.jl/pull/4033), [#4037](https://github.com/JuliaReach/LazySets.jl/pull/4037))
+- Refactor `reduce_order` code ([#4002](https://github.com/JuliaReach/LazySets.jl/pull/4002))
