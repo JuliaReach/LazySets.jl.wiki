@@ -36,6 +36,8 @@ Contributors for this release:
 - Let `vertices_list` of `AbstractHPolygon` with no constraints crash ([#3961](https://github.com/JuliaReach/LazySets.jl/pull/3961))
 - Fix `constraints_list` of `IntersectionArray` ([#3962](https://github.com/JuliaReach/LazySets.jl/pull/3962))
 - Fix `remove_redundant_constraints` for infeasible case ([#3991](https://github.com/JuliaReach/LazySets.jl/pull/3991))
+- Revise assertion in `reduce_order` of `SPZ` ([#3974](https://github.com/JuliaReach/LazySets.jl/pull/3974))
+- Fix and improve `is_interior_point` for `AbstractHyperrectangle` ([#3906](https://github.com/JuliaReach/LazySets.jl/pull/3906))
 
 #### Internal changes
 
