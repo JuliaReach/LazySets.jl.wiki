@@ -26,6 +26,7 @@ Contributors for this release:
 - Better `difference` for `Interval` ([#3897](https://github.com/JuliaReach/LazySets.jl/pull/3897))
 - More robust `isdisjoint` witness for `Interval` ([#3907](https://github.com/JuliaReach/LazySets.jl/pull/3907))
 - Better `chebyshev_center_radius` for `AbstractHyperrectangle` ([#3930](https://github.com/JuliaReach/LazySets.jl/pull/3930))
+- Add better error message to `chebyshev_center_radius` for `Universe` ([#4043](https://github.com/JuliaReach/LazySets.jl/pull/4043))
 
 #### Bug fixes
 
@@ -52,3 +53,6 @@ Contributors for this release:
 - Refactor `reduce_order` code ([#4002](https://github.com/JuliaReach/LazySets.jl/pull/4002))
 - Remove redundant helper function ([#4039](https://github.com/JuliaReach/LazySets.jl/pull/4039))
 - Remove redundant `togrep` method ([#4040](https://github.com/JuliaReach/LazySets.jl/pull/4040))
+- Add `issubset` test for `Universe` ([#4041](https://github.com/JuliaReach/LazySets.jl/pull/4041))
+- Remove redundant validation code ([#4042](https://github.com/JuliaReach/LazySets.jl/pull/4042))
+- Rename variable in tests ([#4044](https://github.com/JuliaReach/LazySets.jl/pull/4044))
