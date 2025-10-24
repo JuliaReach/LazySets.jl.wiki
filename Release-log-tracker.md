@@ -56,3 +56,4 @@ Contributors for this release:
 - Add `issubset` test for `Universe` ([#4041](https://github.com/JuliaReach/LazySets.jl/pull/4041))
 - Remove redundant validation code ([#4042](https://github.com/JuliaReach/LazySets.jl/pull/4042))
 - Rename variable in tests ([#4044](https://github.com/JuliaReach/LazySets.jl/pull/4044))
+. Add tests for `convert` ([#4045](https://github.com/JuliaReach/LazySets.jl/pull/4045))
