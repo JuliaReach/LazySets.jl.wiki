@@ -39,6 +39,7 @@ Contributors for this release:
 - Revise assertion in `reduce_order` of `SPZ` ([#3974](https://github.com/JuliaReach/LazySets.jl/pull/3974))
 - Fix and improve `is_interior_point` for `AbstractHyperrectangle` ([#3906](https://github.com/JuliaReach/LazySets.jl/pull/3906))
 - Fix and improve `linear_map` for `Universe` with invertible map ([#3896](https://github.com/JuliaReach/LazySets.jl/pull/3896))
+- Fix `linear_map` elimination algorithm with empty constraints ([#3953](https://github.com/JuliaReach/LazySets.jl/pull/3953))
 
 #### Internal changes
 
