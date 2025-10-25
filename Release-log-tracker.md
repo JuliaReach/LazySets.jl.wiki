@@ -27,6 +27,7 @@ Contributors for this release:
 - More robust `isdisjoint` witness for `Interval` ([#3907](https://github.com/JuliaReach/LazySets.jl/pull/3907))
 - Better `chebyshev_center_radius` for `AbstractHyperrectangle` ([#3930](https://github.com/JuliaReach/LazySets.jl/pull/3930))
 - Add better error message to `chebyshev_center_radius` for `Universe` ([#4043](https://github.com/JuliaReach/LazySets.jl/pull/4043))
+- Add witness for `isdisjoint` of `AbstractZonotope`s ([#4047](https://github.com/JuliaReach/LazySets.jl/pull/4047))
 
 #### Bug fixes
 
@@ -56,4 +57,5 @@ Contributors for this release:
 - Add `issubset` test for `Universe` ([#4041](https://github.com/JuliaReach/LazySets.jl/pull/4041))
 - Remove redundant validation code ([#4042](https://github.com/JuliaReach/LazySets.jl/pull/4042))
 - Rename variable in tests ([#4044](https://github.com/JuliaReach/LazySets.jl/pull/4044))
-. Add tests for `convert` ([#4045](https://github.com/JuliaReach/LazySets.jl/pull/4045))
+- Add tests for `convert` ([#4045](https://github.com/JuliaReach/LazySets.jl/pull/4045))
+- Make tolerance tests consistent ([#4048](https://github.com/JuliaReach/LazySets.jl/pull/4048))
