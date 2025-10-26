@@ -18,6 +18,7 @@ Contributors for this release:
 - Add `getindex` for caching template directions ([#3876](https://github.com/JuliaReach/LazySets.jl/pull/3876))
 - Add `convert` from 2D `Line` to `Hyperplane` ([#4038](https://github.com/JuliaReach/LazySets.jl/pull/4038))
 - Add `area` for 3D polytopes (which computes the surface area) ([#4050](https://github.com/JuliaReach/LazySets.jl/pull/4050))
+- Add `radius`/`diameter` in 1D ([#4052](https://github.com/JuliaReach/LazySets.jl/pull/4052))
 
 #### Enhancements
 
