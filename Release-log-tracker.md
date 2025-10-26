@@ -17,6 +17,7 @@ Contributors for this release:
 - Add `ispolytopic` function ([#4008](https://github.com/JuliaReach/LazySets.jl/pull/4008), [#4034](https://github.com/JuliaReach/LazySets.jl/pull/4034), [#4035](https://github.com/JuliaReach/LazySets.jl/pull/4035))
 - Add `getindex` for caching template directions ([#3876](https://github.com/JuliaReach/LazySets.jl/pull/3876))
 - Add `convert` from 2D `Line` to `Hyperplane` ([#4038](https://github.com/JuliaReach/LazySets.jl/pull/4038))
+- Add `area` for 3D polytopes (which computes the surface area) ([#4050](https://github.com/JuliaReach/LazySets.jl/pull/4050))
 
 #### Enhancements
 
