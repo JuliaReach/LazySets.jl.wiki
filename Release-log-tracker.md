@@ -19,7 +19,7 @@ Contributors for this release:
 - Add `convert` from 2D `Line` to `Hyperplane` ([#4038](https://github.com/JuliaReach/LazySets.jl/pull/4038))
 - Add `area` for 3D polytopes (which computes the surface area) ([#4050](https://github.com/JuliaReach/LazySets.jl/pull/4050))
 - Add `radius`/`diameter` in 1D ([#4052](https://github.com/JuliaReach/LazySets.jl/pull/4052))
-- Add circumsphere computation for a list of points (and thus `overapproximate` with `Ball2` as well as `radius` and `diameter` in the Euclidean norm for polytopic sets) ([#4053](https://github.com/JuliaReach/LazySets.jl/pull/4053))
+- Add circumsphere computation for a list of points (and thus `overapproximate` with `Ball2` as well as `radius` and `diameter` in the Euclidean norm for polytopic sets) ([#4053](https://github.com/JuliaReach/LazySets.jl/pull/4053), [#4054](https://github.com/JuliaReach/LazySets.jl/pull/4054))
 
 #### Enhancements
 
