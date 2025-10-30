@@ -48,6 +48,7 @@ Contributors for this release:
 - Fix and improve `linear_map` for `Universe` with invertible map ([#3896](https://github.com/JuliaReach/LazySets.jl/pull/3896))
 - Fix `linear_map` elimination algorithm with empty constraints ([#3953](https://github.com/JuliaReach/LazySets.jl/pull/3953))
 - Fix 3D plotting ([#4049](https://github.com/JuliaReach/LazySets.jl/pull/4049))
+- Fix `vertices_list` for `AbstractZonotope` ([#4056](https://github.com/JuliaReach/LazySets.jl/pull/4056))
 
 #### Internal changes
 
