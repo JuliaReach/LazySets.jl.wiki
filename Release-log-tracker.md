@@ -32,6 +32,7 @@ Contributors for this release:
 - Add better error message to `chebyshev_center_radius` for `Universe` ([#4043](https://github.com/JuliaReach/LazySets.jl/pull/4043))
 - Add witness for `isdisjoint` of `AbstractZonotope`s ([#4047](https://github.com/JuliaReach/LazySets.jl/pull/4047))
 - Add error message to assertions ([#4055](https://github.com/JuliaReach/LazySets.jl/pull/4055))
+- Improve some error messages ([#4057](https://github.com/JuliaReach/LazySets.jl/pull/4057))
 
 #### Bug fixes
 
