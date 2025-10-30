@@ -33,6 +33,7 @@ Contributors for this release:
 - Add witness for `isdisjoint` of `AbstractZonotope`s ([#4047](https://github.com/JuliaReach/LazySets.jl/pull/4047))
 - Add error message to assertions ([#4055](https://github.com/JuliaReach/LazySets.jl/pull/4055))
 - Improve some error messages ([#4057](https://github.com/JuliaReach/LazySets.jl/pull/4057))
+- Better `affine_map_inverse` for `AbstractZonotope` (the result can now be a `Zonotope`) ([#4058](https://github.com/JuliaReach/LazySets.jl/pull/4058))
 
 #### Bug fixes
 
