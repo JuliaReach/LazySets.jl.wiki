@@ -34,6 +34,8 @@ Contributors for this release:
 - Add error message to assertions ([#4055](https://github.com/JuliaReach/LazySets.jl/pull/4055))
 - Improve some error messages ([#4057](https://github.com/JuliaReach/LazySets.jl/pull/4057))
 - Better `affine_map_inverse` for `AbstractZonotope` (the result can now be a `Zonotope`) ([#4058](https://github.com/JuliaReach/LazySets.jl/pull/4058))
+- Support rejection sampling for `Rational` sets ([#4059](https://github.com/JuliaReach/LazySets.jl/pull/4059))
+- Improve edge case in `scale` of `Zonotope` ([#4060](https://github.com/JuliaReach/LazySets.jl/pull/4060))
 
 #### Bug fixes
 
