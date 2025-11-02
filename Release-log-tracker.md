@@ -36,6 +36,7 @@ Contributors for this release:
 - Better `affine_map_inverse` for `AbstractZonotope` (the result can now be a `Zonotope`) ([#4058](https://github.com/JuliaReach/LazySets.jl/pull/4058))
 - Support rejection sampling for `Rational` sets ([#4059](https://github.com/JuliaReach/LazySets.jl/pull/4059))
 - Improve edge case in `scale` of `Zonotope` ([#4060](https://github.com/JuliaReach/LazySets.jl/pull/4060))
+- Add witness for `⊆` of `AbstractZonotope` in polyhedral set ([#4062](https://github.com/JuliaReach/LazySets.jl/pull/4062))
 
 #### Bug fixes
 
