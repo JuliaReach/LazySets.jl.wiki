@@ -70,3 +70,4 @@ Contributors for this release:
 - Rename variable in tests ([#4044](https://github.com/JuliaReach/LazySets.jl/pull/4044))
 - Add tests for `convert` ([#4045](https://github.com/JuliaReach/LazySets.jl/pull/4045))
 - Make tolerance tests consistent ([#4048](https://github.com/JuliaReach/LazySets.jl/pull/4048))
+- Fix documentation for `diameter` ([#4051](https://github.com/JuliaReach/LazySets.jl/pull/4051))
