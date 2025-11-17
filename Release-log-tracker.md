@@ -26,3 +26,4 @@ Contributors for this release:
 #### Internal changes
 
 - Make tests pass without optional dependencies ([#4067](https://github.com/JuliaReach/LazySets.jl/pull/4067))
+- Bring back Julia v1.12 in CI ([#4069](https://github.com/JuliaReach/LazySets.jl/pull/4069))
