@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Fix `linear_map` of `Line2D` special case ([#4071](https://github.com/JuliaReach/LazySets.jl/pull/4071))
 
 #### Internal changes
 
