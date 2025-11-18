@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Add default implementation of `linear_combination` for 1D sets ([#4070](https://github.com/JuliaReach/LazySets.jl/pull/4070))
 
 #### Bug fixes
 
