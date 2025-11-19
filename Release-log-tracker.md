@@ -18,6 +18,8 @@ Contributors for this release:
 #### Enhancements
 
 - Add default implementation of `linear_combination` for 1D sets ([#4070](https://github.com/JuliaReach/LazySets.jl/pull/4070))
+- Add witness production in `⊆` for zonotope in hyperrectangle ([#4072](https://github.com/JuliaReach/LazySets.jl/pull/4072))
+- Simplify code using `convert` ([#4073](https://github.com/JuliaReach/LazySets.jl/pull/4073))
 
 #### Bug fixes
 
