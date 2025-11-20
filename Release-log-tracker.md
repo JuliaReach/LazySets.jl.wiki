@@ -20,6 +20,8 @@ Contributors for this release:
 - Add default implementation of `linear_combination` for 1D sets ([#4070](https://github.com/JuliaReach/LazySets.jl/pull/4070))
 - Add witness production in `⊆` for zonotope in hyperrectangle ([#4072](https://github.com/JuliaReach/LazySets.jl/pull/4072))
 - Simplify code using `convert` ([#4073](https://github.com/JuliaReach/LazySets.jl/pull/4073))
+- Better default for `volume` of polytopes in 1D and 2D ([#4074](https://github.com/JuliaReach/LazySets.jl/pull/4074))
+- Better encoding of feasibility LP ([#4075](https://github.com/JuliaReach/LazySets.jl/pull/4075))
 
 #### Bug fixes
 
@@ -29,3 +31,5 @@ Contributors for this release:
 
 - Make tests pass without optional dependencies ([#4067](https://github.com/JuliaReach/LazySets.jl/pull/4067))
 - Bring back Julia v1.12 in CI ([#4069](https://github.com/JuliaReach/LazySets.jl/pull/4069))
+- Revise tolerance tests and comments ([#4076](https://github.com/JuliaReach/LazySets.jl/pull/4076))
+- Comment out unstable plot test ([#4077](https://github.com/JuliaReach/LazySets.jl/pull/4077))
