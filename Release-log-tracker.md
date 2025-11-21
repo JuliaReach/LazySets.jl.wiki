@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Alessandro Carraro ([@alecarraro](https://github.com/alecarraro))
 
 #### Breaking changes
 
