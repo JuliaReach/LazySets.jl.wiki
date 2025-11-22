@@ -41,3 +41,4 @@ Contributors for this release:
 - Revise tolerance tests and comments ([#4076](https://github.com/JuliaReach/LazySets.jl/pull/4076))
 - Comment out unstable plot test ([#4077](https://github.com/JuliaReach/LazySets.jl/pull/4077))
 - Fix docstring for matrix zonotope norm approximation ([#4079](https://github.com/JuliaReach/LazySets.jl/pull/4079))
+- Revise plot tests ([#4088](https://github.com/JuliaReach/LazySets.jl/pull/4088))
