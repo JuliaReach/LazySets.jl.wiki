@@ -23,6 +23,7 @@ Contributors for this release:
 - Simplify code using `convert` ([#4073](https://github.com/JuliaReach/LazySets.jl/pull/4073))
 - Better default for `volume` of polytopes in 1D and 2D ([#4074](https://github.com/JuliaReach/LazySets.jl/pull/4074))
 - Better encoding of feasibility LP ([#4075](https://github.com/JuliaReach/LazySets.jl/pull/4075))
+- Rename `∈` to `in` ([#4081](https://github.com/JuliaReach/LazySets.jl/pull/4081))
 
 #### Bug fixes
 
