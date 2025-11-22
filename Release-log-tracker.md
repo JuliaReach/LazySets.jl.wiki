@@ -31,6 +31,8 @@ Contributors for this release:
 
 - Fix `linear_map` of `Line2D` special case ([#4071](https://github.com/JuliaReach/LazySets.jl/pull/4071))
 - Fix `overapproximate` of `MatrixZonotopeProduct` with a `MatrixZonotope` ([#4078](https://github.com/JuliaReach/LazySets.jl/pull/4078))
+- Fix default `in` method (crashed instead of showing a nice intended error message) ([#4086](https://github.com/JuliaReach/LazySets.jl/pull/4086))
+- Fix `in` and `isdisjoint` for zonotopes without generators ([#4087](https://github.com/JuliaReach/LazySets.jl/pull/4087))
 
 #### Internal changes
 
