@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `isbounded` for `AbstractPolynomialZonotope` ([#4091](https://github.com/JuliaReach/LazySets.jl/pull/4091))
 
 #### Enhancements
 
@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bug fixes
 
-- 
+- Better error message for `DensePolynomialZonotope` plot ([#4092](https://github.com/JuliaReach/LazySets.jl/pull/4092))
 
 #### Internal changes
 
