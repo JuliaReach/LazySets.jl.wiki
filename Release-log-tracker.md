@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Alessandro Carraro ([@alecarraro](https://github.com/alecarraro))
 
 #### Breaking changes
 
@@ -18,11 +19,12 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- `remove_redundant_generators` of `MatrixZonotope` now discards small generators ([#4095](https://github.com/JuliaReach/LazySets.jl/pull/4095))
 
 #### Bug fixes
 
 - Better error message for `DensePolynomialZonotope` plot ([#4092](https://github.com/JuliaReach/LazySets.jl/pull/4092))
+- Fix `overapproximate` of `MatrixZonotopeExp` with `MatrixZonotope` ([#4095](https://github.com/JuliaReach/LazySets.jl/pull/4095), [#4097](https://github.com/JuliaReach/LazySets.jl/pull/4097))
 
 #### Internal changes
 
