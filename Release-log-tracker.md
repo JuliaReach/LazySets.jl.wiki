@@ -16,10 +16,12 @@ Contributors for this release:
 
 - Add `isbounded` for `AbstractPolynomialZonotope` ([#4091](https://github.com/JuliaReach/LazySets.jl/pull/4091))
 - Add `high`/`low` for `AbstractZonotope` ([#4093](https://github.com/JuliaReach/LazySets.jl/pull/4093))
+- Add `convert` from `AbstractPolynomialZonotope` to `Zonotope` ([#4100](https://github.com/JuliaReach/LazySets.jl/pull/4100))
 
 #### Enhancements
 
 - `remove_redundant_generators` of `MatrixZonotope` now discards small generators ([#4095](https://github.com/JuliaReach/LazySets.jl/pull/4095))
+- Better `tohrep`/`tovrep` for 1D and 2D `*Polytope`s ([#4099](https://github.com/JuliaReach/LazySets.jl/pull/4099))
 
 #### Bug fixes
 
