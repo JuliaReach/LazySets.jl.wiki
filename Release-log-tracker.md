@@ -31,4 +31,6 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Fix doctests in v1.12 ([#4101](https://github.com/JuliaReach/LazySets.jl/pull/4101))
+- Remove redundant `LazySets.Approximations` ([#4102](https://github.com/JuliaReach/LazySets.jl/pull/4102))
+- Improve witness plot in documentation ([#4103](https://github.com/JuliaReach/LazySets.jl/pull/4103))
