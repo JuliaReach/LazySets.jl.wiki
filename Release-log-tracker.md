@@ -27,6 +27,7 @@ Contributors for this release:
 
 - Better error message for `DensePolynomialZonotope` plot ([#4092](https://github.com/JuliaReach/LazySets.jl/pull/4092))
 - Fix `overapproximate` of `MatrixZonotopeExp` with `MatrixZonotope` ([#4095](https://github.com/JuliaReach/LazySets.jl/pull/4095), [#4097](https://github.com/JuliaReach/LazySets.jl/pull/4097))
+- Fix conversion between  type `IntervalMatrix` and `MatrixZonotope` ([#4096](https://github.com/JuliaReach/LazySets.jl/pull/4096))
 
 #### Internal changes
 
