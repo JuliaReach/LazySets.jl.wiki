@@ -36,3 +36,4 @@ Contributors for this release:
 - Fix doctests in v1.12 ([#4101](https://github.com/JuliaReach/LazySets.jl/pull/4101))
 - Remove redundant `LazySets.Approximations` ([#4102](https://github.com/JuliaReach/LazySets.jl/pull/4102))
 - Improve witness plot in documentation ([#4103](https://github.com/JuliaReach/LazySets.jl/pull/4103))
+- Add missing test for `Zonotope` ([#4111](https://github.com/JuliaReach/LazySets.jl/pull/4111))
