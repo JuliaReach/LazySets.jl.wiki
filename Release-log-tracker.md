@@ -18,6 +18,7 @@ Contributors for this release:
 - Add `high`/`low` for `AbstractZonotope` ([#4093](https://github.com/JuliaReach/LazySets.jl/pull/4093))
 - Add `convert` from `AbstractPolynomialZonotope` to `Zonotope` ([#4100](https://github.com/JuliaReach/LazySets.jl/pull/4100))
 - Add `convert` from `AbstractZonotope` to `ZonotopeMD` ([#4108](https://github.com/JuliaReach/LazySets.jl/pull/4108))
+- Add `ispolyhedral(type)` for `ConvexHullArray` ([#4109](https://github.com/JuliaReach/LazySets.jl/pull/4109))
 
 #### Enhancements
 
