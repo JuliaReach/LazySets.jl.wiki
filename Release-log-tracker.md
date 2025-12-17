@@ -17,6 +17,7 @@ Contributors for this release:
 - Add `isbounded` for `AbstractPolynomialZonotope` ([#4091](https://github.com/JuliaReach/LazySets.jl/pull/4091))
 - Add `high`/`low` for `AbstractZonotope` ([#4093](https://github.com/JuliaReach/LazySets.jl/pull/4093))
 - Add `convert` from `AbstractPolynomialZonotope` to `Zonotope` ([#4100](https://github.com/JuliaReach/LazySets.jl/pull/4100))
+- Add `convert` from `AbstractZonotope` to `ZonotopeMD` ([#4108](https://github.com/JuliaReach/LazySets.jl/pull/4108))
 
 #### Enhancements
 
