@@ -24,6 +24,7 @@ Contributors for this release:
 
 - `remove_redundant_generators` of `MatrixZonotope` now discards small generators ([#4095](https://github.com/JuliaReach/LazySets.jl/pull/4095))
 - Better `tohrep`/`tovrep` for 1D and 2D `*Polytope`s ([#4099](https://github.com/JuliaReach/LazySets.jl/pull/4099))
+- Empty `difference` of `AbstractHyperrectangle`s is now an `EmptySet` ([#4114](https://github.com/JuliaReach/LazySets.jl/pull/4114))
 
 #### Bug fixes
 
