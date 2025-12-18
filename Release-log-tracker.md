@@ -38,3 +38,4 @@ Contributors for this release:
 - Improve witness plot in documentation ([#4103](https://github.com/JuliaReach/LazySets.jl/pull/4103))
 - Add missing test for `Zonotope` ([#4111](https://github.com/JuliaReach/LazySets.jl/pull/4111))
 - Improve error messages ([#4112](https://github.com/JuliaReach/LazySets.jl/pull/4112))
+- Revise tests for `Hyperrectangle` ([#4113](https://github.com/JuliaReach/LazySets.jl/pull/4113))
