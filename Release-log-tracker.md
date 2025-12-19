@@ -20,6 +20,7 @@ Contributors for this release:
 - Add `convert` from `AbstractZonotope` to `ZonotopeMD` ([#4108](https://github.com/JuliaReach/LazySets.jl/pull/4108))
 - Add `ispolyhedral(type)` for `ConvexHullArray` ([#4109](https://github.com/JuliaReach/LazySets.jl/pull/4109))
 - Add `ispolytopictype` API function ([#4117](https://github.com/JuliaReach/LazySets.jl/pull/4117))
+- Add `rand` for `ZonotopeMD` ([#4120](https://github.com/JuliaReach/LazySets.jl/pull/4120))
 
 #### Enhancements
 
@@ -28,6 +29,7 @@ Contributors for this release:
 - Empty `difference` of `AbstractHyperrectangle`s is now an `EmptySet` ([#4114](https://github.com/JuliaReach/LazySets.jl/pull/4114))
 - Let `⊂` also produce a witness in dual case ([#4115](https://github.com/JuliaReach/LazySets.jl/pull/4115))
 - Assert that radius is finite for `Hyperrectangle` and balls ([#4118](https://github.com/JuliaReach/LazySets.jl/pull/4118))
+- Use new `ispolytopictype` function internally ([#4119](https://github.com/JuliaReach/LazySets.jl/pull/4119))
 
 #### Bug fixes
 
