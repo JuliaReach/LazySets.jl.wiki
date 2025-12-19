@@ -19,6 +19,7 @@ Contributors for this release:
 - Add `convert` from `AbstractPolynomialZonotope` to `Zonotope` ([#4100](https://github.com/JuliaReach/LazySets.jl/pull/4100))
 - Add `convert` from `AbstractZonotope` to `ZonotopeMD` ([#4108](https://github.com/JuliaReach/LazySets.jl/pull/4108))
 - Add `ispolyhedral(type)` for `ConvexHullArray` ([#4109](https://github.com/JuliaReach/LazySets.jl/pull/4109))
+- Add `ispolytopictype` API function ([#4117](https://github.com/JuliaReach/LazySets.jl/pull/4117))
 
 #### Enhancements
 
@@ -26,6 +27,7 @@ Contributors for this release:
 - Better `tohrep`/`tovrep` for 1D and 2D `*Polytope`s ([#4099](https://github.com/JuliaReach/LazySets.jl/pull/4099))
 - Empty `difference` of `AbstractHyperrectangle`s is now an `EmptySet` ([#4114](https://github.com/JuliaReach/LazySets.jl/pull/4114))
 - Let `⊂` also produce a witness in dual case ([#4115](https://github.com/JuliaReach/LazySets.jl/pull/4115))
+- Assert that radius is finite for `Hyperrectangle` and balls ([#4118](https://github.com/JuliaReach/LazySets.jl/pull/4118))
 
 #### Bug fixes
 
@@ -41,3 +43,4 @@ Contributors for this release:
 - Add missing test for `Zonotope` ([#4111](https://github.com/JuliaReach/LazySets.jl/pull/4111))
 - Improve error messages ([#4112](https://github.com/JuliaReach/LazySets.jl/pull/4112))
 - Revise tests for `Hyperrectangle` ([#4113](https://github.com/JuliaReach/LazySets.jl/pull/4113))
+- Do not open plots when building docs ([#4116](https://github.com/JuliaReach/LazySets.jl/pull/4116))
