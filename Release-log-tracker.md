@@ -36,7 +36,8 @@ Contributors for this release:
 - Support Symbolics v7 ([#4122](https://github.com/JuliaReach/LazySets.jl/pull/4122))
 - Fix minor optimization bug in `isdisjoint` for `CartesianProductArray` and polyhedron ([#4125](https://github.com/JuliaReach/LazySets.jl/pull/4125))
 - Use new `isconvex` function internally ([#4127](https://github.com/JuliaReach/LazySets.jl/pull/4127))
-- Let `rand` of `Star` create `HPolyhedron` predicates ([#4128](https://github.com/JuliaReach/LazySets.jl/pull/4128))
+- Let `rand` of `Star` create `HPolyhedron` predicates ([#4128](https://github.com/JuliaReach/LazySets.jl/pull/4128), [#4129](https://github.com/JuliaReach/LazySets.jl/pull/4129))
+- Remove redundant condition in `vertices_list` of `AbstractPolyhedron` ([#4130](https://github.com/JuliaReach/LazySets.jl/pull/4130))
 
 #### Bug fixes
 
