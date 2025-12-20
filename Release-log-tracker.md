@@ -35,12 +35,14 @@ Contributors for this release:
 - Better `scale`/`scale!` methods for many set types ([#4121](https://github.com/JuliaReach/LazySets.jl/pull/4121))
 - Support Symbolics v7 ([#4122](https://github.com/JuliaReach/LazySets.jl/pull/4122))
 - Fix minor optimization bug in `isdisjoint` for `CartesianProductArray` and polyhedron ([#4125](https://github.com/JuliaReach/LazySets.jl/pull/4125))
+- Use new `isconvex` function internally ([#4127](https://github.com/JuliaReach/LazySets.jl/pull/4127))
 
 #### Bug fixes
 
 - Better error message for `DensePolynomialZonotope` plot ([#4092](https://github.com/JuliaReach/LazySets.jl/pull/4092))
 - Fix `overapproximate` of `MatrixZonotopeExp` with `MatrixZonotope` ([#4095](https://github.com/JuliaReach/LazySets.jl/pull/4095), [#4097](https://github.com/JuliaReach/LazySets.jl/pull/4097))
 - Fix `convert` from `IntervalMatrix` to `MatrixZonotope` ([#4096](https://github.com/JuliaReach/LazySets.jl/pull/4096))
+- Fix assertion for `constraints_list` of `Complement` ([#4126](https://github.com/JuliaReach/LazySets.jl/pull/4126))
 
 #### Internal changes
 
