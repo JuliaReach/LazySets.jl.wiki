@@ -21,6 +21,7 @@ Contributors for this release:
 - Add `ispolyhedral(type)` for `ConvexHullArray` ([#4109](https://github.com/JuliaReach/LazySets.jl/pull/4109))
 - Add `ispolytopictype` API function ([#4117](https://github.com/JuliaReach/LazySets.jl/pull/4117))
 - Add `rand` for `ZonotopeMD` ([#4120](https://github.com/JuliaReach/LazySets.jl/pull/4120))
+- Add `scale!` for `Line2D`, `Polygon`, and `VPolygon` ([#4121](https://github.com/JuliaReach/LazySets.jl/pull/4121))
 
 #### Enhancements
 
@@ -30,6 +31,8 @@ Contributors for this release:
 - Let `⊂` also produce a witness in dual case ([#4115](https://github.com/JuliaReach/LazySets.jl/pull/4115))
 - Assert that radius is finite for `Hyperrectangle` and balls ([#4118](https://github.com/JuliaReach/LazySets.jl/pull/4118))
 - Use new `ispolytopictype` function internally ([#4119](https://github.com/JuliaReach/LazySets.jl/pull/4119))
+- Better `scale`/`scale!` methods for many set types ([#4121](https://github.com/JuliaReach/LazySets.jl/pull/4121))
+- Support Symbolics v7 ([#4122](https://github.com/JuliaReach/LazySets.jl/pull/4122))
 
 #### Bug fixes
 
