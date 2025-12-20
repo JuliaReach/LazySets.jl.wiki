@@ -22,6 +22,7 @@ Contributors for this release:
 - Add `ispolytopictype` API function ([#4117](https://github.com/JuliaReach/LazySets.jl/pull/4117))
 - Add `rand` for `ZonotopeMD` ([#4120](https://github.com/JuliaReach/LazySets.jl/pull/4120))
 - Add `scale!` for `Line2D`, `Polygon`, and `VPolygon` ([#4121](https://github.com/JuliaReach/LazySets.jl/pull/4121))
+- Add `isconvex` API function ([#4124](https://github.com/JuliaReach/LazySets.jl/pull/4124))
 
 #### Enhancements
 
@@ -33,6 +34,7 @@ Contributors for this release:
 - Use new `ispolytopictype` function internally ([#4119](https://github.com/JuliaReach/LazySets.jl/pull/4119))
 - Better `scale`/`scale!` methods for many set types ([#4121](https://github.com/JuliaReach/LazySets.jl/pull/4121))
 - Support Symbolics v7 ([#4122](https://github.com/JuliaReach/LazySets.jl/pull/4122))
+- Fix minor optimization bug in `isdisjoint` for `CartesianProductArray` and polyhedron ([#4125](https://github.com/JuliaReach/LazySets.jl/pull/4125))
 
 #### Bug fixes
 
