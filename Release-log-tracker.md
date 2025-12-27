@@ -21,7 +21,7 @@ Contributors for this release:
 - Add `ispolyhedral(type)` for `ConvexHullArray` ([#4109](https://github.com/JuliaReach/LazySets.jl/pull/4109))
 - Add `ispolytopictype` API function ([#4117](https://github.com/JuliaReach/LazySets.jl/pull/4117))
 - Add `rand` for `ZonotopeMD` ([#4120](https://github.com/JuliaReach/LazySets.jl/pull/4120))
-- Add `scale!` for `Line2D`, `Polygon`, and `VPolygon` ([#4121](https://github.com/JuliaReach/LazySets.jl/pull/4121))
+- Add `scale!` for `Line2D`, `Polygon`, and `VPolygon` ([#4121](https://github.com/JuliaReach/LazySets.jl/pull/4121), [#4132](https://github.com/JuliaReach/LazySets.jl/pull/4132))
 - Add `isconvex` API function ([#4124](https://github.com/JuliaReach/LazySets.jl/pull/4124))
 
 #### Enhancements
