@@ -55,3 +55,5 @@ Contributors for this release:
 - Improve error messages ([#4112](https://github.com/JuliaReach/LazySets.jl/pull/4112))
 - Revise tests for `Hyperrectangle` ([#4113](https://github.com/JuliaReach/LazySets.jl/pull/4113))
 - Do not open plots when building docs ([#4116](https://github.com/JuliaReach/LazySets.jl/pull/4116))
+- Revise some tests ([#4133](https://github.com/JuliaReach/LazySets.jl/pull/4133))
+- Revise tests for `Singleton` ([#4134](https://github.com/JuliaReach/LazySets.jl/pull/4134))
