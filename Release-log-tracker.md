@@ -34,7 +34,7 @@ Contributors for this release:
 - Assert that radius is finite for `Hyperrectangle` and balls ([#4118](https://github.com/JuliaReach/LazySets.jl/pull/4118))
 - Use new `ispolytopictype` function internally ([#4119](https://github.com/JuliaReach/LazySets.jl/pull/4119))
 - Better `scale`/`scale!` methods for many set types ([#4121](https://github.com/JuliaReach/LazySets.jl/pull/4121))
-- Support Symbolics v7 ([#4122](https://github.com/JuliaReach/LazySets.jl/pull/4122))
+- Support Symbolics v7 ([#4122](https://github.com/JuliaReach/LazySets.jl/pull/4122), [#4136](https://github.com/JuliaReach/LazySets.jl/pull/4136))
 - Fix minor optimization bug in `isdisjoint` for `CartesianProductArray` and polyhedron ([#4125](https://github.com/JuliaReach/LazySets.jl/pull/4125))
 - Use new `isconvex` function internally ([#4127](https://github.com/JuliaReach/LazySets.jl/pull/4127))
 - Let `rand` of `Star` create `HPolyhedron` predicates ([#4128](https://github.com/JuliaReach/LazySets.jl/pull/4128), [#4129](https://github.com/JuliaReach/LazySets.jl/pull/4129))
