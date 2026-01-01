@@ -23,6 +23,7 @@ Contributors for this release:
 - Add `rand` for `ZonotopeMD` ([#4120](https://github.com/JuliaReach/LazySets.jl/pull/4120))
 - Add `scale!` for `Line2D`, `Polygon`, and `VPolygon` ([#4121](https://github.com/JuliaReach/LazySets.jl/pull/4121), [#4132](https://github.com/JuliaReach/LazySets.jl/pull/4132))
 - Add `isconvex` API function ([#4124](https://github.com/JuliaReach/LazySets.jl/pull/4124))
+- Add `isflat` method in a fixed dimension ([#4135](https://github.com/JuliaReach/LazySets.jl/pull/4135))
 
 #### Enhancements
 
@@ -38,6 +39,7 @@ Contributors for this release:
 - Use new `isconvex` function internally ([#4127](https://github.com/JuliaReach/LazySets.jl/pull/4127))
 - Let `rand` of `Star` create `HPolyhedron` predicates ([#4128](https://github.com/JuliaReach/LazySets.jl/pull/4128), [#4129](https://github.com/JuliaReach/LazySets.jl/pull/4129))
 - Remove redundant condition in `vertices_list` of `AbstractPolyhedron` ([#4130](https://github.com/JuliaReach/LazySets.jl/pull/4130))
+- Faster `genmat` for `AbstractHyperrectangle`, and `Hyperrectangle` with static vectors ([#4135](https://github.com/JuliaReach/LazySets.jl/pull/4135))
 
 #### Bug fixes
 
@@ -57,3 +59,4 @@ Contributors for this release:
 - Do not open plots when building docs ([#4116](https://github.com/JuliaReach/LazySets.jl/pull/4116))
 - Revise some tests ([#4133](https://github.com/JuliaReach/LazySets.jl/pull/4133))
 - Revise tests for `Singleton` ([#4134](https://github.com/JuliaReach/LazySets.jl/pull/4134))
+- Remove unexported `_genmat_2D` methods ([#4135](https://github.com/JuliaReach/LazySets.jl/pull/4135))
