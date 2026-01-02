@@ -40,6 +40,8 @@ Contributors for this release:
 - Let `rand` of `Star` create `HPolyhedron` predicates ([#4128](https://github.com/JuliaReach/LazySets.jl/pull/4128), [#4129](https://github.com/JuliaReach/LazySets.jl/pull/4129))
 - Remove redundant condition in `vertices_list` of `AbstractPolyhedron` ([#4130](https://github.com/JuliaReach/LazySets.jl/pull/4130))
 - Faster `genmat` for `AbstractHyperrectangle`, and `Hyperrectangle` with static vectors ([#4135](https://github.com/JuliaReach/LazySets.jl/pull/4135))
+- Generalize `convert` methods to `Zonotope` ([#4137](https://github.com/JuliaReach/LazySets.jl/pull/4137))
+- Add `constrained_dimensions` method for `AbstractPolytope` ([#4138](https://github.com/JuliaReach/LazySets.jl/pull/4138))
 
 #### Bug fixes
 
