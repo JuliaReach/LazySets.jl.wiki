@@ -69,3 +69,4 @@ Contributors for this release:
 - Revise tests for `Singleton` ([#4134](https://github.com/JuliaReach/LazySets.jl/pull/4134))
 - Remove unexported `_genmat_2D` methods ([#4135](https://github.com/JuliaReach/LazySets.jl/pull/4135))
 - Rename variable ([#4144](https://github.com/JuliaReach/LazySets.jl/pull/4144))
+- Fix docstring for `minkowski_difference` of `AbstractZonotope`s ([#4147](https://github.com/JuliaReach/LazySets.jl/pull/4147))
