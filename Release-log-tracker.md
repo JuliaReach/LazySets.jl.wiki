@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- `overapproximate` with `Ball2` now throws an error if the input set is empty ([#4141](https://github.com/JuliaReach/LazySets.jl/pull/4141))
 
 #### Features
 
@@ -43,6 +43,9 @@ Contributors for this release:
 - Generalize `convert` methods to `Zonotope` ([#4137](https://github.com/JuliaReach/LazySets.jl/pull/4137))
 - Add `constrained_dimensions` method for `AbstractPolytope` ([#4138](https://github.com/JuliaReach/LazySets.jl/pull/4138))
 - Improve type stability for `VPolygon` (`tohrep`) and `VPolytope` (`constraints_list`, `tohrep`) ([#4139](https://github.com/JuliaReach/LazySets.jl/pull/4139))
+- Better `copy` for `Zonotope` ([#4140](https://github.com/JuliaReach/LazySets.jl/pull/4140))
+- Make `overapproximate` with `Ball2` type stable ([#4142](https://github.com/JuliaReach/LazySets.jl/pull/4142))
+- Make `ballinf_approximation` type stable by throwing an error ([#4141](https://github.com/JuliaReach/LazySets.jl/pull/4141))
 
 #### Bug fixes
 
