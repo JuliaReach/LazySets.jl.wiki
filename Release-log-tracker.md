@@ -42,6 +42,7 @@ Contributors for this release:
 - Faster `genmat` for `AbstractHyperrectangle`, and `Hyperrectangle` with static vectors ([#4135](https://github.com/JuliaReach/LazySets.jl/pull/4135))
 - Generalize `convert` methods to `Zonotope` ([#4137](https://github.com/JuliaReach/LazySets.jl/pull/4137))
 - Add `constrained_dimensions` method for `AbstractPolytope` ([#4138](https://github.com/JuliaReach/LazySets.jl/pull/4138))
+- Improve type stability for `VPolygon` (`tohrep`) and `VPolytope` (`constraints_list`, `tohrep`) ([#4139](https://github.com/JuliaReach/LazySets.jl/pull/4139))
 
 #### Bug fixes
 
