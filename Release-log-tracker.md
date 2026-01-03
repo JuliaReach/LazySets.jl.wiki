@@ -46,6 +46,7 @@ Contributors for this release:
 - Better `copy` for `Zonotope` ([#4140](https://github.com/JuliaReach/LazySets.jl/pull/4140))
 - Make `overapproximate` with `Ball2` type stable ([#4142](https://github.com/JuliaReach/LazySets.jl/pull/4142))
 - Make `ballinf_approximation` type stable by throwing an error ([#4141](https://github.com/JuliaReach/LazySets.jl/pull/4141))
+- Better `support_vector` for `AbstractZonotope` ([#4146](https://github.com/JuliaReach/LazySets.jl/pull/4146))
 
 #### Bug fixes
 
