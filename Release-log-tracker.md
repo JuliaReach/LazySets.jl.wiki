@@ -53,6 +53,7 @@ Contributors for this release:
 - Fix `overapproximate` of `MatrixZonotopeExp` with `MatrixZonotope` ([#4095](https://github.com/JuliaReach/LazySets.jl/pull/4095), [#4097](https://github.com/JuliaReach/LazySets.jl/pull/4097))
 - Fix `convert` from `IntervalMatrix` to `MatrixZonotope` ([#4096](https://github.com/JuliaReach/LazySets.jl/pull/4096))
 - Fix assertion for `constraints_list` of `Complement` ([#4126](https://github.com/JuliaReach/LazySets.jl/pull/4126))
+- Fix `_volume_1D` (scalar instead of vector) ([#4145](https://github.com/JuliaReach/LazySets.jl/pull/4145))
 
 #### Internal changes
 
@@ -66,3 +67,4 @@ Contributors for this release:
 - Revise some tests ([#4133](https://github.com/JuliaReach/LazySets.jl/pull/4133))
 - Revise tests for `Singleton` ([#4134](https://github.com/JuliaReach/LazySets.jl/pull/4134))
 - Remove unexported `_genmat_2D` methods ([#4135](https://github.com/JuliaReach/LazySets.jl/pull/4135))
+- Rename variable ([#4144](https://github.com/JuliaReach/LazySets.jl/pull/4144))
