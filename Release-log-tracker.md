@@ -49,6 +49,8 @@ Contributors for this release:
 - Better `support_vector` for `AbstractZonotope` ([#4146](https://github.com/JuliaReach/LazySets.jl/pull/4146))
 - Better `affine_map_inverse` for `AbstractZonotope` ([#4148](https://github.com/JuliaReach/LazySets.jl/pull/4148))
 - Better `affine_map` for `Zonotope` ([#4149](https://github.com/JuliaReach/LazySets.jl/pull/4149))
+- Better `convert` from `CartesianProduct` of zonotopes to `Zonotope` ([#4150](https://github.com/JuliaReach/LazySets.jl/pull/4150))
+- Better `translate` of `Zonotope` ([#4151](https://github.com/JuliaReach/LazySets.jl/pull/4151))
 
 #### Bug fixes
 
