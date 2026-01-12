@@ -51,6 +51,7 @@ Contributors for this release:
 - Better `affine_map` for `Zonotope` ([#4149](https://github.com/JuliaReach/LazySets.jl/pull/4149))
 - Better `convert` from `CartesianProduct` of zonotopes to `Zonotope` ([#4150](https://github.com/JuliaReach/LazySets.jl/pull/4150))
 - Better `translate` of `Zonotope` ([#4151](https://github.com/JuliaReach/LazySets.jl/pull/4151))
+- Remove redundant line ([#4158](https://github.com/JuliaReach/LazySets.jl/pull/4158))
 
 #### Bug fixes
 
@@ -75,3 +76,4 @@ Contributors for this release:
 - Rename variable ([#4144](https://github.com/JuliaReach/LazySets.jl/pull/4144))
 - Fix docstring for `minkowski_difference` of `AbstractZonotope`s ([#4147](https://github.com/JuliaReach/LazySets.jl/pull/4147))
 - Revise test ([#4157](https://github.com/JuliaReach/LazySets.jl/pull/4157))
+- Remove GR from test and docs ([#4159](https://github.com/JuliaReach/LazySets.jl/pull/4159))
