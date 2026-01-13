@@ -54,6 +54,8 @@ Contributors for this release:
 - Better `translate` of `Zonotope` ([#4151](https://github.com/JuliaReach/LazySets.jl/pull/4151))
 - Remove redundant line ([#4158](https://github.com/JuliaReach/LazySets.jl/pull/4158))
 - More robust `an_element` and `isuniversal` witness for `HalfSpace` ([#4162](https://github.com/JuliaReach/LazySets.jl/pull/4162))
+- Better `rationalize` for `Zonotope` ([#4164](https://github.com/JuliaReach/LazySets.jl/pull/4164))
+- `norm`: unify code and better infinity norm for `AbstractZonotope` ([#4165](https://github.com/JuliaReach/LazySets.jl/pull/4165))
 
 #### Bug fixes
 
