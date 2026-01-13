@@ -53,6 +53,7 @@ Contributors for this release:
 - Better `convert` from `CartesianProduct` of zonotopes to `Zonotope` ([#4150](https://github.com/JuliaReach/LazySets.jl/pull/4150))
 - Better `translate` of `Zonotope` ([#4151](https://github.com/JuliaReach/LazySets.jl/pull/4151))
 - Remove redundant line ([#4158](https://github.com/JuliaReach/LazySets.jl/pull/4158))
+- More robust `an_element` and `isuniversal` witness for `HalfSpace` ([#4162](https://github.com/JuliaReach/LazySets.jl/pull/4162))
 
 #### Bug fixes
 
@@ -79,3 +80,4 @@ Contributors for this release:
 - Revise test ([#4157](https://github.com/JuliaReach/LazySets.jl/pull/4157))
 - Remove GR from test and docs ([#4159](https://github.com/JuliaReach/LazySets.jl/pull/4159))
 - Combine identical metaprogramming loops ([#4161](https://github.com/JuliaReach/LazySets.jl/pull/4161))
+- Remove unused imports from submodules ([#4163](https://github.com/JuliaReach/LazySets.jl/pull/4163))
