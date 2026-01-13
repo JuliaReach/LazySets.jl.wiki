@@ -11,6 +11,7 @@ Contributors for this release:
 #### Breaking changes
 
 - `overapproximate` with `Ball2` now throws an error if the input set is empty ([#4141](https://github.com/JuliaReach/LazySets.jl/pull/4141))
+- Make StaticArraysCore a soft dependency ([#4160](https://github.com/JuliaReach/LazySets.jl/pull/4160))
 
 #### Features
 
@@ -77,3 +78,4 @@ Contributors for this release:
 - Fix docstring for `minkowski_difference` of `AbstractZonotope`s ([#4147](https://github.com/JuliaReach/LazySets.jl/pull/4147))
 - Revise test ([#4157](https://github.com/JuliaReach/LazySets.jl/pull/4157))
 - Remove GR from test and docs ([#4159](https://github.com/JuliaReach/LazySets.jl/pull/4159))
+- Combine identical metaprogramming loops ([#4161](https://github.com/JuliaReach/LazySets.jl/pull/4161))
