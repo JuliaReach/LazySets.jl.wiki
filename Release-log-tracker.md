@@ -57,6 +57,8 @@ Contributors for this release:
 - Better `rationalize` for `Zonotope` ([#4164](https://github.com/JuliaReach/LazySets.jl/pull/4164))
 - `norm`: unify code and better infinity norm for `AbstractZonotope` ([#4165](https://github.com/JuliaReach/LazySets.jl/pull/4165))
 - Better `intersection` of polyhedra (`_intersection_poly`) in 1D and 2D ([#4166](https://github.com/JuliaReach/LazySets.jl/pull/4166))
+- Better `project` for `AbstractZonotope` ([#4167](https://github.com/JuliaReach/LazySets.jl/pull/4167))
+- Better default `radius` in infinity norm ([#4168](https://github.com/JuliaReach/LazySets.jl/pull/4168))
 
 #### Bug fixes
 
