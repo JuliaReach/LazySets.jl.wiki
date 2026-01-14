@@ -70,6 +70,7 @@ Contributors for this release:
 - Fix `convert` from `IntervalMatrix` to `MatrixZonotope` ([#4096](https://github.com/JuliaReach/LazySets.jl/pull/4096))
 - Fix assertion for `constraints_list` of `Complement` ([#4126](https://github.com/JuliaReach/LazySets.jl/pull/4126))
 - Fix `_volume_1D` (scalar instead of vector) ([#4145](https://github.com/JuliaReach/LazySets.jl/pull/4145))
+- Let `HPolygon` constructor always prune when `prune==true` ([#4172](https://github.com/JuliaReach/LazySets.jl/pull/4172))
 
 #### Internal changes
 
