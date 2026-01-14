@@ -59,6 +59,9 @@ Contributors for this release:
 - Better `intersection` of polyhedra (`_intersection_poly`) in 1D and 2D ([#4166](https://github.com/JuliaReach/LazySets.jl/pull/4166))
 - Better `project` for `AbstractZonotope` ([#4167](https://github.com/JuliaReach/LazySets.jl/pull/4167))
 - Better default `radius` in infinity norm ([#4168](https://github.com/JuliaReach/LazySets.jl/pull/4168))
+- Better 2-norm `radius` for `AbstractCentrallySymmetricPolytope` ([#4169](https://github.com/JuliaReach/LazySets.jl/pull/4169))
+- Better `sample` for `AbstractZonotope` ([#4170](https://github.com/JuliaReach/LazySets.jl/pull/4170))
+- Faster witness production for `isempty` of `Universe` ([#4171](https://github.com/JuliaReach/LazySets.jl/pull/4171))
 
 #### Bug fixes
 
