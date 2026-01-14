@@ -56,6 +56,7 @@ Contributors for this release:
 - More robust `an_element` and `isuniversal` witness for `HalfSpace` ([#4162](https://github.com/JuliaReach/LazySets.jl/pull/4162))
 - Better `rationalize` for `Zonotope` ([#4164](https://github.com/JuliaReach/LazySets.jl/pull/4164))
 - `norm`: unify code and better infinity norm for `AbstractZonotope` ([#4165](https://github.com/JuliaReach/LazySets.jl/pull/4165))
+- Better `intersection` of polyhedra (`_intersection_poly`) in 1D and 2D ([#4166](https://github.com/JuliaReach/LazySets.jl/pull/4166))
 
 #### Bug fixes
 
