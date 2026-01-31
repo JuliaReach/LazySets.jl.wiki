@@ -91,3 +91,4 @@ Contributors for this release:
 - Combine identical metaprogramming loops ([#4161](https://github.com/JuliaReach/LazySets.jl/pull/4161))
 - Remove unused imports from submodules ([#4163](https://github.com/JuliaReach/LazySets.jl/pull/4163))
 - Use ExplicitImports in tests and fix import issues ([#4155](https://github.com/JuliaReach/LazySets.jl/pull/4155))
+- Use IntervalArithmetic's `inf`/`sup` ([#4176](https://github.com/JuliaReach/LazySets.jl/pull/4176))
