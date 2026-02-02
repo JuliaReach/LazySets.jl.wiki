@@ -8,8 +8,9 @@ Contributors for this release:
 - Christian Schilling ([@schillic](https://github.com/schillic))
 - Alessandro Carraro ([@alecarraro](https://github.com/alecarraro))
 
-#### Breaking changes
+#### Breaking changes (all minor)
 
+- `ispolyhedral(type)` for `ConvexHullArray` now may return `true` (may be breaking if code relied on `false`; however, since `constraints_list` was also added, most usages should still work as before) ([#4109](https://github.com/JuliaReach/LazySets.jl/pull/4109))
 - `overapproximate` with `Ball2` now throws an error if the input set is empty ([#4141](https://github.com/JuliaReach/LazySets.jl/pull/4141))
 - Make StaticArraysCore a soft dependency ([#4160](https://github.com/JuliaReach/LazySets.jl/pull/4160))
 
@@ -26,6 +27,7 @@ Contributors for this release:
 - Add `isconvex` API function ([#4124](https://github.com/JuliaReach/LazySets.jl/pull/4124))
 - Add `isflat` method in a fixed dimension ([#4135](https://github.com/JuliaReach/LazySets.jl/pull/4135))
 - Add `constraints_list` to `ConvexHull(Array)` ([#4178](https://github.com/JuliaReach/LazySets.jl/pull/4178))
+- Add `difference` between polyhedra ([#4179](https://github.com/JuliaReach/LazySets.jl/pull/4179))
 
 #### Enhancements
 
