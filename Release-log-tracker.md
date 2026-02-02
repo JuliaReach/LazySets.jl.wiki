@@ -25,6 +25,7 @@ Contributors for this release:
 - Add `scale!` for `Line2D`, `Polygon`, and `VPolygon` ([#4121](https://github.com/JuliaReach/LazySets.jl/pull/4121), [#4132](https://github.com/JuliaReach/LazySets.jl/pull/4132))
 - Add `isconvex` API function ([#4124](https://github.com/JuliaReach/LazySets.jl/pull/4124))
 - Add `isflat` method in a fixed dimension ([#4135](https://github.com/JuliaReach/LazySets.jl/pull/4135))
+- Add `constraints_list` to `ConvexHull(Array)` ([#4178](https://github.com/JuliaReach/LazySets.jl/pull/4178))
 
 #### Enhancements
 
