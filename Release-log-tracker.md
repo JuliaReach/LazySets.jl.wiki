@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- Ensure termination of `⊆` in `UnionSetArray` ([#4180](https://github.com/JuliaReach/LazySets.jl/pull/4180))
+- 
 
 #### Bugfixes
 
