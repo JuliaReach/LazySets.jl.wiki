@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Better `constraints_list` and `tohrep` of `VPolygon` ([#4183](https://github.com/JuliaReach/LazySets.jl/pull/4183))
 
 #### Bugfixes
 
