@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Alessandro Carraro ([@alecarraro](https://github.com/alecarraro))
 
 #### Breaking changes
 
@@ -25,4 +26,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Refactor code for `MatrixZonotope` overapproximation ([#4174](https://github.com/JuliaReach/LazySets.jl/pull/4174))
