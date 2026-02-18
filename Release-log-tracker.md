@@ -14,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `scale!` for `SparsePolynomialZonotope` ([#4188](https://github.com/JuliaReach/LazySets.jl/pull/4188))
 
 #### Enhancements
 
