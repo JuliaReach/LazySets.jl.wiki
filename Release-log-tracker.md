@@ -27,3 +27,4 @@ Contributors for this release:
 #### Internal changes
 
 - Refactor code for `MatrixZonotope` overapproximation ([#4174](https://github.com/JuliaReach/LazySets.jl/pull/4174))
+- Use `ubuntu-slim` in CI ([#4192](https://github.com/JuliaReach/LazySets.jl/pull/4192))
