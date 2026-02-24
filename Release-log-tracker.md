@@ -29,3 +29,5 @@ Contributors for this release:
 - Refactor code for `MatrixZonotope` overapproximation ([#4174](https://github.com/JuliaReach/LazySets.jl/pull/4174))
 - Use `ubuntu-slim` in CI ([#4192](https://github.com/JuliaReach/LazySets.jl/pull/4192), [#4194](https://github.com/JuliaReach/LazySets.jl/pull/4194))
 - Read kwarg from signature ([#4193](https://github.com/JuliaReach/LazySets.jl/pull/4193))
+- Replace `Base.` by explicit import ([#4195](https://github.com/JuliaReach/LazySets.jl/pull/4195))
+- Remove default `eltype` method ([#4196](https://github.com/JuliaReach/LazySets.jl/pull/4196))
