@@ -28,3 +28,4 @@ Contributors for this release:
 
 - Refactor code for `MatrixZonotope` overapproximation ([#4174](https://github.com/JuliaReach/LazySets.jl/pull/4174))
 - Use `ubuntu-slim` in CI ([#4192](https://github.com/JuliaReach/LazySets.jl/pull/4192))
+- Read kwarg from signature ([#4193](https://github.com/JuliaReach/LazySets.jl/pull/4193))
