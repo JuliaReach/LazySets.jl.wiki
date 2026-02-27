@@ -10,7 +10,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Fix constraint assumption of `HPolygon(Opt)`; this qualifies as a breaking change in the sense that it makes a type assumption explicit that was not explicit before; but users of the standard interface would not see a difference ([#4198](https://github.com/JuliaReach/LazySets.jl/pull/4198))
 
 #### Features
 
