@@ -23,7 +23,8 @@ Contributors for this release:
 
 #### Bugfixes
 
-- 
+- Fix `addconstraint!` for `HPolygon(Opt)` when constraints are tiny and close ([#4184](https://github.com/JuliaReach/LazySets.jl/pull/4184))
+- Deactivate binary search in `addconstraint!` and `σ` for `HPolygon(Opt)` (because it is incorrect) ([#4184](https://github.com/JuliaReach/LazySets.jl/pull/4184))
 
 #### Internal changes
 
