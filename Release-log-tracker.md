@@ -29,4 +29,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Allow IntervalBoxes v0.3 in tests ([#4202](https://github.com/JuliaReach/LazySets.jl/pull/4202))
