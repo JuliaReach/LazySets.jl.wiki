@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Remove outdated condition in test ([#4204](https://github.com/JuliaReach/LazySets.jl/pull/4204))
