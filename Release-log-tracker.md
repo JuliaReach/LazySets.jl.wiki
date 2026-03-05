@@ -26,4 +26,5 @@ Contributors for this release:
 #### Internal changes
 
 - Remove outdated condition in test ([#4204](https://github.com/JuliaReach/LazySets.jl/pull/4204))
-- Test that most `EmptySet` methods are type-stable ([#4205](https://github.com/JuliaReach/LazySets.jl/pull/4205))
+- Test that most `EmptySet` methods are type-stable ([#4205](https://github.com/JuliaReach/LazySets.jl/pull/4205), [#4207](https://github.com/JuliaReach/LazySets.jl/pull/4207))
+- Test that most `Universe` methods are type-stable ([#4206](https://github.com/JuliaReach/LazySets.jl/pull/4206))
