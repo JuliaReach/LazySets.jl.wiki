@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Alessandro Carraro ([@alecarraro](https://github.com/alecarraro))
 
 #### Breaking changes
 
@@ -13,7 +14,7 @@ Contributors for this release:
 
 #### Features
 
-- 
+- Add `==` for `MatrixZonotope` ([#4209](https://github.com/JuliaReach/LazySets.jl/pull/4209))
 
 #### Enhancements
 
