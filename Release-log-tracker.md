@@ -15,6 +15,7 @@ Contributors for this release:
 #### Features
 
 - Add `==` for `MatrixZonotope` ([#4209](https://github.com/JuliaReach/LazySets.jl/pull/4209))
+- Add lazy `ExactSum` ([#4210](https://github.com/JuliaReach/LazySets.jl/pull/4210))
 
 #### Enhancements
 
@@ -29,3 +30,4 @@ Contributors for this release:
 - Remove outdated condition in test ([#4204](https://github.com/JuliaReach/LazySets.jl/pull/4204))
 - Test that most `EmptySet` methods are type-stable ([#4205](https://github.com/JuliaReach/LazySets.jl/pull/4205), [#4207](https://github.com/JuliaReach/LazySets.jl/pull/4207))
 - Test that most `Universe` methods are type-stable ([#4206](https://github.com/JuliaReach/LazySets.jl/pull/4206))
+- Move `minkowski_sum` of `IntervalMatrix` and `MatrixZonotope` from `MatrixSets` module ([#4208](https://github.com/JuliaReach/LazySets.jl/pull/4208))
