@@ -19,7 +19,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Revise `minkowski_sum` of `MatrixZonotope`s ([#4213](https://github.com/JuliaReach/LazySets.jl/pull/4213))
 
 #### Bugfixes
 
