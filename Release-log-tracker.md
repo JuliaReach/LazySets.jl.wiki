@@ -26,4 +26,4 @@ Contributors for this release:
 #### Internal changes
 
 - Full test coverage for `convert` ([#4216](https://github.com/JuliaReach/LazySets.jl/pull/4216))
-- Test that most `XX` methods are type-stable ([#XX](https://github.com/JuliaReach/LazySets.jl/pull/XX))
+- Test that most `Hyperrectangle` methods are type-stable ([#4217](https://github.com/JuliaReach/LazySets.jl/pull/4217))
