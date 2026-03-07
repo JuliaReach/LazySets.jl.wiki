@@ -27,3 +27,5 @@ Contributors for this release:
 
 - Full test coverage for `convert` ([#4216](https://github.com/JuliaReach/LazySets.jl/pull/4216))
 - Test that most `Hyperrectangle` methods are type-stable ([#4217](https://github.com/JuliaReach/LazySets.jl/pull/4217))
+- Fix binding of `@inferred` macro ([#4218](https://github.com/JuliaReach/LazySets.jl/pull/4218))
+- Test that most `Zonotope` methods are type-stable ([#4219](https://github.com/JuliaReach/LazySets.jl/pull/4219))
