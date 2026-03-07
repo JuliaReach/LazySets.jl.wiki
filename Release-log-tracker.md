@@ -31,3 +31,4 @@ Contributors for this release:
 - Test that most `EmptySet` methods are type-stable ([#4205](https://github.com/JuliaReach/LazySets.jl/pull/4205), [#4207](https://github.com/JuliaReach/LazySets.jl/pull/4207))
 - Test that most `Universe` methods are type-stable ([#4206](https://github.com/JuliaReach/LazySets.jl/pull/4206))
 - Move `minkowski_sum` of `IntervalMatrix` and `MatrixZonotope` from `MatrixSets` module ([#4208](https://github.com/JuliaReach/LazySets.jl/pull/4208))
+- Test that most `Interval` methods are type-stable ([#4211](https://github.com/JuliaReach/LazySets.jl/pull/4211))
