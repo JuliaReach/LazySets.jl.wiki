@@ -24,6 +24,7 @@ Contributors for this release:
 - Make `_area_polytope_3D` type-stable ([#4228](https://github.com/JuliaReach/LazySets.jl/pull/4228))
 - Make `minkowski_difference` type-stable ([#4223](https://github.com/JuliaReach/LazySets.jl/pull/4223))
 - Make `chebyshev_center_radius` type-stable for `Float64` ([#4224](https://github.com/JuliaReach/LazySets.jl/pull/4224))
+- Make `_vertices_list_2D` type-stable ([#4229](https://github.com/JuliaReach/LazySets.jl/pull/4229))
 
 #### Bugfixes
 
