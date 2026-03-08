@@ -38,3 +38,4 @@ Contributors for this release:
 - Test that most `Zonotope` methods are type-stable ([#4219](https://github.com/JuliaReach/LazySets.jl/pull/4219))
 - Revise inference tasks ([#4220](https://github.com/JuliaReach/LazySets.jl/pull/4220))
 - Add default argument to helper function ([#4225](https://github.com/JuliaReach/LazySets.jl/pull/4225))
+- Make tests standalone ([#4230](https://github.com/JuliaReach/LazySets.jl/pull/4230))
