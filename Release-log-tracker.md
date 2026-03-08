@@ -17,7 +17,13 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Make `distance` for `AbstractHyperrectangle` type-stable ([#4221](https://github.com/JuliaReach/LazySets.jl/pull/4221))
+- Better `exponential_map` for `Universe` ([#4222](https://github.com/JuliaReach/LazySets.jl/pull/4222))
+- Make `_norm_1` for `AbstractZonotope` type-stable ([#4226](https://github.com/JuliaReach/LazySets.jl/pull/4226))
+- Make `base_vertex` type-stable ([#4227](https://github.com/JuliaReach/LazySets.jl/pull/4227))
+- Make `_area_polytope_3D` type-stable ([#4228](https://github.com/JuliaReach/LazySets.jl/pull/4228))
+- Make `minkowski_difference` type-stable ([#4223](https://github.com/JuliaReach/LazySets.jl/pull/4223))
+- Make `chebyshev_center_radius` type-stable for `Float64` ([#4224](https://github.com/JuliaReach/LazySets.jl/pull/4224))
 
 #### Bugfixes
 
@@ -30,3 +36,4 @@ Contributors for this release:
 - Fix binding of `@inferred` macro ([#4218](https://github.com/JuliaReach/LazySets.jl/pull/4218))
 - Test that most `Zonotope` methods are type-stable ([#4219](https://github.com/JuliaReach/LazySets.jl/pull/4219))
 - Revise inference tasks ([#4220](https://github.com/JuliaReach/LazySets.jl/pull/4220))
+- Add default argument to helper function ([#4225](https://github.com/JuliaReach/LazySets.jl/pull/4225))
