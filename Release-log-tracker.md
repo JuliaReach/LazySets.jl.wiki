@@ -40,3 +40,4 @@ Contributors for this release:
 - Revise inference tasks ([#4220](https://github.com/JuliaReach/LazySets.jl/pull/4220))
 - Add default argument to helper function ([#4225](https://github.com/JuliaReach/LazySets.jl/pull/4225))
 - Make tests standalone ([#4230](https://github.com/JuliaReach/LazySets.jl/pull/4230))
+- Use SafeTestsets in tests ([#4231](https://github.com/JuliaReach/LazySets.jl/pull/4231))
