@@ -43,3 +43,4 @@ Contributors for this release:
 - Make tests standalone ([#4230](https://github.com/JuliaReach/LazySets.jl/pull/4230))
 - Use SafeTestsets in tests ([#4231](https://github.com/JuliaReach/LazySets.jl/pull/4231))
 - Simplify tests for equality with same numeric type ([#4236](https://github.com/JuliaReach/LazySets.jl/pull/4236))
+- Make tests executable without optional dependencies ([#4237](https://github.com/JuliaReach/LazySets.jl/pull/4237))
