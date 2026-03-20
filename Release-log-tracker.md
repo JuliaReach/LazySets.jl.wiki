@@ -17,40 +17,6 @@ Contributors for this release:
 
 #### Enhancements
 
-- Make `distance` for `AbstractHyperrectangle` type-stable ([#4221](https://github.com/JuliaReach/LazySets.jl/pull/4221))
-- Better `exponential_map` for `Universe` ([#4222](https://github.com/JuliaReach/LazySets.jl/pull/4222))
-- Make `_norm_1` for `AbstractZonotope` type-stable ([#4226](https://github.com/JuliaReach/LazySets.jl/pull/4226))
-- Make `base_vertex` type-stable ([#4227](https://github.com/JuliaReach/LazySets.jl/pull/4227))
-- Make `_area_polytope_3D` type-stable ([#4228](https://github.com/JuliaReach/LazySets.jl/pull/4228))
-- Make `minkowski_difference` type-stable ([#4223](https://github.com/JuliaReach/LazySets.jl/pull/4223))
-- Make `chebyshev_center_radius` type-stable for `Float64` ([#4224](https://github.com/JuliaReach/LazySets.jl/pull/4224))
-- Make `_vertices_list_2D` type-stable ([#4229](https://github.com/JuliaReach/LazySets.jl/pull/4229))
-- Better boundedness check for `CustomDirections` ([#4233](https://github.com/JuliaReach/LazySets.jl/pull/4233))
-- Better `support_function` for `Hyperrectangle` with `SingleEntryVector` radius ([#4235](https://github.com/JuliaReach/LazySets.jl/pull/4235))
-
-#### Bugfixes
-
-- 
-
-#### Internal changes
-
-- Full test coverage for `convert` ([#4216](https://github.com#### Announcements
-
-Contributors for this release:
-
-- Marcelo Forets ([@mforets](https://github.com/mforets))
-- Christian Schilling ([@schillic](https://github.com/schillic))
-
-#### Breaking changes
-
-- 
-
-#### Features
-
-- 
-
-#### Enhancements
-
 - 
 
 #### Bugfixes
