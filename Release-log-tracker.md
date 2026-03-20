@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Revise integration of GeometryBasics ([#4239](https://github.com/JuliaReach/LazySets.jl/pull/4239))
 
 #### Bugfixes
 
