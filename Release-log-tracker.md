@@ -34,13 +34,29 @@ Contributors for this release:
 
 #### Internal changes
 
-- Full test coverage for `convert` ([#4216](https://github.com/JuliaReach/LazySets.jl/pull/4216))
-- Test that most `Hyperrectangle` methods are type-stable ([#4217](https://github.com/JuliaReach/LazySets.jl/pull/4217))
-- Fix binding of `@inferred` macro ([#4218](https://github.com/JuliaReach/LazySets.jl/pull/4218))
-- Test that most `Zonotope` methods are type-stable ([#4219](https://github.com/JuliaReach/LazySets.jl/pull/4219))
-- Revise inference tasks ([#4220](https://github.com/JuliaReach/LazySets.jl/pull/4220))
-- Add default argument to helper function ([#4225](https://github.com/JuliaReach/LazySets.jl/pull/4225))
-- Make tests standalone ([#4230](https://github.com/JuliaReach/LazySets.jl/pull/4230))
-- Use SafeTestsets in tests ([#4231](https://github.com/JuliaReach/LazySets.jl/pull/4231))
-- Simplify tests for equality with same numeric type ([#4236](https://github.com/JuliaReach/LazySets.jl/pull/4236))
-- Make tests executable without optional dependencies ([#4237](https://github.com/JuliaReach/LazySets.jl/pull/4237))
+- Full test coverage for `convert` ([#4216](https://github.com#### Announcements
+
+Contributors for this release:
+
+- Marcelo Forets ([@mforets](https://github.com/mforets))
+- Christian Schilling ([@schillic](https://github.com/schillic))
+
+#### Breaking changes
+
+- 
+
+#### Features
+
+- 
+
+#### Enhancements
+
+- 
+
+#### Bugfixes
+
+- 
+
+#### Internal changes
+
+- 
