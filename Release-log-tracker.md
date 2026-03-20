@@ -42,3 +42,4 @@ Contributors for this release:
 - Add default argument to helper function ([#4225](https://github.com/JuliaReach/LazySets.jl/pull/4225))
 - Make tests standalone ([#4230](https://github.com/JuliaReach/LazySets.jl/pull/4230))
 - Use SafeTestsets in tests ([#4231](https://github.com/JuliaReach/LazySets.jl/pull/4231))
+- Simplify tests for equality with same numeric type ([#4236](https://github.com/JuliaReach/LazySets.jl/pull/4236))
