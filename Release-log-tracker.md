@@ -26,6 +26,7 @@ Contributors for this release:
 - Make `chebyshev_center_radius` type-stable for `Float64` ([#4224](https://github.com/JuliaReach/LazySets.jl/pull/4224))
 - Make `_vertices_list_2D` type-stable ([#4229](https://github.com/JuliaReach/LazySets.jl/pull/4229))
 - Better boundedness check for `CustomDirections` ([#4233](https://github.com/JuliaReach/LazySets.jl/pull/4233))
+- Better `support_function` for `Hyperrectangle` with `SingleEntryVector` radius ([#4235](https://github.com/JuliaReach/LazySets.jl/pull/4235))
 
 #### Bugfixes
 
