@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Revise `Singleton` tests ([#4240](https://github.com/JuliaReach/LazySets.jl/pull/4240))
