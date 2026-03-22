@@ -13,11 +13,12 @@ Contributors for this release:
 
 #### Features
 
-- 
+-
 
 #### Enhancements
 
 - Revise integration of GeometryBasics ([#4239](https://github.com/JuliaReach/LazySets.jl/pull/4239))
+- Add type-stable `copy` for `Singleton` ([#4241](https://github.com/JuliaReach/LazySets.jl/pull/4241))
 
 #### Bugfixes
 
