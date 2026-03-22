@@ -27,3 +27,5 @@ Contributors for this release:
 #### Internal changes
 
 - Revise `Singleton` tests ([#4240](https://github.com/JuliaReach/LazySets.jl/pull/4240))
+- Fix documentation of `copy` ([#4242](https://github.com/JuliaReach/LazySets.jl/pull/4242))
+- Update method documentation ([#4243](https://github.com/JuliaReach/LazySets.jl/pull/4243))
