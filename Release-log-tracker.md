@@ -13,7 +13,7 @@ Contributors for this release:
 
 #### Features
 
--
+- Add `convert` from `EmptySet` to `HPolyhedron` ([#4251](https://github.com/JuliaReach/LazySets.jl/pull/4251))
 
 #### Enhancements
 
@@ -22,13 +22,17 @@ Contributors for this release:
 - Better `area` and `volume` for `AbstractSingleton` ([#4244](https://github.com/JuliaReach/LazySets.jl/pull/4244))
 - Better `radius` for `AbstractSingleton` ([#4245](https://github.com/JuliaReach/LazySets.jl/pull/4245))
 - Better `extrema` for `AbstractSingleton` ([#4246](https://github.com/JuliaReach/LazySets.jl/pull/4246))
+- Better `_affine_map_inverse_zonotope` ([#4247](https://github.com/JuliaReach/LazySets.jl/pull/4247))
+- Better error message ([#4248](https://github.com/JuliaReach/LazySets.jl/pull/4248))
+- `@validate` `element` ([#4250](https://github.com/JuliaReach/LazySets.jl/pull/4250))
 
 #### Bugfixes
 
-- 
+- Fix `isequivalent` for empty polyhedral arguments ([#4252](https://github.com/JuliaReach/LazySets.jl/pull/4252))
 
 #### Internal changes
 
 - Revise `Singleton` tests ([#4240](https://github.com/JuliaReach/LazySets.jl/pull/4240))
 - Fix documentation of `copy` ([#4242](https://github.com/JuliaReach/LazySets.jl/pull/4242))
 - Update method documentation ([#4243](https://github.com/JuliaReach/LazySets.jl/pull/4243))
+- Use `isequivalent` in code ([#4249](https://github.com/JuliaReach/LazySets.jl/pull/4249))
