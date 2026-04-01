@@ -25,6 +25,9 @@ Contributors for this release:
 - Better `_affine_map_inverse_zonotope` ([#4247](https://github.com/JuliaReach/LazySets.jl/pull/4247))
 - Better error message ([#4248](https://github.com/JuliaReach/LazySets.jl/pull/4248))
 - `@validate` `element` ([#4250](https://github.com/JuliaReach/LazySets.jl/pull/4250))
+- Better `isflat` for `AbstractSingleton` ([#4254](https://github.com/JuliaReach/LazySets.jl/pull/4254))
+- Better `norm` for `AbstractSingleton` ([#4255](https://github.com/JuliaReach/LazySets.jl/pull/4255))
+- Better `distance` for `AbstractSingleton` ([#4256](https://github.com/JuliaReach/LazySets.jl/pull/4256))
 
 #### Bugfixes
 
