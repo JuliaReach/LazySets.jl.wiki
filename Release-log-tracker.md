@@ -43,3 +43,4 @@ Contributors for this release:
 - Update method documentation ([#4243](https://github.com/JuliaReach/LazySets.jl/pull/4243))
 - Use `isequivalent` in code ([#4249](https://github.com/JuliaReach/LazySets.jl/pull/4249))
 - Improve tests for `copy` ([#4258](https://github.com/JuliaReach/LazySets.jl/pull/4258))
+- Change parameters to avoid warning in tests ([#4261](https://github.com/JuliaReach/LazySets.jl/pull/4261))
