@@ -14,6 +14,7 @@ Contributors for this release:
 #### Features
 
 - Add `convert` from `EmptySet` to `HPolyhedron` ([#4251](https://github.com/JuliaReach/LazySets.jl/pull/4251))
+- Make `polyhedron` work for `EmptySet` ([#4259](https://github.com/JuliaReach/LazySets.jl/pull/4259))
 
 #### Enhancements
 
@@ -28,6 +29,7 @@ Contributors for this release:
 - Better `isflat` for `AbstractSingleton` ([#4254](https://github.com/JuliaReach/LazySets.jl/pull/4254))
 - Better `norm` for `AbstractSingleton` ([#4255](https://github.com/JuliaReach/LazySets.jl/pull/4255))
 - Better `distance` for `AbstractSingleton` ([#4256](https://github.com/JuliaReach/LazySets.jl/pull/4256))
+- Better `copy` for `Hyperrectangle` ([#4257](https://github.com/JuliaReach/LazySets.jl/pull/4257))
 
 #### Bugfixes
 
@@ -39,3 +41,4 @@ Contributors for this release:
 - Fix documentation of `copy` ([#4242](https://github.com/JuliaReach/LazySets.jl/pull/4242))
 - Update method documentation ([#4243](https://github.com/JuliaReach/LazySets.jl/pull/4243))
 - Use `isequivalent` in code ([#4249](https://github.com/JuliaReach/LazySets.jl/pull/4249))
+- Improve tests for `copy` ([#4258](https://github.com/JuliaReach/LazySets.jl/pull/4258))
