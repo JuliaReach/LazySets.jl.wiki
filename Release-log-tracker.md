@@ -30,6 +30,7 @@ Contributors for this release:
 - Better `norm` for `AbstractSingleton` ([#4255](https://github.com/JuliaReach/LazySets.jl/pull/4255))
 - Better `distance` for `AbstractSingleton` ([#4256](https://github.com/JuliaReach/LazySets.jl/pull/4256))
 - Better `copy` for `Hyperrectangle` ([#4257](https://github.com/JuliaReach/LazySets.jl/pull/4257))
+- `@validate` `isflat` ([#4260](https://github.com/JuliaReach/LazySets.jl/pull/4260))
 
 #### Bugfixes
 
