@@ -44,3 +44,4 @@ Contributors for this release:
 - Use `isequivalent` in code ([#4249](https://github.com/JuliaReach/LazySets.jl/pull/4249))
 - Improve tests for `copy` ([#4258](https://github.com/JuliaReach/LazySets.jl/pull/4258))
 - Change parameters to avoid warning in tests ([#4261](https://github.com/JuliaReach/LazySets.jl/pull/4261))
+- Allow IntervalConstraintProgramming v0.15 in tests ([#4262](https://github.com/JuliaReach/LazySets.jl/pull/4262))
