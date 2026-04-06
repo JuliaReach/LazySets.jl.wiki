@@ -31,6 +31,7 @@ Contributors for this release:
 - Better `distance` for `AbstractSingleton` ([#4256](https://github.com/JuliaReach/LazySets.jl/pull/4256))
 - Better `copy` for `Hyperrectangle` ([#4257](https://github.com/JuliaReach/LazySets.jl/pull/4257))
 - `@validate` `isflat` ([#4260](https://github.com/JuliaReach/LazySets.jl/pull/4260))
+- Support TaylorSeries v0.21.0 (used by TaylorModels from v0.9.2) ([#4264](https://github.com/JuliaReach/LazySets.jl/pull/4264))
 
 #### Bugfixes
 
