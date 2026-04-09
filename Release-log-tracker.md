@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Restrict `Ball2`-related code to `AbstractFloat` and make `generalize _radius_2` type-stable ([#4266](https://github.com/JuliaReach/LazySets.jl/pull/4266))
 
 #### Bugfixes
 
