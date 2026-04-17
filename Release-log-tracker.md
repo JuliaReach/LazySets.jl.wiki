@@ -21,7 +21,7 @@ Contributors for this release:
 
 #### Bugfixes
 
-- 
+- Fix Requires API for Polyhedra in `EmptySetModule` ([#4268](https://github.com/JuliaReach/LazySets.jl/pull/4268))
 
 #### Internal changes
 
