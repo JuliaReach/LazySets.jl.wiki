@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Allow TaylorModels v0.10 in CI runs ([#4270](https://github.com/JuliaReach/LazySets.jl/pull/4270), [#4271](https://github.com/JuliaReach/LazySets.jl/pull/4271))
