@@ -29,3 +29,4 @@ Contributors for this release:
 - Bump julia-actions/setup-julia from 2 to 3 ([#4269](https://github.com/JuliaReach/LazySets.jl/pull/4269))
 - Allow TaylorModels v0.10 in CI runs ([#4270](https://github.com/JuliaReach/LazySets.jl/pull/4270), [#4271](https://github.com/JuliaReach/LazySets.jl/pull/4271))
 - Adapt tests to v1.13-rc1 ([#4274](https://github.com/JuliaReach/LazySets.jl/pull/4274))
+- Adapt doctest to IntervalArithmetic change ([#4275](https://github.com/JuliaReach/LazySets.jl/pull/4275))
