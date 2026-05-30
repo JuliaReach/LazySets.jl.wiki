@@ -19,6 +19,7 @@ Contributors for this release:
 
 - Restrict `Ball2`-related code to `AbstractFloat` and make `_radius_2` type-stable ([#4266](https://github.com/JuliaReach/LazySets.jl/pull/4266))
 - Use type argument for `Taylor1` ([#4273](https://github.com/JuliaReach/LazySets.jl/pull/4273))
+- Better `genmat` for static `Hyperrectangle` ([#4276](https://github.com/JuliaReach/LazySets.jl/pull/4276))
 
 #### Bugfixes
 
