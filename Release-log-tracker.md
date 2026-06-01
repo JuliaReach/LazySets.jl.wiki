@@ -35,3 +35,8 @@ Contributors for this release:
 - Adapt tests to v1.13-rc1 ([#4274](https://github.com/JuliaReach/LazySets.jl/pull/4274))
 - Adapt doctest to IntervalArithmetic change ([#4275](https://github.com/JuliaReach/LazySets.jl/pull/4275))
 - Move lazy operations to subfolders ([#4280](https://github.com/JuliaReach/LazySets.jl/pull/4280))
+- Outsource lazy operations operations to files:
+  - `AffineMap` ([#4281](https://github.com/JuliaReach/LazySets.jl/pull/4281))
+  - `Bloating` ([#4282](https://github.com/JuliaReach/LazySets.jl/pull/4282))
+  - `CachedMinkowskiSumArray` ([#4283](https://github.com/JuliaReach/LazySets.jl/pull/4283))
+  - `CartesianProduct` ([#4284](https://github.com/JuliaReach/LazySets.jl/pull/4284))
