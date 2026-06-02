@@ -40,3 +40,5 @@ Contributors for this release:
   - `Bloating` ([#4282](https://github.com/JuliaReach/LazySets.jl/pull/4282))
   - `CachedMinkowskiSumArray` ([#4283](https://github.com/JuliaReach/LazySets.jl/pull/4283))
   - `CartesianProduct` ([#4284](https://github.com/JuliaReach/LazySets.jl/pull/4284))
+  - `CartesianProductArray` ([#4285](https://github.com/JuliaReach/LazySets.jl/pull/4285))
+  - `Complement` ([#4286](https://github.com/JuliaReach/LazySets.jl/pull/4286))
