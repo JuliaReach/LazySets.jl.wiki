@@ -60,3 +60,4 @@ Contributors for this release:
   - `Translation` ([#4302](https://github.com/JuliaReach/LazySets.jl/pull/4302))
   - `UnionSet` ([#4303](https://github.com/JuliaReach/LazySets.jl/pull/4303))
   - `UnionSetArray` ([#4304](https://github.com/JuliaReach/LazySets.jl/pull/4304))
+- Increase coverage for lazy operations ([#4305](https://github.com/JuliaReach/LazySets.jl/pull/4305))
