@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Use new ExplicitImports interface ([#4308](https://github.com/JuliaReach/LazySets.jl/pull/4308))
