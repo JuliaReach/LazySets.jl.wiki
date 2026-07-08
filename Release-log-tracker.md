@@ -27,3 +27,4 @@ Contributors for this release:
 
 - Use new ExplicitImports interface ([#4308](https://github.com/JuliaReach/LazySets.jl/pull/4308))
 - Remove global variables ([#4319](https://github.com/JuliaReach/LazySets.jl/pull/4319))
+- Be explicit about `Polyhedra.polyhedron` ([#4319](https://github.com/JuliaReach/LazySets.jl/pull/4325))
