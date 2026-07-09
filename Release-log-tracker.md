@@ -27,4 +27,6 @@ Contributors for this release:
 
 - Use new ExplicitImports interface ([#4308](https://github.com/JuliaReach/LazySets.jl/pull/4308))
 - Remove global variables ([#4319](https://github.com/JuliaReach/LazySets.jl/pull/4319))
-- Be explicit about `Polyhedra.polyhedron` ([#4319](https://github.com/JuliaReach/LazySets.jl/pull/4325))
+- Be explicit about `Polyhedra.polyhedron` ([#4325](https://github.com/JuliaReach/LazySets.jl/pull/4325))
+- Use SetProg in tests again ([#4326](https://github.com/JuliaReach/LazySets.jl/pull/4326))
+- Minor fixes to `HalfSpace` tests ([#4327](https://github.com/JuliaReach/LazySets.jl/pull/4327))
