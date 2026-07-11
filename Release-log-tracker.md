@@ -31,3 +31,4 @@ Contributors for this release:
 - Use SetProg in tests again ([#4326](https://github.com/JuliaReach/LazySets.jl/pull/4326))
 - Minor fixes to `HalfSpace` tests ([#4327](https://github.com/JuliaReach/LazySets.jl/pull/4327))
 - Use dependency instead of internal function in test ([#4328](https://github.com/JuliaReach/LazySets.jl/pull/4328))
+- Avoid `using Symbolics` in tests ([#4332](https://github.com/JuliaReach/LazySets.jl/pull/4332))
