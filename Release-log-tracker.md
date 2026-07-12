@@ -33,3 +33,4 @@ Contributors for this release:
 - Use dependency instead of internal function in test ([#4328](https://github.com/JuliaReach/LazySets.jl/pull/4328))
 - Avoid `using Symbolics` in tests ([#4332](https://github.com/JuliaReach/LazySets.jl/pull/4332))
 - Use `midpoint_radius` ([#4332](https://github.com/JuliaReach/LazySets.jl/pull/4332))
+- Raise minimum version of StaticArrays in tests & docs ([#4344](https://github.com/JuliaReach/LazySets.jl/pull/4344))
