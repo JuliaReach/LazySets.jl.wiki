@@ -6,6 +6,7 @@ Contributors for this release:
 
 - Marcelo Forets ([@mforets](https://github.com/mforets))
 - Christian Schilling ([@schillic](https://github.com/schillic))
+- Giacomo Bais ([giacomobais](https://github.com/giacomobais); first-time contributor)
 
 #### Breaking changes
 
@@ -14,6 +15,7 @@ Contributors for this release:
 #### Features
 
 - Use package extensions for LazySets in inner modules ([#4314](https://github.com/JuliaReach/LazySets.jl/pull/4314))
+- Add `UnionSampler` for sampling from a `UnionSetArray` ([#4347](https://github.com/JuliaReach/LazySets.jl/pull/4347))
 
 #### Enhancements
 
