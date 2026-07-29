@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Assert convexity in `RandomWalkSampler` ([#4360](https://github.com/JuliaReach/LazySets.jl/pull/4360))
 
 #### Bugfixes
 
