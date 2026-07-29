@@ -18,6 +18,7 @@ Contributors for this release:
 #### Enhancements
 
 - Assert convexity in `RandomWalkSampler` ([#4360](https://github.com/JuliaReach/LazySets.jl/pull/4360))
+- Add `require` check to `_default_sdp_solver` ([#4361](https://github.com/JuliaReach/LazySets.jl/pull/4361))
 
 #### Bugfixes
 
