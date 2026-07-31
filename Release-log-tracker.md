@@ -27,3 +27,4 @@ Contributors for this release:
 #### Internal changes
 
 - Only `import` packages in tests ([#4362](https://github.com/JuliaReach/LazySets.jl/pull/4362))
+- Reorder ExplicitImports tests ([#4365](https://github.com/JuliaReach/LazySets.jl/pull/4365))
