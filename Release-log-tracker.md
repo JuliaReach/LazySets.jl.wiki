@@ -28,3 +28,4 @@ Contributors for this release:
 
 - Only `import` packages in tests ([#4362](https://github.com/JuliaReach/LazySets.jl/pull/4362))
 - Reorder ExplicitImports tests ([#4365](https://github.com/JuliaReach/LazySets.jl/pull/4365))
+- Fix broken CI (esp. broken ReversePropagation.jl usage) ([#4371](https://github.com/JuliaReach/LazySets.jl/pull/4371))
