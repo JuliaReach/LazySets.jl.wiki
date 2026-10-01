@@ -26,3 +26,4 @@ Contributors for this release:
 #### Internal changes
 
 - Fixes (imports, Aqua tests, doctests) ([#4375](https://github.com/JuliaReach/LazySets.jl/pull/4375))
+- Add `sources` section for Expokit to `test/Project.toml` ([#4376](https://github.com/JuliaReach/LazySets.jl/pull/4376))
