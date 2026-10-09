@@ -28,3 +28,4 @@ Contributors for this release:
 - Fixes (imports, Aqua tests, doctests) ([#4375](https://github.com/JuliaReach/LazySets.jl/pull/4375))
 - Temporary workarounds for Expokit in tests (later reverted again) ([#4376](https://github.com/JuliaReach/LazySets.jl/pull/4376), [#4378](https://github.com/JuliaReach/LazySets.jl/pull/4378))
 - Replace CompatHelper with dependabot ([#4377](https://github.com/JuliaReach/LazySets.jl/pull/4377), [#4379](https://github.com/JuliaReach/LazySets.jl/pull/4379))
+- Add compatibility bounds for standard libraries to `test/Project.toml` ([#4380](https://github.com/JuliaReach/LazySets.jl/pull/4380), [#4381](https://github.com/JuliaReach/LazySets.jl/pull/4381), [#4382](https://github.com/JuliaReach/LazySets.jl/pull/4382), [#4383](https://github.com/JuliaReach/LazySets.jl/pull/4383))
