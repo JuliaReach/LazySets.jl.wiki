@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Fix method stubs ([#4386](https://github.com/JuliaReach/LazySets.jl/pull/4386))
 
 #### Bugfixes
 
