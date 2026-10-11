@@ -40,4 +40,4 @@ Contributors for this release:
 - Replace CompatHelper with dependabot ([#4377](https://github.com/JuliaReach/LazySets.jl/pull/4377), [#4379](https://github.com/JuliaReach/LazySets.jl/pull/4379))
 - Add compatibility bounds for standard libraries to `test/Project.toml` ([#4380](https://github.com/JuliaReach/LazySets.jl/pull/4380), [#4381](https://github.com/JuliaReach/LazySets.jl/pull/4381), [#4382](https://github.com/JuliaReach/LazySets.jl/pull/4382), [#4383](https://github.com/JuliaReach/LazySets.jl/pull/4383))
 - Use `basetype` to compare two sets ([#4384](https://github.com/JuliaReach/LazySets.jl/pull/4384))
-- Use JET in tests ([#4387](https://github.com/JuliaReach/LazySets.jl/pull/4387))
+- Use JET in tests ([#4387](https://github.com/JuliaReach/LazySets.jl/pull/4387), [#4389](https://github.com/JuliaReach/LazySets.jl/pull/4389))
