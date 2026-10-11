@@ -14,6 +14,7 @@ Contributors for this release:
 #### Features
 
 - Add some common methods (`tovrep`, `vertices_list`, `translate`, `translate!`) to `Polygon` ([#4374](https://github.com/JuliaReach/LazySets.jl/pull/4374))
+- Add `generators` for `ZonotopeMD` ([#4386](https://github.com/JuliaReach/LazySets.jl/pull/4386))
 
 #### Enhancements
 
