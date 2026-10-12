@@ -42,3 +42,4 @@ Contributors for this release:
 - Use `basetype` to compare two sets ([#4384](https://github.com/JuliaReach/LazySets.jl/pull/4384))
 - Use JET in tests ([#4387](https://github.com/JuliaReach/LazySets.jl/pull/4387), [#4389](https://github.com/JuliaReach/LazySets.jl/pull/4389))
 - Revise tests for `HalfSpace` ([#4390](https://github.com/JuliaReach/LazySets.jl/pull/4390))
+- Improve docstrings ([#4391](https://github.com/JuliaReach/LazySets.jl/pull/4391))
