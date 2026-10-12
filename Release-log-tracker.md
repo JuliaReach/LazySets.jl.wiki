@@ -41,3 +41,4 @@ Contributors for this release:
 - Add compatibility bounds for standard libraries to `test/Project.toml` ([#4380](https://github.com/JuliaReach/LazySets.jl/pull/4380), [#4381](https://github.com/JuliaReach/LazySets.jl/pull/4381), [#4382](https://github.com/JuliaReach/LazySets.jl/pull/4382), [#4383](https://github.com/JuliaReach/LazySets.jl/pull/4383))
 - Use `basetype` to compare two sets ([#4384](https://github.com/JuliaReach/LazySets.jl/pull/4384))
 - Use JET in tests ([#4387](https://github.com/JuliaReach/LazySets.jl/pull/4387), [#4389](https://github.com/JuliaReach/LazySets.jl/pull/4389))
+- Revise tests for `HalfSpace` ([#4390](https://github.com/JuliaReach/LazySets.jl/pull/4390))
