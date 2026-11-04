@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Fix SetProg extension (also requires loading SumOfSquares now) ([#4399](https://github.com/JuliaReach/LazySets.jl/pull/4399))
+- Fix SetProg extension (also requires loading SumOfSquares now; SetProg did not declare a breaking version, though) ([#4399](https://github.com/JuliaReach/LazySets.jl/pull/4399))
 
 #### Features
 
