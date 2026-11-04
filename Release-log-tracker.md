@@ -19,6 +19,7 @@ Contributors for this release:
 #### Enhancements
 
 - Fix method stubs being callable ([#4386](https://github.com/JuliaReach/LazySets.jl/pull/4386))
+- Allow Polyhedra v0.9 & JET v0.13 and require IntervalMatrices v0.13 ([#4400](https://github.com/JuliaReach/LazySets.jl/pull/4400))
 
 #### Bugfixes
 
