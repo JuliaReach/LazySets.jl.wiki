@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Use method stubs in API module (which is technically breaking, but there does not seem to be a use case) ([#4402](https://github.com/JuliaReach/LazySets.jl/pull/4402))
+- Use method stubs in API module and for `free_symbols` (which is technically breaking, but there does not seem to be a use case) ([#4402](https://github.com/JuliaReach/LazySets.jl/pull/4402), [#4403](https://github.com/JuliaReach/LazySets.jl/pull/4403))
 
 #### Features
 
