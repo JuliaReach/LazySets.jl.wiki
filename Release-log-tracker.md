@@ -17,11 +17,11 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Use ReachabilityBase v0.4.1 ([#4405](https://github.com/JuliaReach/LazySets.jl/pull/4405))
 
 #### Bugfixes
 
-- 
+- Fix `support_vector` of `ResetMap` ([#4405](https://github.com/JuliaReach/LazySets.jl/pull/4405))
 
 #### Internal changes
 
