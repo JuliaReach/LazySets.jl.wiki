@@ -22,6 +22,7 @@ Contributors for this release:
 #### Bugfixes
 
 - Fix `support_vector` of `ResetMap` ([#4405](https://github.com/JuliaReach/LazySets.jl/pull/4405))
+- Fix unfinished error stubs ([#4406](https://github.com/JuliaReach/LazySets.jl/pull/4406))
 
 #### Internal changes
 
