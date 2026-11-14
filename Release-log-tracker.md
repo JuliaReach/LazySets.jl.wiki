@@ -25,4 +25,4 @@ Contributors for this release:
 
 #### Internal changes
 
-- 
+- Use latest version of JuliaFormatter ([#4409](https://github.com/JuliaReach/LazySets.jl/pull/4409))
