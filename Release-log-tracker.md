@@ -28,3 +28,4 @@ Contributors for this release:
 - Use latest version of JuliaFormatter ([#4409](https://github.com/JuliaReach/LazySets.jl/pull/4409))
 - Exclude some dummy lines from code coverage ([#4410](https://github.com/JuliaReach/LazySets.jl/pull/4410))
 - Fix docstrings ([#4411](https://github.com/JuliaReach/LazySets.jl/pull/4411))
+- Share code ([#4412](https://github.com/JuliaReach/LazySets.jl/pull/4412))
