@@ -17,7 +17,7 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Allow TaylorSeries v0.23 and TaylorModels v0.13 ([#4388](https://github.com/JuliaReach/LazySets.jl/pull/4388))
 
 #### Bugfixes
 
