@@ -17,7 +17,8 @@ Contributors for this release:
 
 #### Enhancements
 
-- 
+- Make `isempty` with witness option type-stable ([#4415](https://github.com/JuliaReach/LazySets.jl/pull/4415))
+
 #### Bugfixes
 
 - 
