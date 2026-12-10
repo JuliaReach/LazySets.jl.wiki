@@ -24,4 +24,4 @@ Contributors for this release:
 - 
 #### Internal changes
 
-- 
+- gitignore `CLAUDE.md` ([#4422](https://github.com/JuliaReach/LazySets.jl/pull/4422))
