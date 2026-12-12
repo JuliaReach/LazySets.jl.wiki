@@ -24,6 +24,7 @@ Contributors for this release:
 - Make `issubset` with witness option type-stable ([#4418](https://github.com/JuliaReach/LazySets.jl/pull/4418))
 - Make `isstrictsubset` with witness option type-stable ([#4419](https://github.com/JuliaReach/LazySets.jl/pull/4419))
 - Extend `isequivalent` with witness option everywhere and make it type-stable ([#4420](https://github.com/JuliaReach/LazySets.jl/pull/4420))
+- Implement witness production for `isfeasible` ([#4421](https://github.com/JuliaReach/LazySets.jl/pull/4421))
 
 #### Bugfixes
 
