@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- 
+- Make witness option of `isuniversal` for `Line` a positional argument for consistency with the API ([#4416](https://github.com/JuliaReach/LazySets.jl/pull/4416))
 
 #### Features
 
@@ -19,6 +19,8 @@ Contributors for this release:
 
 - Make `isempty` with witness option type-stable ([#4415](https://github.com/JuliaReach/LazySets.jl/pull/4415))
 - Better `constraints_list` of `Line` ([#4424](https://github.com/JuliaReach/LazySets.jl/pull/4424))
+- Make `isuniversal` with witness option type-stable ([#4416](https://github.com/JuliaReach/LazySets.jl/pull/4416))
+- Make `isdisjoint` with witness option type-stable ([#4417](https://github.com/JuliaReach/LazySets.jl/pull/4417))
 
 #### Bugfixes
 
