@@ -33,3 +33,4 @@ Contributors for this release:
 
 - gitignore `CLAUDE.md` ([#4422](https://github.com/JuliaReach/LazySets.jl/pull/4422))
 - Make tests executable without loading optional dependencies ([#4423](https://github.com/JuliaReach/LazySets.jl/pull/4423))
+- Bring back IntervalConstraintProgramming tests ([#4425](https://github.com/JuliaReach/LazySets.jl/pull/4425))
