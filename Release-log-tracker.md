@@ -22,6 +22,8 @@ Contributors for this release:
 - Make `isuniversal` with witness option type-stable ([#4416](https://github.com/JuliaReach/LazySets.jl/pull/4416))
 - Make `isdisjoint` with witness option type-stable ([#4417](https://github.com/JuliaReach/LazySets.jl/pull/4417))
 - Make `issubset` with witness option type-stable ([#4418](https://github.com/JuliaReach/LazySets.jl/pull/4418))
+- Make `isstrictsubset` with witness option type-stable ([#4419](https://github.com/JuliaReach/LazySets.jl/pull/4419))
+- Extend `isequivalent` with witness option everywhere and make it type-stable ([#4420](https://github.com/JuliaReach/LazySets.jl/pull/4420))
 
 #### Bugfixes
 
