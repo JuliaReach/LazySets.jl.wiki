@@ -21,6 +21,7 @@ Contributors for this release:
 - Better `constraints_list` of `Line` ([#4424](https://github.com/JuliaReach/LazySets.jl/pull/4424))
 - Make `isuniversal` with witness option type-stable ([#4416](https://github.com/JuliaReach/LazySets.jl/pull/4416))
 - Make `isdisjoint` with witness option type-stable ([#4417](https://github.com/JuliaReach/LazySets.jl/pull/4417))
+- Make `issubset` with witness option type-stable ([#4418](https://github.com/JuliaReach/LazySets.jl/pull/4418))
 
 #### Bugfixes
 
