@@ -9,7 +9,7 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Make witness option of `isuniversal` for `Line` a positional argument for consistency with the API ([#4416](https://github.com/JuliaReach/LazySets.jl/pull/4416))
+- Make witness option of `isuniversal` for `Line` a positional argument; while this is technically breaking, it fixes an inconsistency with the API ([#4416](https://github.com/JuliaReach/LazySets.jl/pull/4416))
 
 #### Features
 
