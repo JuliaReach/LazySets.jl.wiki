@@ -9,7 +9,10 @@ Contributors for this release:
 
 #### Breaking changes
 
-- Make witness option of `isuniversal` for `Line` a positional argument; while this is technically breaking, it fixes an inconsistency with the API ([#4416](https://github.com/JuliaReach/LazySets.jl/pull/4416))
+- Make `witness` argument of `isuniversal` for `Line` a positional argument; while this is technically breaking, it fixes an inconsistency with the API ([#4416](https://github.com/JuliaReach/LazySets.jl/pull/4416))
+- Fix type of `constraints` for `Universe` ([#4431](https://github.com/JuliaReach/LazySets.jl/pull/4431))
+- `dim` now consistently returns `-1` when the dimension cannot be determined ([#4434](https://github.com/JuliaReach/LazySets.jl/pull/4434))
+- The `use_type_assumption` argument of `isbounded` for `HPolygon` and `HPolytope` is now a kwarg for API consistency ([#4438](https://github.com/JuliaReach/LazySets.jl/pull/4438))
 
 #### Features
 
@@ -25,12 +28,29 @@ Contributors for this release:
 - Make `isstrictsubset` with witness option type-stable ([#4419](https://github.com/JuliaReach/LazySets.jl/pull/4419))
 - Extend `isequivalent` with witness option everywhere and make it type-stable ([#4420](https://github.com/JuliaReach/LazySets.jl/pull/4420))
 - Implement witness production for `isfeasible` ([#4421](https://github.com/JuliaReach/LazySets.jl/pull/4421))
+- Revise methods and docs for
+  - `an_element` ([#4427](https://github.com/JuliaReach/LazySets.jl/pull/4427))
+  - `area` ([#4428](https://github.com/JuliaReach/LazySets.jl/pull/4428))
+  - `constraints_list` ([#4432](https://github.com/JuliaReach/LazySets.jl/pull/4432))
+  - `dim` ([#4434](https://github.com/JuliaReach/LazySets.jl/pull/4434))
+  - `isbounded` ([#4438](https://github.com/JuliaReach/LazySets.jl/pull/4438))
+  - `isboundedtype` ([#4439](https://github.com/JuliaReach/LazySets.jl/pull/4439))
+  - `isconvextype` ([#4441](https://github.com/JuliaReach/LazySets.jl/pull/4441))
 
 #### Bugfixes
 
 - 
+
 #### Internal changes
 
 - gitignore `CLAUDE.md` ([#4422](https://github.com/JuliaReach/LazySets.jl/pull/4422))
 - Make tests executable without loading optional dependencies ([#4423](https://github.com/JuliaReach/LazySets.jl/pull/4423))
 - Bring back IntervalConstraintProgramming tests ([#4425](https://github.com/JuliaReach/LazySets.jl/pull/4425))
+- Revise docs for
+  - `center` ([#4429](https://github.com/JuliaReach/LazySets.jl/pull/4429))
+  - `concretize` ([#4430](https://github.com/JuliaReach/LazySets.jl/pull/4430))
+  - `convex_hull` ([#4433](https://github.com/JuliaReach/LazySets.jl/pull/4433))
+  - `eltype` ([#4435](https://github.com/JuliaReach/LazySets.jl/pull/4435))
+  - `extrema` ([#4436](https://github.com/JuliaReach/LazySets.jl/pull/4436))
+  - `high` ([#4437](https://github.com/JuliaReach/LazySets.jl/pull/4437))
+  - `isconvex` ([#4440](https://github.com/JuliaReach/LazySets.jl/pull/4440))
