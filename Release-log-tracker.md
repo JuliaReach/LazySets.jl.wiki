@@ -13,6 +13,7 @@ Contributors for this release:
 - Fix type of `constraints` for `Universe` ([#4431](https://github.com/JuliaReach/LazySets.jl/pull/4431))
 - `dim` now consistently returns `-1` when the dimension cannot be determined ([#4434](https://github.com/JuliaReach/LazySets.jl/pull/4434))
 - The `use_type_assumption` argument of `isbounded` for `HPolygon` and `HPolytope` is now a kwarg for API consistency ([#4438](https://github.com/JuliaReach/LazySets.jl/pull/4438))
+- The `ispolyhedral` method for `UnionSet` that just threw an error has been removed; the result is now `false` via the fallback implementation ([#4445](https://github.com/JuliaReach/LazySets.jl/pull/4445))
 
 #### Features
 
@@ -36,6 +37,8 @@ Contributors for this release:
   - `isbounded` ([#4438](https://github.com/JuliaReach/LazySets.jl/pull/4438))
   - `isboundedtype` ([#4439](https://github.com/JuliaReach/LazySets.jl/pull/4439))
   - `isconvextype` ([#4441](https://github.com/JuliaReach/LazySets.jl/pull/4441))
+  - `isempty` ([#4442](https://github.com/JuliaReach/LazySets.jl/pull/4442))
+  - `ispolyhedral` ([#4445](https://github.com/JuliaReach/LazySets.jl/pull/4445))
 
 #### Bugfixes
 
@@ -54,3 +57,5 @@ Contributors for this release:
   - `extrema` ([#4436](https://github.com/JuliaReach/LazySets.jl/pull/4436))
   - `high` ([#4437](https://github.com/JuliaReach/LazySets.jl/pull/4437))
   - `isconvex` ([#4440](https://github.com/JuliaReach/LazySets.jl/pull/4440))
+  - `isoperation` ([#4443](https://github.com/JuliaReach/LazySets.jl/pull/4443))
+  - `isoperationtype` ([#4444](https://github.com/JuliaReach/LazySets.jl/pull/4444))
