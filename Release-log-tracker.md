@@ -39,6 +39,8 @@ Contributors for this release:
   - `isconvextype` ([#4441](https://github.com/JuliaReach/LazySets.jl/pull/4441))
   - `isempty` ([#4442](https://github.com/JuliaReach/LazySets.jl/pull/4442))
   - `ispolyhedral` ([#4445](https://github.com/JuliaReach/LazySets.jl/pull/4445))
+  - `ispolytopic` ([#4447](https://github.com/JuliaReach/LazySets.jl/pull/4447))
+  - `isuniversal` ([#4450](https://github.com/JuliaReach/LazySets.jl/pull/4450))
 
 #### Bugfixes
 
@@ -59,3 +61,6 @@ Contributors for this release:
   - `isconvex` ([#4440](https://github.com/JuliaReach/LazySets.jl/pull/4440))
   - `isoperation` ([#4443](https://github.com/JuliaReach/LazySets.jl/pull/4443))
   - `isoperationtype` ([#4444](https://github.com/JuliaReach/LazySets.jl/pull/4444))
+  - `ispolyhedraltype` ([#4446](https://github.com/JuliaReach/LazySets.jl/pull/4446))
+  - `ispolytopictype` ([#4449](https://github.com/JuliaReach/LazySets.jl/pull/4449))
+  - `low` ([#4451](https://github.com/JuliaReach/LazySets.jl/pull/4451))
