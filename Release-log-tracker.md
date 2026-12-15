@@ -14,6 +14,7 @@ Contributors for this release:
 - `dim` now consistently returns `-1` when the dimension cannot be determined ([#4434](https://github.com/JuliaReach/LazySets.jl/pull/4434))
 - The `use_type_assumption` argument of `isbounded` for `HPolygon` and `HPolytope` is now a kwarg for API consistency ([#4438](https://github.com/JuliaReach/LazySets.jl/pull/4438))
 - The `ispolyhedral` method for `UnionSet` that just threw an error has been removed; the result is now `false` via the fallback implementation ([#4445](https://github.com/JuliaReach/LazySets.jl/pull/4445))
+- The `concrete_intersection` argument of `rectify` is now a kwarg for API consistency ([#4455](https://github.com/JuliaReach/LazySets.jl/pull/4455))
 
 #### Features
 
@@ -41,6 +42,9 @@ Contributors for this release:
   - `ispolyhedral` ([#4445](https://github.com/JuliaReach/LazySets.jl/pull/4445))
   - `ispolytopic` ([#4447](https://github.com/JuliaReach/LazySets.jl/pull/4447))
   - `isuniversal` ([#4450](https://github.com/JuliaReach/LazySets.jl/pull/4450))
+  - `radius` ([#4453](https://github.com/JuliaReach/LazySets.jl/pull/4453))
+  - `rand` ([#4454](https://github.com/JuliaReach/LazySets.jl/pull/4454))
+  - `rectify` ([#4455](https://github.com/JuliaReach/LazySets.jl/pull/4455))
 
 #### Bugfixes
 
@@ -64,3 +68,8 @@ Contributors for this release:
   - `ispolyhedraltype` ([#4446](https://github.com/JuliaReach/LazySets.jl/pull/4446))
   - `ispolytopictype` ([#4449](https://github.com/JuliaReach/LazySets.jl/pull/4449))
   - `low` ([#4451](https://github.com/JuliaReach/LazySets.jl/pull/4451))
+  - `norm` ([#4452](https://github.com/JuliaReach/LazySets.jl/pull/4452))
+  - `reflect` ([#4456](https://github.com/JuliaReach/LazySets.jl/pull/4456))
+  - `vertices` ([#4457](https://github.com/JuliaReach/LazySets.jl/pull/4457))
+  - `vertices_list` ([#4458](https://github.com/JuliaReach/LazySets.jl/pull/4458))
+  - `volume` ([#4459](https://github.com/JuliaReach/LazySets.jl/pull/4459))
