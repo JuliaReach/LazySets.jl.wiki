@@ -15,10 +15,11 @@ Contributors for this release:
 - The `use_type_assumption` argument of `isbounded` for `HPolygon` and `HPolytope` is now a kwarg for API consistency ([#4438](https://github.com/JuliaReach/LazySets.jl/pull/4438))
 - The `ispolyhedral` method for `UnionSet` that just threw an error has been removed; the result is now `false` via the fallback implementation ([#4445](https://github.com/JuliaReach/LazySets.jl/pull/4445))
 - The `concrete_intersection` argument of `rectify` is now a kwarg for API consistency ([#4455](https://github.com/JuliaReach/LazySets.jl/pull/4455))
+- The `failfast` argument of `in` is now a kwarg for API consistency ([#4463](https://github.com/JuliaReach/LazySets.jl/pull/4463))
 
 #### Features
 
-- 
+- Add fallback `permute` method ([#4466](https://github.com/JuliaReach/LazySets.jl/pull/4466))
 
 #### Enhancements
 
@@ -45,6 +46,12 @@ Contributors for this release:
   - `radius` ([#4453](https://github.com/JuliaReach/LazySets.jl/pull/4453))
   - `rand` ([#4454](https://github.com/JuliaReach/LazySets.jl/pull/4454))
   - `rectify` ([#4455](https://github.com/JuliaReach/LazySets.jl/pull/4455))
+  - `affine_map` ([#4460](https://github.com/JuliaReach/LazySets.jl/pull/4460))
+  - `in` ([#4463](https://github.com/JuliaReach/LazySets.jl/pull/4463))
+  - `is_interior_point` ([#4464](https://github.com/JuliaReach/LazySets.jl/pull/4464))
+  - `linear_map` ([#4465](https://github.com/JuliaReach/LazySets.jl/pull/4465))
+  - `project` ([#4467](https://github.com/JuliaReach/LazySets.jl/pull/4467))
+  - `sample` ([#4468](https://github.com/JuliaReach/LazySets.jl/pull/4468))
 
 #### Bugfixes
 
@@ -73,3 +80,5 @@ Contributors for this release:
   - `vertices` ([#4457](https://github.com/JuliaReach/LazySets.jl/pull/4457))
   - `vertices_list` ([#4458](https://github.com/JuliaReach/LazySets.jl/pull/4458))
   - `volume` ([#4459](https://github.com/JuliaReach/LazySets.jl/pull/4459))
+  - `distance` ([#4461](https://github.com/JuliaReach/LazySets.jl/pull/4461))
+  - `exponential_map` ([#4462](https://github.com/JuliaReach/LazySets.jl/pull/4462))
