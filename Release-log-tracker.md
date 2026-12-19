@@ -17,6 +17,7 @@ Contributors for this release:
 - The `concrete_intersection` argument of `rectify` is now a kwarg for API consistency ([#4455](https://github.com/JuliaReach/LazySets.jl/pull/4455))
 - The `failfast` argument of `in` is now a kwarg for API consistency ([#4463](https://github.com/JuliaReach/LazySets.jl/pull/4463))
 - `high`/`low` of `EmptySet` is now consistent with other set types and returns ±`Inf` ([#4470](https://github.com/JuliaReach/LazySets.jl/pull/4470))
+- Make `ρ` and `σ` of empty sets consistent ([#4471](https://github.com/JuliaReach/LazySets.jl/pull/4471))
 
 #### Features
 
