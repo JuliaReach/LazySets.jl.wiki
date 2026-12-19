@@ -52,6 +52,7 @@ Contributors for this release:
   - `linear_map` ([#4465](https://github.com/JuliaReach/LazySets.jl/pull/4465))
   - `project` ([#4467](https://github.com/JuliaReach/LazySets.jl/pull/4467))
   - `sample` ([#4468](https://github.com/JuliaReach/LazySets.jl/pull/4468))
+- Allow SumOfSquares v0.9 ([#4469](https://github.com/JuliaReach/LazySets.jl/pull/4469))
 
 #### Bugfixes
 
