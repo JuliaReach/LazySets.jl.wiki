@@ -18,6 +18,7 @@ Contributors for this release:
 - The `failfast` argument of `in` is now a kwarg for API consistency ([#4463](https://github.com/JuliaReach/LazySets.jl/pull/4463))
 - `high`/`low` of `EmptySet` is now consistent with other set types and returns ±`Inf` ([#4470](https://github.com/JuliaReach/LazySets.jl/pull/4470))
 - Make `ρ` and `σ` of empty sets consistent ([#4471](https://github.com/JuliaReach/LazySets.jl/pull/4471))
+- Remove redundant argument of `tohrep` for `VPolygon` ([#4472](https://github.com/JuliaReach/LazySets.jl/pull/4472))
 
 #### Features
 
@@ -85,3 +86,5 @@ Contributors for this release:
   - `volume` ([#4459](https://github.com/JuliaReach/LazySets.jl/pull/4459))
   - `distance` ([#4461](https://github.com/JuliaReach/LazySets.jl/pull/4461))
   - `exponential_map` ([#4462](https://github.com/JuliaReach/LazySets.jl/pull/4462))
+- Remove `HPOLYGON` leftover code ([#4472](https://github.com/JuliaReach/LazySets.jl/pull/4472))
+- Fix references to `ext/LazySets/` ([#4473](https://github.com/JuliaReach/LazySets.jl/pull/4473))
