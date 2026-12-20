@@ -19,6 +19,7 @@ Contributors for this release:
 - `high`/`low` of `EmptySet` is now consistent with other set types and returns ±`Inf` ([#4470](https://github.com/JuliaReach/LazySets.jl/pull/4470))
 - Make `ρ` and `σ` of empty sets consistent ([#4471](https://github.com/JuliaReach/LazySets.jl/pull/4471))
 - Remove redundant argument of `tohrep` for `VPolygon` ([#4472](https://github.com/JuliaReach/LazySets.jl/pull/4472))
+- Move `extrema` for `AbstractSparsePolynomialZonotope` to `overapproximate` ([#4474](https://github.com/JuliaReach/LazySets.jl/pull/4474))
 
 #### Features
 
