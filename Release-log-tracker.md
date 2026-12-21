@@ -60,7 +60,7 @@ Contributors for this release:
 
 #### Bugfixes
 
-- 
+- Fix `scale` and `scale!` with 0 factor for `Line2D` ([#4475](https://github.com/JuliaReach/LazySets.jl/pull/4475))
 
 #### Internal changes
 
@@ -87,5 +87,10 @@ Contributors for this release:
   - `volume` ([#4459](https://github.com/JuliaReach/LazySets.jl/pull/4459))
   - `distance` ([#4461](https://github.com/JuliaReach/LazySets.jl/pull/4461))
   - `exponential_map` ([#4462](https://github.com/JuliaReach/LazySets.jl/pull/4462))
+  - `scale!` ([#4476](https://github.com/JuliaReach/LazySets.jl/pull/4476))
+  - `support_function` ([#4477](https://github.com/JuliaReach/LazySets.jl/pull/4477))
+  - `support_vector` ([#4478](https://github.com/JuliaReach/LazySets.jl/pull/4478))
+  - `translate` ([#4479](https://github.com/JuliaReach/LazySets.jl/pull/4479))
+  - `translate!` ([#4480](https://github.com/JuliaReach/LazySets.jl/pull/4480))
 - Remove `HPOLYGON` leftover code ([#4472](https://github.com/JuliaReach/LazySets.jl/pull/4472))
 - Fix references to `ext/LazySets/` ([#4473](https://github.com/JuliaReach/LazySets.jl/pull/4473))
