@@ -62,6 +62,9 @@ Contributors for this release:
   - `isdisjoint` ([#4488](https://github.com/JuliaReach/LazySets.jl/pull/4488))
   - `isequivalent` ([#4490](https://github.com/JuliaReach/LazySets.jl/pull/4490))
   - `isstrictsubset` ([#4491](https://github.com/JuliaReach/LazySets.jl/pull/4491))
+  - `issubset` ([#4492](https://github.com/JuliaReach/LazySets.jl/pull/4492))
+  - `minkowski_difference` ([#4494](https://github.com/JuliaReach/LazySets.jl/pull/4494))
+  - `minkowski_sum` ([#4495](https://github.com/JuliaReach/LazySets.jl/pull/4495))
 - Allow SumOfSquares v0.9 ([#4469](https://github.com/JuliaReach/LazySets.jl/pull/4469))
 
 #### Bugfixes
@@ -69,6 +72,10 @@ Contributors for this release:
 - Fix `scale` and `scale!` with 0 factor for `Line2D` ([#4475](https://github.com/JuliaReach/LazySets.jl/pull/4475))
 - Fix `isdisjoint` witness production for two `HalfSpace`s ([#4488](https://github.com/JuliaReach/LazySets.jl/pull/4488))
 - Fix `isdisjoint` argument passing for `AbstractPolyhedron`/`AbstractPolyhedron` ([#4488](https://github.com/JuliaReach/LazySets.jl/pull/4488))
+- Fix witness production for `issubset` of `Interval` in `UnionSet(Array)` ([#4492](https://github.com/JuliaReach/LazySets.jl/pull/4492))
+- Fix witness production for `issubset` between `Ball2`s ([#4492](https://github.com/JuliaReach/LazySets.jl/pull/4492))
+- Add witness production for `issubset` of `AbstractZonotope` in `UnionSet(Array)` ([#4492](https://github.com/JuliaReach/LazySets.jl/pull/4492))
+- Fix `minkowski_difference` for empty second argument ([#4494](https://github.com/JuliaReach/LazySets.jl/pull/4494))
 
 #### Internal changes
 
@@ -104,6 +111,7 @@ Contributors for this release:
   - `convex_hull` ([#4482](https://github.com/JuliaReach/LazySets.jl/pull/4482))
   - `isapprox` ([#4487](https://github.com/JuliaReach/LazySets.jl/pull/4487))
   - `isequal` ([#4489](https://github.com/JuliaReach/LazySets.jl/pull/4489))
+  - `linear_combination` ([#4493](https://github.com/JuliaReach/LazySets.jl/pull/4493))
 - Remove `HPOLYGON` leftover code ([#4472](https://github.com/JuliaReach/LazySets.jl/pull/4472))
 - Fix references to `ext/LazySets/` ([#4473](https://github.com/JuliaReach/LazySets.jl/pull/4473))
 - Add some accidentally removed methods to docs again ([#4485](https://github.com/JuliaReach/LazySets.jl/pull/4485))
