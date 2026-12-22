@@ -59,11 +59,16 @@ Contributors for this release:
   - `difference` ([#4483](https://github.com/JuliaReach/LazySets.jl/pull/4483))
   - `distance` ([#4484](https://github.com/JuliaReach/LazySets.jl/pull/4484))
   - `intersection` ([#4486](https://github.com/JuliaReach/LazySets.jl/pull/4486))
+  - `isdisjoint` ([#4488](https://github.com/JuliaReach/LazySets.jl/pull/4488))
+  - `isequivalent` ([#4490](https://github.com/JuliaReach/LazySets.jl/pull/4490))
+  - `isstrictsubset` ([#4491](https://github.com/JuliaReach/LazySets.jl/pull/4491))
 - Allow SumOfSquares v0.9 ([#4469](https://github.com/JuliaReach/LazySets.jl/pull/4469))
 
 #### Bugfixes
 
 - Fix `scale` and `scale!` with 0 factor for `Line2D` ([#4475](https://github.com/JuliaReach/LazySets.jl/pull/4475))
+- Fix `isdisjoint` witness production for two `HalfSpace`s ([#4488](https://github.com/JuliaReach/LazySets.jl/pull/4488))
+- Fix `isdisjoint` argument passing for `AbstractPolyhedron`/`AbstractPolyhedron` ([#4488](https://github.com/JuliaReach/LazySets.jl/pull/4488))
 
 #### Internal changes
 
@@ -97,6 +102,8 @@ Contributors for this release:
   - `translate!` ([#4480](https://github.com/JuliaReach/LazySets.jl/pull/4480))
   - `cartesian_product` ([#4481](https://github.com/JuliaReach/LazySets.jl/pull/4481))
   - `convex_hull` ([#4482](https://github.com/JuliaReach/LazySets.jl/pull/4482))
+  - `isapprox` ([#4487](https://github.com/JuliaReach/LazySets.jl/pull/4487))
+  - `isequal` ([#4489](https://github.com/JuliaReach/LazySets.jl/pull/4489))
 - Remove `HPOLYGON` leftover code ([#4472](https://github.com/JuliaReach/LazySets.jl/pull/4472))
 - Fix references to `ext/LazySets/` ([#4473](https://github.com/JuliaReach/LazySets.jl/pull/4473))
 - Add some accidentally removed methods to docs again ([#4485](https://github.com/JuliaReach/LazySets.jl/pull/4485))
