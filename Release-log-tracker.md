@@ -56,6 +56,9 @@ Contributors for this release:
   - `linear_map` ([#4465](https://github.com/JuliaReach/LazySets.jl/pull/4465))
   - `project` ([#4467](https://github.com/JuliaReach/LazySets.jl/pull/4467))
   - `sample` ([#4468](https://github.com/JuliaReach/LazySets.jl/pull/4468))
+  - `difference` ([#4483](https://github.com/JuliaReach/LazySets.jl/pull/4483))
+  - `distance` ([#4484](https://github.com/JuliaReach/LazySets.jl/pull/4484))
+  - `intersection` ([#4486](https://github.com/JuliaReach/LazySets.jl/pull/4486))
 - Allow SumOfSquares v0.9 ([#4469](https://github.com/JuliaReach/LazySets.jl/pull/4469))
 
 #### Bugfixes
@@ -92,5 +95,8 @@ Contributors for this release:
   - `support_vector` ([#4478](https://github.com/JuliaReach/LazySets.jl/pull/4478))
   - `translate` ([#4479](https://github.com/JuliaReach/LazySets.jl/pull/4479))
   - `translate!` ([#4480](https://github.com/JuliaReach/LazySets.jl/pull/4480))
+  - `cartesian_product` ([#4481](https://github.com/JuliaReach/LazySets.jl/pull/4481))
+  - `convex_hull` ([#4482](https://github.com/JuliaReach/LazySets.jl/pull/4482))
 - Remove `HPOLYGON` leftover code ([#4472](https://github.com/JuliaReach/LazySets.jl/pull/4472))
 - Fix references to `ext/LazySets/` ([#4473](https://github.com/JuliaReach/LazySets.jl/pull/4473))
+- Add some accidentally removed methods to docs again ([#4485](https://github.com/JuliaReach/LazySets.jl/pull/4485))
