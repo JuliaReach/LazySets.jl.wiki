@@ -20,6 +20,7 @@ Contributors for this release:
 - Make `ρ` and `σ` of empty sets consistent ([#4471](https://github.com/JuliaReach/LazySets.jl/pull/4471))
 - Remove redundant argument of `tohrep` for `VPolygon` ([#4472](https://github.com/JuliaReach/LazySets.jl/pull/4472))
 - Move `extrema` for `AbstractSparsePolynomialZonotope` to `overapproximate` ([#4474](https://github.com/JuliaReach/LazySets.jl/pull/4474))
+- `Universe`: `norm`/`diameter`/`radius` now return `Inf` instead of an error, which is consistent with other sets ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4498))
 
 #### Features
 
@@ -67,6 +68,7 @@ Contributors for this release:
   - `minkowski_sum` ([#4495](https://github.com/JuliaReach/LazySets.jl/pull/4495))
 - Allow SumOfSquares v0.9 ([#4469](https://github.com/JuliaReach/LazySets.jl/pull/4469))
 - Revise `EmptySet` functions, in particular for mixed numeric types ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4497))
+- Revise `Universe` functions, in particular for mixed numeric types ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4498))
 
 #### Bugfixes
 
