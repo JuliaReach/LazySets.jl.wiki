@@ -66,6 +66,7 @@ Contributors for this release:
   - `minkowski_difference` ([#4494](https://github.com/JuliaReach/LazySets.jl/pull/4494))
   - `minkowski_sum` ([#4495](https://github.com/JuliaReach/LazySets.jl/pull/4495))
 - Allow SumOfSquares v0.9 ([#4469](https://github.com/JuliaReach/LazySets.jl/pull/4469))
+- Revise `EmptySet` functions, in particular for mixed numeric types ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4497))
 
 #### Bugfixes
 
@@ -115,3 +116,4 @@ Contributors for this release:
 - Remove `HPOLYGON` leftover code ([#4472](https://github.com/JuliaReach/LazySets.jl/pull/4472))
 - Fix references to `ext/LazySets/` ([#4473](https://github.com/JuliaReach/LazySets.jl/pull/4473))
 - Add some accidentally removed methods to docs again ([#4485](https://github.com/JuliaReach/LazySets.jl/pull/4485))
+- Add note about empty sets to docstrings ([#4496](https://github.com/JuliaReach/LazySets.jl/pull/4496))
