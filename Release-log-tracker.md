@@ -25,6 +25,8 @@ Contributors for this release:
 #### Features
 
 - Add fallback `permute` method ([#4466](https://github.com/JuliaReach/LazySets.jl/pull/4466))
+- `isconvex` for 1D `UnionSet(Array)`s ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4501))
+- `convert` to `Interval` from convex `UnionSet(Array)`s ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4501))
 
 #### Enhancements
 
@@ -69,6 +71,7 @@ Contributors for this release:
 - Allow SumOfSquares v0.9 ([#4469](https://github.com/JuliaReach/LazySets.jl/pull/4469))
 - Revise `EmptySet` functions, in particular for mixed numeric types ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4497))
 - Revise `Universe` functions, in particular for mixed numeric types ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4498))
+- Revise `Interval` functions, in particular for mixed numeric types ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4501))
 
 #### Bugfixes
 
@@ -79,6 +82,7 @@ Contributors for this release:
 - Fix witness production for `issubset` between `Ball2`s ([#4492](https://github.com/JuliaReach/LazySets.jl/pull/4492))
 - Add witness production for `issubset` of `AbstractZonotope` in `UnionSet(Array)` ([#4492](https://github.com/JuliaReach/LazySets.jl/pull/4492))
 - Fix `minkowski_difference` for empty second argument ([#4494](https://github.com/JuliaReach/LazySets.jl/pull/4494))
+- Fix `difference` of `Interval` and `HalfSpace` ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4501))
 
 #### Internal changes
 
