@@ -20,13 +20,13 @@ Contributors for this release:
 - Make `ρ` and `σ` of empty sets consistent ([#4471](https://github.com/JuliaReach/LazySets.jl/pull/4471))
 - Remove redundant argument of `tohrep` for `VPolygon` ([#4472](https://github.com/JuliaReach/LazySets.jl/pull/4472))
 - Move `extrema` for `AbstractSparsePolynomialZonotope` to `overapproximate` ([#4474](https://github.com/JuliaReach/LazySets.jl/pull/4474))
-- `Universe`: `norm`/`diameter`/`radius` now return `Inf` instead of an error, which is consistent with other sets ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4498))
+- `Universe`: `norm`/`diameter`/`radius` now return `Inf` instead of an error, which is consistent with other sets ([#4501](https://github.com/JuliaReach/LazySets.jl/pull/4498))
 
 #### Features
 
 - Add fallback `permute` method ([#4466](https://github.com/JuliaReach/LazySets.jl/pull/4466))
-- `isconvex` for 1D `UnionSet(Array)`s ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4501))
-- `convert` to `Interval` from convex `UnionSet(Array)`s ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4501))
+- `isconvex` for 1D `UnionSet(Array)`s ([#4501](https://github.com/JuliaReach/LazySets.jl/pull/4501))
+- `convert` to `Interval` from convex `UnionSet(Array)`s ([#4501](https://github.com/JuliaReach/LazySets.jl/pull/4501))
 
 #### Enhancements
 
@@ -70,8 +70,8 @@ Contributors for this release:
   - `minkowski_sum` ([#4495](https://github.com/JuliaReach/LazySets.jl/pull/4495))
 - Allow SumOfSquares v0.9 ([#4469](https://github.com/JuliaReach/LazySets.jl/pull/4469))
 - Revise `EmptySet` functions, in particular for mixed numeric types ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4497))
-- Revise `Universe` functions, in particular for mixed numeric types ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4498))
-- Revise `Interval` functions, in particular for mixed numeric types ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4501))
+- Revise `Universe` functions, in particular for mixed numeric types ([#4498](https://github.com/JuliaReach/LazySets.jl/pull/4498))
+- Revise `Interval` functions, in particular for mixed numeric types ([#4501](https://github.com/JuliaReach/LazySets.jl/pull/4501))
 
 #### Bugfixes
 
@@ -82,7 +82,9 @@ Contributors for this release:
 - Fix witness production for `issubset` between `Ball2`s ([#4492](https://github.com/JuliaReach/LazySets.jl/pull/4492))
 - Add witness production for `issubset` of `AbstractZonotope` in `UnionSet(Array)` ([#4492](https://github.com/JuliaReach/LazySets.jl/pull/4492))
 - Fix `minkowski_difference` for empty second argument ([#4494](https://github.com/JuliaReach/LazySets.jl/pull/4494))
-- Fix `difference` of `Interval` and `HalfSpace` ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4501))
+- Fix `difference` of `Interval` and `HalfSpace` ([#4501](https://github.com/JuliaReach/LazySets.jl/pull/4501))
+- Use assertion switch in all submodules (before it would only work in the main `LazySets` module and `Approximations`) ([#4503](https://github.com/JuliaReach/LazySets.jl/pull/4503))
+- Make validation faster (by outsourcing error messages) ([#4502](https://github.com/JuliaReach/LazySets.jl/pull/4502))
 
 #### Internal changes
 
