@@ -72,6 +72,7 @@ Contributors for this release:
 - Revise `EmptySet` functions, in particular for mixed numeric types ([#4497](https://github.com/JuliaReach/LazySets.jl/pull/4497))
 - Revise `Universe` functions, in particular for mixed numeric types ([#4498](https://github.com/JuliaReach/LazySets.jl/pull/4498))
 - Revise `Interval` functions, in particular for mixed numeric types ([#4501](https://github.com/JuliaReach/LazySets.jl/pull/4501))
+- Make validation faster (by outsourcing error messages) ([#4502](https://github.com/JuliaReach/LazySets.jl/pull/4502))
 
 #### Bugfixes
 
@@ -84,7 +85,6 @@ Contributors for this release:
 - Fix `minkowski_difference` for empty second argument ([#4494](https://github.com/JuliaReach/LazySets.jl/pull/4494))
 - Fix `difference` of `Interval` and `HalfSpace` ([#4501](https://github.com/JuliaReach/LazySets.jl/pull/4501))
 - Use assertion switch in all submodules (before it would only work in the main `LazySets` module and `Approximations`) ([#4503](https://github.com/JuliaReach/LazySets.jl/pull/4503))
-- Make validation faster (by outsourcing error messages) ([#4502](https://github.com/JuliaReach/LazySets.jl/pull/4502))
 
 #### Internal changes
 
